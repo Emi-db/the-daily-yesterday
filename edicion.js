@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "27 de noviembre de 2026",
-  "generada": "19:13",
+  "fecha": "28 de noviembre de 2026",
+  "generada": "17:50",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "El fiscal de Río Gallegos pide que dos campos de Lázaro Báez sean manejados por el gobierno de Santa Cruz",
-          "link": "https://www.clarin.com/politica/fiscal-rio-gallegos-pide-campos-lazaro-baez-manejados-gobierno-santa-cruz_0_FZPPnkWEr9.html",
-          "resumen": "Julio Zárate solicitó que el gobierno de Claudio Vidal se haga cargo de las estancias La Entrerriana y Alquinta, donde hay más de 1.600 vacas y ovejas, “con un fin social” para su mantenimiento y debida explotación.",
+          "titulo": "El juez analiza documentos y computadoras secuestrados en el allanamiento a la segunda mansión atribuida a Pablo Toviggino",
+          "link": "https://www.clarin.com/politica/juez-analiza-documentos-computadoras-secuestrados-allanamiento-segunda-mansion-atribuida-pablo-toviggino_0_ixEVkIKKip.html",
+          "resumen": "Daniel Rafecas y el fiscal Ramiro Gonzalez recibieron la primera parte de los elementos secuestrados anoche por la Policía Federal. Y decidirán cómo seguir la investigación. Dudas por una pista que el juez Gonzalez Charvay no investigó.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Murió el empresario Jorge Born, víctima de un secuestro de Montoneros",
-          "link": "https://www.lanacion.com.ar/economia/murio-el-empresario-jorge-born-victima-de-un-secuestro-de-montoneros-nid27112026/",
-          "resumen": "Fue uno de los herederos de la firma Bunge y Born; en los ‘90 tuvo un rol protagónico en el gobierno de Carlos Menem y luego trazó amistad con Rodolfo Galimberti",
+          "titulo": "El kicillofismo y el Frente Renovador cargaron contra el Gobierno por la decisión del Tribunal del Mar sobre Malvinas",
+          "link": "https://www.lanacion.com.ar/politica/el-kicillofismo-y-el-frente-renovador-cargaron-contra-el-gobierno-por-la-decision-del-tribunal-del-nid28112026/",
+          "resumen": "El ministro Carlos Bianco acusó a Milei de dejar pasar “casi nueve meses” desde que las empresas anunciaron su decisión de invertir; el massismo señaló que “la improvisación tiene costos”",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Malvinas, PASO, Presupuesto y pliegos judiciales estarán incluidos en el temario de sesiones extraordinarias",
-          "link": "https://www.infobae.com/politica/2026/11/27/malvinas-paso-presupuesto-y-pliegos-judiciales-en-el-temario-de-extraordinarias/",
-          "resumen": "La Casa Rosada ultima el decreto final. También contemplaría la ley de biocombustibles para lograr el acompañamiento de Córdoba y Santa Fe. La disputa entre lo urgente y lo importante para conseguir la aprobación en los 20 días hábiles de…",
+          "titulo": "Francos volvió a respaldar al Gobierno, dijo que Milei \"va a ganar la elección sin problema\" y minimizó la interna con Bullrich",
+          "link": "https://www.infobae.com/politica/2026/11/28/francos-volvio-a-respaldar-al-gobierno-dijo-que-milei-va-a-ganar-la-eleccion-sin-problema-y-minimizo-la-interna-con-bullrich/",
+          "resumen": "El exjefe de Gabinete sostuvo que el Presidente mantiene un alto nivel de imagen positiva, luego de casi tres años de gobierno. Además, habló de la situación socioeconómica del país: “No estoy tan seguro de que la gente no llegue a fin de…",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Corrupción en el fútbol: rastrean una transferencia de 260 millones de pesos que le hizo la AFA a \"Chiqui\" Tapia",
-          "link": "https://www.clarin.com/politica/corrupcion-futbol-rastrean-transferencia-260-millones-pesos-hizo-afa-chiqui-tapia_0_huWHAIX8Q7.html",
-          "resumen": "Las solicitó el fiscal Pollicita en la causa por presunto enriquecimiento ilícito. Solicitó información sobre sus propiedades, movimientos de dinero en pesos y dólares y los viajes en avión privado que contrató la AFA",
+          "titulo": "Una senadora de Karina le marcó la cancha a Patricia Bullrich por la continuidad del Gobierno en 2027: \"El proyecto es Milei\"",
+          "link": "https://www.clarin.com/politica/senadora-karina-marco-cancha-patricia-bullrich-continuidad-gobierno-2027-proyecto-milei_0_NAktVVVLJo.html",
+          "resumen": "Se trata de la neuquina Nadia Márquez. Fue luego de que la exministra de Seguridad afirmara que no es \"verticalista\" y que es \"socia\" de Milei. Guillermo Francos opinó que Bullrich perdería con Milei.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El juez Alfredo Silverio Gusman fue incorporado a la Academia Nacional de Derecho y Ciencias Sociales de Córdoba",
-          "link": "https://www.lanacion.com.ar/politica/el-juez-alfredo-silverio-gusman-fue-incorporado-a-la-academia-nacional-de-derecho-de-cordoba-nid27112026/",
-          "resumen": "La integración se celebró en un acto encabezado por Domingo Sesín, titular de Tribunal Superior de Justicia cordobés",
+          "titulo": "Las reacciones de los medios británicos al fallo del Tribunal del Mar contra la Argentina por Malvinas",
+          "link": "https://www.lanacion.com.ar/politica/las-reacciones-de-los-medios-britanicos-al-fallo-del-tribunal-del-mar-contra-la-argentina-por-nid28112026/",
+          "resumen": "La prensa inglesa resaltó el revés judicial y describió a la estrategia diplomática del Gobierno como un fracaso",
           "fuente": "La Nación"
         }
       ]
@@ -42,34 +42,34 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "A los 92 años murió Jorge Born, heredero de una dinastía, secuestrado por Montoneros quien dio a Menem su primer plan económico",
-          "link": "https://www.clarin.com/economia/92-anos-murio-jorge-born-heredero-dinastia-secuestrado-montoneros-dio-menem-primer-plan-economico_0_fvuc5cVqhf.html",
-          "resumen": "Estudió en el Colegio Buenos Aires y luego en una escuela de negocios en Estados Unidos. Permaneció 180 días secuestrado. El cambio en su grupo económico y la relación con Menem.",
+          "titulo": "La Argentina nuclear: quién dice que todo está perdido",
+          "link": "https://www.clarin.com/economia/argentina-nuclear-dice-perdido_0_t2p8qwuEiw.html",
+          "resumen": "Un libro de Mario Mariscotti, referente del sector, cuenta la historia y la trascendencia de Argentina en el área. Hay capacidades intactas pero debilidad en la política actual. Las sugerencias en medio de grandes oportunidades.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Vacunos: cierre de semana con altibajos en el Mercado Agroganadero de Cañuelas",
-          "link": "https://www.lanacion.com.ar/economia/campo/vacunos-cierre-de-semana-con-altibajos-en-el-mercado-agroganadero-de-canuelas-nid27112026/",
-          "resumen": "Con una entrada de 6116 cabezas, se pagó $4500 por novillos; el Índice Novillo del Mercado Agroganadero quedó en $4061,440 con un promedio semanal de $4071,338",
+          "titulo": "Los aumentos de diciembre, uno por uno: cuánto subirán la luz, el gas, el transporte, las prepagas y el alquiler",
+          "link": "https://www.lanacion.com.ar/economia/los-aumentos-de-diciembre-uno-por-uno-cuanto-subiran-la-luz-el-gas-el-transporte-las-prepagas-y-el-nid28112026/",
+          "resumen": "El último mes del año trae incrementos en tarifas y gastos de los hogares; aún no se oficializaron las subas en los servicios de energía",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Diciembre llega con aumentos en colectivos, alquileres, prepagas y servicios: cuánto impacta en el bolsillo",
-          "link": "https://www.ambito.com/economia/diciembre-llega-aumentos-colectivos-alquileres-prepagas-y-servicios-cuanto-impacta-el-bolsillo-n6349264",
-          "resumen": "El Estado y las empresas ya definieron los incrementos de tarifas y servicios clave para el último mes del año. Los nuevos montos entrarán en vigencia el próximo martes.",
+          "titulo": "El costo de la transformación productiva: la economía perdió más de 31.500 empleadores y crece la brecha entre sectores",
+          "link": "https://www.ambito.com/economia/el-costo-la-transformacion-productiva-la-perdio-mas-31500-empleadores-y-crece-la-brecha-sectores-n6350182",
+          "resumen": "La reconfiguración de la economía ya impacta en el entramado productivo, con 31.500 empleadores menos en tres años y fuertes diferencias sectoriales. Advierten que la transición requiere políticas para sostener la industria, facilitar la…",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "Deuda en las familias: hay cada vez más entidades que dan crédito \"a sola firma\" y el BCRA salió a poner reglas más duras",
-          "link": "https://www.clarin.com/economia/deuda-familias-vez-entidades-dan-credito-sola-firma-bcra-salio-poner-reglas-duras_0_rvrN6iPhy2.html",
-          "resumen": "Creció 22% la cantidad de este tipo de compañías habilitadas para operar este año. Pero esta semana el Central cambió una normativa clave y creen que podría haber una \"depuración\" del mercado. En ese segmento la morosidad supera el 55%.",
+          "titulo": "El largo camino de ida y de vuelta del aceite de oliva",
+          "link": "https://www.clarin.com/economia/largo-camino-ida-vuelta-aceite-oliva_0_OEIF0J2W5j.html",
+          "resumen": "Argentina lo exporta a granel a España y regresa embotellado. El peso del costo local y los planes de la líder del rubro. Un banco regional que apuesta a un segmento poco explorado, la plataforma de cobro en la que se apoya Coca Cola y…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Reforma del BCRA: ¿qué cambia con la nueva Carta Orgánica que aprobó el Congreso?",
-          "link": "https://www.ambito.com/economia/reforma-del-bcra-que-cambia-la-nueva-carta-organica-que-aprobo-el-congreso-n6350051",
-          "resumen": "La reforma deja atrás el esquema de 2012, que amplió el alcance de la entidad y abrió la puerta a nuevas vías de asistencia al Tesoro. Con la sanción, el Congreso redefine el perfil de la autoridad monetaria. Los detalles, en la nota.",
-          "fuente": "Ámbito"
+          "titulo": "El limón argentino ya registra tres récords y un inesperado coletazo por la guerra en Medio Oriente",
+          "link": "https://www.lanacion.com.ar/economia/campo/el-limon-argentino-cierra-el-ano-con-tres-records-y-un-coletazo-de-la-guerra-en-medio-oriente-nid27112026/",
+          "resumen": "Hasta octubre pasado se destacaron la producción, molienda y exportación de derivados industriales; en tanto, la venta al exterior de fruta fresca enfrentó una caída de precios",
+          "fuente": "La Nación"
         }
       ]
     },
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Una vuelta por los olivares de Iznalloz: así vota el pueblo andaluz más pobre de España",
-          "link": "https://www.clarin.com/mundo/vuelta-olivares-iznalloz-vota-pueblo-andaluz-pobre-espana_0_yShZp1o82y.html",
-          "resumen": "",
+          "titulo": "Se cayó un helicóptero militar en Perú y hay ocho muertos: una de las víctimas es un piloto que había trasladado al papa León XIV",
+          "link": "https://www.clarin.com/mundo/cayo-helicoptero-militar-peru-muertos-victimas-piloto-trasladado-papa-leon-xiv_0_e1U4NoapuR.html",
+          "resumen": "El trágico accidente ocurrió cuando la aeronave participaba en una misión de rescate. El único sobreviviente fue el piloto del helicóptero.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Elecciones España 2026: resumen del debate, las últimas encuestas y las noticias del 29-N",
-          "link": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-resumen-del-debate-las-ultimas-encuestas-y-las-noticias-del-29-n-nid27112026/",
-          "resumen": "A dos días de la votación, los cuatros candidatos se enfrentaron en la televisión española; los cruces entre los líderes políticos y los momentos más destacados",
+          "titulo": "Netanyahu ofrece al líder de la oposición el primer turno al frente de un gobierno de unidad en Israel",
+          "link": "https://www.lanacion.com.ar/el-mundo/netanyahu-ofrece-al-lider-de-la-oposicion-el-primer-turno-al-frente-de-un-gobierno-de-unidad-en-nid28112026/",
+          "resumen": "Gadi Eisenkot tiene hasta el 6 de diciembre para reunir una mayoría parlamentaria y ya alcanzó un acuerdo preliminar con la izquierda, que rechaza cualquier alianza con el Likud",
           "fuente": "La Nación"
         },
         {
-          "titulo": "\"Usted, calladita\": la agresiva frase de Feijóo a Colau que impactó en la recta final de la campaña electoral en España",
-          "link": "https://www.clarin.com/mundo/usted-calladita-agresiva-frase-feijoo-colau-impacto-recta-final-campana-electoral-espana_0_EXaYN1RR77.html",
-          "resumen": "El líder del Partido Popular cruzó a la dirigente progresista del Frente Amplio en medio del debate. El tenso ida y vuelta en el que también participó Pedro Sánchez.",
+          "titulo": "Tras el fallo del Tribunal del Mar, Reino Unido dijo que Argentina \"fracasó\" en su reclamo y le pidió \"terminar con las presiones económicas\"",
+          "link": "https://www.clarin.com/mundo/fallo-tribunal-mar-reino-unido-dijo-argentina-fracaso-reclamo-pidio-terminar-presiones-economicas_0_iSM9tYczS6.html",
+          "resumen": "Lo hizo en un comunicado, luego que el Tribunal rechazara el pedido de Argentina para que el Reino Unido frene sus actividades petroleras en las Islas Malvinas.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Un crucero por el Caribe regresó a Florida tras un brote de norovirus que afectó a 268 personas",
-          "link": "https://www.lanacion.com.ar/estados-unidos/un-crucero-por-el-caribe-regreso-a-florida-tras-un-brote-de-norovirus-que-afecto-a-268-personas-nid27112026/",
-          "resumen": "El brote de norovirus afectó a 233 pasajeros y 35 tripulantes durante una travesía de 12 días por el Caribe y el canal de Panamá; las autoridades norteamericanas confirmaron el origen del contagio",
+          "titulo": "Entre Milei y Lula, Sánchez internacionalizó una campaña que mira toda Europa",
+          "link": "https://www.lanacion.com.ar/el-mundo/entre-milei-y-lula-sanchez-internacionalizo-una-campana-que-mira-toda-europa-nid28112026/",
+          "resumen": "El líder socialista antagonizó con el Presidente y apostó al método que ayudó a la remontada en Brasil; la posibilidad de una alianza inédita entre el Partido Popular y Vox es vista como un test regional",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Así es el mapa de ataques rusos en Europa: sabotajes, drones, incendios y el riesgo de una masacre",
-          "link": "https://www.clarin.com/mundo/mapa-ataques-rusos-europa-sabotajes-drones-incendios-riesgo-masacre_0_LKiYjOhE7Z.html",
-          "resumen": "Desde Gran Bretaña a Rumania, el mapa físico de Europa se llena de cientos de puntitos, cada uno, un ataque adjudicado a Rusia. Un informe del Instituto Internacional de Estudios Estratégicos revela que las operaciones encubiertas del…",
+          "titulo": "Elecciones en España 2026, EN VIVO: \"El país se merece un presidente como tú\", el apoyo de De la Espriella a Abascal",
+          "link": "https://www.clarin.com/mundo/elecciones-espana-2026-vivo-pais-merece-presidente-apoyo-espriella-abascal_0_qXkFPvReM6.html",
+          "resumen": "Abascal y De la Espriella se encontraron en Madrid en enero y se han expresado apoyo en varias ocasiones. El candidato de VOX también respaldó al presidente colombiano cuando este estaba en campaña.",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Estudiantes vs. Palmeiras, por la final de la Copa Libertadores 2026: a qué hora juegan y dónde ver en vivo",
-          "link": "https://www.clarin.com/deportes/estudiantes-vs-palmeiras-final-copa-libertadores-2026-hora-juegan-ver-vivo_0_Myi8XNefIx.html",
-          "resumen": "El Pincha busca su quinta corona continental ante el conjunto brasileño en el estadio Centenario de Montevideo, donde conquistó su primer título en 1968. Las probables formaciones, el árbitro y todo lo que hay que saber para seguir el…",
+          "titulo": "Se terminó la temporada de Lionel Messi: cómo le fue en Inter Miami, el balance tras el Mundial y cuándo vuelve a jugar",
+          "link": "https://www.clarin.com/deportes/termino-temporada-lionel-messi-inter-miami-balance-mundial-vuelve-jugar_0_9PlRUCws86.html",
+          "resumen": "El conjunto de la Florida cayó frente a Columbus Crew en la primera fase de los playoffs y se quedó sin chances de lograr el bicampeonato. El astro rosarino dirá presente el 20 de diciembre en la Bombonera para la despedida de Carlos Tevez.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Argentina Sub 17 vs, México Sub 17: cuándo se juega el partido de 16vos del Mundial 2026",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-mexico-sub-17-cuando-se-juega-el-partido-de-16vos-del-mundial-2026-nid27112026/",
-          "resumen": "El seleccionado albiceleste avanzó a la etapa de eliminación directa y volverá a verse las caras con el rival que lo eliminó en la edición pasada",
+          "titulo": "El mítico Centenario, el ocaso de Peñarol y Nacional y una final de Libertadores que duele: “Estamos muy lejos”",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/el-mitico-centenario-el-ocaso-de-penarol-y-nacional-y-una-final-de-libertadores-que-duele-estamos-nid28112026/",
+          "resumen": "Los uruguayos muestran orgullo por la sede de la final, pero exhiben la inquietud por los casi 40 años sin campeones locales",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Lodeiro viajó a Barranquilla para ver a Boca campeón: \"Contento por el Vasco y el club\"",
-          "link": "https://www.ole.com.ar/boca-juniors/nicolas-lodeiro-viajo-boca-barranquilla-final-copa-sudamericana-vasco_0_fcHkPsuI7k.html",
-          "resumen": "El uruguayo que supo llevar la 10 Xeneize le contó a Olé que viajó a Colombia junto a su hijo. \"Boca está jugando muy bien\", soltó.",
+          "titulo": "Rosario Central vs. Barracas, por el Torneo Clausura 2026: formaciones, horario, TV y árbitro",
+          "link": "https://www.ole.com.ar/futbol-primera/rosario-central-vs-barracas-torneo-clausura-hora-ver-tv-online-formaciones_0_MBjH969OOH.html",
+          "resumen": "El Canalla de Ángel Di María, uno de los equipos más goleadores del campeonato, recibe al Guapo en Arroyito por los cuartos de final.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Columbus Crew vs Inter Miami, con Lionel Messi, EN VIVO, por los playoffs de la MLS: a qué hora juegan, formaciones y cómo ver el partido",
-          "link": "https://www.clarin.com/deportes/columbus-crew-vs-inter-miami-lionel-messi-vivo-playoffs-mls-hora-juegan-formaciones-ver-partido_0_QYV4BejhRP.html",
-          "resumen": "Los capitaneados por la Pulga buscarán igualar la serie frente a The Crew en su visita al ScottsMiracle-Gro Field, tras el resultado adverso en el primer partido. Seguí la cobertura completa de Clarín.",
+          "titulo": "Instituto vs River, por los playoffs del Torneo Clausura 2026, EN VIVO: a qué hora juegan, formaciones y cómo ver el partido",
+          "link": "https://www.clarin.com/deportes/instituto-vs-river-playoffs-torneo-clausura-2026-vivo-hora-juegan-formaciones-ver-partido_0_V0SwM2vDcq.html",
+          "resumen": "La Gloria recibe al Millonario en el Estadio Monumental Presidente Perón por los cuartos de final. Seguí toda la cobertura por Clarín.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Franco Colapinto terminó 12° en la primera práctica del Gran Premio de Qatar de Fórmula 1",
-          "link": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-en-el-gran-premio-de-qatar-de-formula-1-en-vivo-nid27112026/",
-          "resumen": "El argentino quedó a dos lugares de Gasly, mientras que Antonelli dominó en el Circuito Internacional de Lusail",
+          "titulo": "Estudiantes vs. Palmeiras, por la final de la Copa Libertadores, en vivo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/estudiantes-la-plata/estudiantes-vs-palmeiras-por-la-final-de-la-copa-libertadores-en-vivo-nid28112026/",
+          "resumen": "En el Centenario de Montevideo, el conjunto pincharrata busca el quinto trofeo continental; transmiten Fox Sports, Telefé y Disney+ Premium",
           "fuente": "La Nación"
         }
       ]
