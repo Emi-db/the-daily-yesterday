@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "28 de noviembre de 2026",
-  "generada": "17:50",
+  "fecha": "29 de noviembre de 2026",
+  "generada": "18:21",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "El juez analiza documentos y computadoras secuestrados en el allanamiento a la segunda mansión atribuida a Pablo Toviggino",
-          "link": "https://www.clarin.com/politica/juez-analiza-documentos-computadoras-secuestrados-allanamiento-segunda-mansion-atribuida-pablo-toviggino_0_ixEVkIKKip.html",
-          "resumen": "Daniel Rafecas y el fiscal Ramiro Gonzalez recibieron la primera parte de los elementos secuestrados anoche por la Policía Federal. Y decidirán cómo seguir la investigación. Dudas por una pista que el juez Gonzalez Charvay no investigó.",
+          "titulo": "Excarcelaron a Facundo Leal, el extitular de Arsat investigado por coimas y drogas",
+          "link": "https://www.clarin.com/politica/excarcelaron-facundo-leal-extitular-arsat-investigado-coimas-drogas_0_0ne7Ir37yx.html",
+          "resumen": "El exdirector de la Empresa Argentina de Soluciones Satelitales cumplía arresto domiciliario por una causa por tenencia de estupefacientes. Leal, a quien le encontraron 2,4 millones de dólares en efectivo cuando fue allanado en mayo…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El kicillofismo y el Frente Renovador cargaron contra el Gobierno por la decisión del Tribunal del Mar sobre Malvinas",
-          "link": "https://www.lanacion.com.ar/politica/el-kicillofismo-y-el-frente-renovador-cargaron-contra-el-gobierno-por-la-decision-del-tribunal-del-nid28112026/",
-          "resumen": "El ministro Carlos Bianco acusó a Milei de dejar pasar “casi nueve meses” desde que las empresas anunciaron su decisión de invertir; el massismo señaló que “la improvisación tiene costos”",
+          "titulo": "Milei dijo a CNN que no felicitaría a Pedro Sánchez y que no le interesa ir a la asunción de Lula",
+          "link": "https://www.lanacion.com.ar/politica/milei-dijo-a-cnn-que-no-felicitaria-a-pedro-sanchez-y-que-no-le-interesa-ir-a-la-asuncion-de-lula-nid29112026/",
+          "resumen": "El presidente argentino reaccionó al gesto de su par de Brasil de no invitarlo a ceremonia de investidura en Planalto, como consecuencia de una relación cada vez más tensa entre los socios del Mercosur; sobre las elecciones en España,…",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Francos volvió a respaldar al Gobierno, dijo que Milei \"va a ganar la elección sin problema\" y minimizó la interna con Bullrich",
-          "link": "https://www.infobae.com/politica/2026/11/28/francos-volvio-a-respaldar-al-gobierno-dijo-que-milei-va-a-ganar-la-eleccion-sin-problema-y-minimizo-la-interna-con-bullrich/",
-          "resumen": "El exjefe de Gabinete sostuvo que el Presidente mantiene un alto nivel de imagen positiva, luego de casi tres años de gobierno. Además, habló de la situación socioeconómica del país: “No estoy tan seguro de que la gente no llegue a fin de…",
+          "titulo": "Mayans cuestionó a Quirno tras el fallo del Tribunal del Mar: “No entiende nada de la política internacional”",
+          "link": "https://www.infobae.com/politica/2026/11/29/mayans-cuestiono-a-quirno-tras-el-fallo-del-tribunal-del-mar-no-entiende-nada-de-la-politica-internacional/",
+          "resumen": "El senador justicialista responsabilizó al canciller por recurrir a una instancia sin competencia sobre las islas. Cuestionó el rumbo económico del Gobierno, al advertir sobre el endeudamiento, la pérdida de empleos registrados y el…",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Una senadora de Karina le marcó la cancha a Patricia Bullrich por la continuidad del Gobierno en 2027: \"El proyecto es Milei\"",
-          "link": "https://www.clarin.com/politica/senadora-karina-marco-cancha-patricia-bullrich-continuidad-gobierno-2027-proyecto-milei_0_NAktVVVLJo.html",
-          "resumen": "Se trata de la neuquina Nadia Márquez. Fue luego de que la exministra de Seguridad afirmara que no es \"verticalista\" y que es \"socia\" de Milei. Guillermo Francos opinó que Bullrich perdería con Milei.",
+          "titulo": "Revelan que la esposa de Pablo Toviggino cobró el 2% de las entradas de cada partido de local de la Selección Argentina desde 2023",
+          "link": "https://www.clarin.com/politica/revelan-esposa-pablo-toviggino-cobro-2-entradas-partido-local-seleccion-argentina-2023_0_vtxvMxT7id.html",
+          "resumen": "María Florencia Sartirana preside la firma WICCA SAS, que recibe una parte de la recaudación, según una investigación periodística de La Nación. El acuerdo contempla una comisión total del 9%, que se reparte entre dos firmas.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Las reacciones de los medios británicos al fallo del Tribunal del Mar contra la Argentina por Malvinas",
-          "link": "https://www.lanacion.com.ar/politica/las-reacciones-de-los-medios-britanicos-al-fallo-del-tribunal-del-mar-contra-la-argentina-por-nid28112026/",
-          "resumen": "La prensa inglesa resaltó el revés judicial y describió a la estrategia diplomática del Gobierno como un fracaso",
+          "titulo": "Calendario electoral 2027: cuándo se vota gobernador en Salta",
+          "link": "https://www.lanacion.com.ar/politica/calendario-electoral-2027-cuando-se-vota-gobernador-en-salta-nid17112026/",
+          "resumen": "La provincia desdobla la votación de las elecciones nacionales del año próximo; cuándo serán los comicios locales",
           "fuente": "La Nación"
         }
       ]
@@ -42,34 +42,34 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "La Argentina nuclear: quién dice que todo está perdido",
-          "link": "https://www.clarin.com/economia/argentina-nuclear-dice-perdido_0_t2p8qwuEiw.html",
-          "resumen": "Un libro de Mario Mariscotti, referente del sector, cuenta la historia y la trascendencia de Argentina en el área. Hay capacidades intactas pero debilidad en la política actual. Las sugerencias en medio de grandes oportunidades.",
+          "titulo": "Euro hoy en Venezuela: precio y cotización de la divisa este domingo 29 de noviembre de 2026",
+          "link": "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-domingo-29-de-noviembre-de-2026_0_HBzLdPHg7L.html",
+          "resumen": "Mirá la cotización del euro en Venezuela, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Los aumentos de diciembre, uno por uno: cuánto subirán la luz, el gas, el transporte, las prepagas y el alquiler",
-          "link": "https://www.lanacion.com.ar/economia/los-aumentos-de-diciembre-uno-por-uno-cuanto-subiran-la-luz-el-gas-el-transporte-las-prepagas-y-el-nid28112026/",
-          "resumen": "El último mes del año trae incrementos en tarifas y gastos de los hogares; aún no se oficializaron las subas en los servicios de energía",
+          "titulo": "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más grande de una empresa familiar es la unidad”",
+          "link": "https://www.lanacion.com.ar/economia/campo/a-los-83-anos-jose-benito-beno-bustingorri-repasa-una-vida-a-pleno-lo-mas-grande-de-una-empresa-nid29112026/",
+          "resumen": "El veterinario pertenece a una familia de origen vasco que llegó a la Argentina hace más de un siglo; impulsó la inseminación artificial y la evaluación genética para mejorar la calidad de la hacienda",
           "fuente": "La Nación"
         },
         {
-          "titulo": "El costo de la transformación productiva: la economía perdió más de 31.500 empleadores y crece la brecha entre sectores",
-          "link": "https://www.ambito.com/economia/el-costo-la-transformacion-productiva-la-perdio-mas-31500-empleadores-y-crece-la-brecha-sectores-n6350182",
-          "resumen": "La reconfiguración de la economía ya impacta en el entramado productivo, con 31.500 empleadores menos en tres años y fuertes diferencias sectoriales. Advierten que la transición requiere políticas para sostener la industria, facilitar la…",
+          "titulo": "¿Cuánto cuesta viajar a Santiago del Estero para ver Boca vs. Platense en la final de la Copa Argentina?",
+          "link": "https://www.ambito.com/economia/cuanto-cuesta-viajar-santiago-del-estero-ver-boca-vs-platense-la-final-la-copa-argentina-n6349979",
+          "resumen": "Los simpatizantes analizan alternativas terrestres y aéreas para organizar la asistencia al encuentro que definirá al campeón del certamen.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "El largo camino de ida y de vuelta del aceite de oliva",
-          "link": "https://www.clarin.com/economia/largo-camino-ida-vuelta-aceite-oliva_0_OEIF0J2W5j.html",
-          "resumen": "Argentina lo exporta a granel a España y regresa embotellado. El peso del costo local y los planes de la líder del rubro. Un banco regional que apuesta a un segmento poco explorado, la plataforma de cobro en la que se apoya Coca Cola y…",
-          "fuente": "Clarín"
+          "titulo": "A cuánto llega la jubilación mínima en diciembre de 2026",
+          "link": "https://www.lanacion.com.ar/economia/a-cuanto-llega-la-jubilacion-minima-en-diciembre-de-2026-nid26112026/",
+          "resumen": "Los haberes previsionales se ajustan en un 2,17%; cuál es la cifra final con la segunda cuota del aguinaldo",
+          "fuente": "La Nación"
         },
         {
-          "titulo": "El limón argentino ya registra tres récords y un inesperado coletazo por la guerra en Medio Oriente",
-          "link": "https://www.lanacion.com.ar/economia/campo/el-limon-argentino-cierra-el-ano-con-tres-records-y-un-coletazo-de-la-guerra-en-medio-oriente-nid27112026/",
-          "resumen": "Hasta octubre pasado se destacaron la producción, molienda y exportación de derivados industriales; en tanto, la venta al exterior de fruta fresca enfrentó una caída de precios",
-          "fuente": "La Nación"
+          "titulo": "Dólares del campo: el agro podría aportar casi u$s40.000 millones en 2027, el segundo mayor registro de la historia",
+          "link": "https://www.ambito.com/economia/dolares-del-campo-el-agro-podria-aportar-casi-us40000-millones-2027-el-segundo-mayor-registro-la-historia-n6350489",
+          "resumen": "La Bolsa de Comercio de Rosario proyectó que la liquidación de divisas del complejo agroexportador crecerá más del 6% respecto de 2026. El mayor ingreso de dólares se concentraría durante el segundo trimestre, en un año marcado por las…",
+          "fuente": "Ámbito"
         }
       ]
     },
@@ -77,34 +77,34 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Se cayó un helicóptero militar en Perú y hay ocho muertos: una de las víctimas es un piloto que había trasladado al papa León XIV",
-          "link": "https://www.clarin.com/mundo/cayo-helicoptero-militar-peru-muertos-victimas-piloto-trasladado-papa-leon-xiv_0_e1U4NoapuR.html",
-          "resumen": "El trágico accidente ocurrió cuando la aeronave participaba en una misión de rescate. El único sobreviviente fue el piloto del helicóptero.",
+          "titulo": "Aseguran que Irán usó el servicio de internet Starlink para atacar a Estados Unidos",
+          "link": "https://www.clarin.com/mundo/aseguran-iran-uso-servicio-internet-starlink-atacar-estados-unidos_0_zBCZBYsdpm.html",
+          "resumen": "El director ejecutivo de Space X, Elon Musk, se \"enfureció\" tras enterarse, informó el Washington Post. Poco después, la compañía estableció requisitos de verificación de identidad para ciertas aeronaves.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Netanyahu ofrece al líder de la oposición el primer turno al frente de un gobierno de unidad en Israel",
-          "link": "https://www.lanacion.com.ar/el-mundo/netanyahu-ofrece-al-lider-de-la-oposicion-el-primer-turno-al-frente-de-un-gobierno-de-unidad-en-nid28112026/",
-          "resumen": "Gadi Eisenkot tiene hasta el 6 de diciembre para reunir una mayoría parlamentaria y ya alcanzó un acuerdo preliminar con la izquierda, que rechaza cualquier alianza con el Likud",
+          "titulo": "Aseguran que la aerolínea española Plus Ultra despedirá a toda su planta de empleados",
+          "link": "https://www.lanacion.com.ar/el-mundo/aseguran-que-la-aerolinea-espanola-plus-ultra-despedira-a-toda-su-planta-de-empleados-nid29112026/",
+          "resumen": "El Sindicato Independiente de Tripulantes de Cabina de Pasajeros de Líneas Aéreas indicó que la compañía avanzará con la desvinculación de 659 trabajadores tras meses de crisis",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Tras el fallo del Tribunal del Mar, Reino Unido dijo que Argentina \"fracasó\" en su reclamo y le pidió \"terminar con las presiones económicas\"",
-          "link": "https://www.clarin.com/mundo/fallo-tribunal-mar-reino-unido-dijo-argentina-fracaso-reclamo-pidio-terminar-presiones-economicas_0_iSM9tYczS6.html",
-          "resumen": "Lo hizo en un comunicado, luego que el Tribunal rechazara el pedido de Argentina para que el Reino Unido frene sus actividades petroleras en las Islas Malvinas.",
+          "titulo": "Elecciones en España 2026, EN VIVO: cómo avanza la votación y a qué hora se conocerán los resultados",
+          "link": "https://www.clarin.com/mundo/elecciones-espana-2026-vivo-abrieron-urnas-define-futuro-gobierno-pedro-sanchez_0_t4YgV7K3u0.html",
+          "resumen": "Con una participación récord, más de 38 millones de españoles eligen a los diputados y senadores que definirán si extienden o no el gobierno de Pedro Sánchez. Alberto Núñez Feijóo aparece como el favorito para sucederlo. Los principales…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Entre Milei y Lula, Sánchez internacionalizó una campaña que mira toda Europa",
-          "link": "https://www.lanacion.com.ar/el-mundo/entre-milei-y-lula-sanchez-internacionalizo-una-campana-que-mira-toda-europa-nid28112026/",
-          "resumen": "El líder socialista antagonizó con el Presidente y apostó al método que ayudó a la remontada en Brasil; la posibilidad de una alianza inédita entre el Partido Popular y Vox es vista como un test regional",
+          "titulo": "Elecciones en España: el pueblo vasco de Arrigorriaga va a las urnas bajo la sombra del terror de ETA",
+          "link": "https://www.clarin.com/mundo/elecciones-espana-pueblo-vasco-arrigorriaga-va-urnas-sombra-terror-eta_0_0XZqF8LUii.html",
+          "resumen": "Fue la localidad donde el grupo extremista perpetró su último atentado antes de entregar las armas. Los vascos votan entre el recuerdo del horror y el miedo a perder la autonomía.",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Elecciones España 2026, EN VIVO: Sánchez y Feijóo disputan la presidencia y las últimas noticias del 29-N, voto a voto",
+          "link": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/",
+          "resumen": "En el padrón hay registradas más de 38,6 millones de personas; se eligen 350 diputados y 209 senadores; el Partido Popular parte como favorito, aunque necesitaría el apoyo de la ultraderecha para alcanzar la mayoría absoluta",
           "fuente": "La Nación"
-        },
-        {
-          "titulo": "Elecciones en España 2026, EN VIVO: \"El país se merece un presidente como tú\", el apoyo de De la Espriella a Abascal",
-          "link": "https://www.clarin.com/mundo/elecciones-espana-2026-vivo-pais-merece-presidente-apoyo-espriella-abascal_0_qXkFPvReM6.html",
-          "resumen": "Abascal y De la Espriella se encontraron en Madrid en enero y se han expresado apoyo en varias ocasiones. El candidato de VOX también respaldó al presidente colombiano cuando este estaba en campaña.",
-          "fuente": "Clarín"
         }
       ]
     },
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Se terminó la temporada de Lionel Messi: cómo le fue en Inter Miami, el balance tras el Mundial y cuándo vuelve a jugar",
-          "link": "https://www.clarin.com/deportes/termino-temporada-lionel-messi-inter-miami-balance-mundial-vuelve-jugar_0_9PlRUCws86.html",
-          "resumen": "El conjunto de la Florida cayó frente a Columbus Crew en la primera fase de los playoffs y se quedó sin chances de lograr el bicampeonato. El astro rosarino dirá presente el 20 de diciembre en la Bombonera para la despedida de Carlos Tevez.",
+          "titulo": "Sorteo de la Copa Davis 2027: Argentina será local y ya tiene rival para la primera ronda de los Qualifiers",
+          "link": "https://www.clarin.com/deportes/sorteo-copa-davis-2027-argentina-local-rival-primera-ronda-qualifiers_0_VIl8zXo2yd.html",
+          "resumen": "El equipo capitaneado por Javier Frana logró la permanencia tras derrotar a Turquía en septiembre. Este domingo, en Bologna y antes de la final 2026, se realizó el sorteo. ¿Cómo quedó el cuadro?",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El mítico Centenario, el ocaso de Peñarol y Nacional y una final de Libertadores que duele: “Estamos muy lejos”",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/el-mitico-centenario-el-ocaso-de-penarol-y-nacional-y-una-final-de-libertadores-que-duele-estamos-nid28112026/",
-          "resumen": "Los uruguayos muestran orgullo por la sede de la final, pero exhiben la inquietud por los casi 40 años sin campeones locales",
+          "titulo": "Kimi Antonelli ganó en el Gran Premio de Qatar y Franco Colapinto quedó un puesto por delante de su compañero Pierre Gasly",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-en-el-gran-premio-de-qatar-de-formula-1-en-vivo-nid29112026/",
+          "resumen": "El italiano demostró por qué es el campeón, Max Verstappen se quedó con el subcampeonato y el argentino quedó 13°",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Rosario Central vs. Barracas, por el Torneo Clausura 2026: formaciones, horario, TV y árbitro",
-          "link": "https://www.ole.com.ar/futbol-primera/rosario-central-vs-barracas-torneo-clausura-hora-ver-tv-online-formaciones_0_MBjH969OOH.html",
-          "resumen": "El Canalla de Ángel Di María, uno de los equipos más goleadores del campeonato, recibe al Guapo en Arroyito por los cuartos de final.",
+          "titulo": "Con Verstappen subcampeón, así quedaron las posiciones de la F1 tras el GP de Qatar",
+          "link": "https://www.ole.com.ar/autos/verstappen-subcampeon-quedaron-posiciones-f1-gp-qatar-tabla-formula1_0_r2ddKN69UE.html",
+          "resumen": "En el 1-2 de Mercedes, el tetracampeón de Red Bull se adjudicó el subcampeonato. De cara a la última fecha, en Abu Dhabi, mirá cómo está la tabla de la Fórmula 1.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Instituto vs River, por los playoffs del Torneo Clausura 2026, EN VIVO: a qué hora juegan, formaciones y cómo ver el partido",
-          "link": "https://www.clarin.com/deportes/instituto-vs-river-playoffs-torneo-clausura-2026-vivo-hora-juegan-formaciones-ver-partido_0_V0SwM2vDcq.html",
-          "resumen": "La Gloria recibe al Millonario en el Estadio Monumental Presidente Perón por los cuartos de final. Seguí toda la cobertura por Clarín.",
+          "titulo": "Everton vs Liverpool, EN VIVO: cómo va, resultado y minuto a minuto del clásico por la Premier League",
+          "link": "https://www.clarin.com/deportes/everton-vs-liverpool-vivo-va-resultado-minuto-minuto-clasico-premier-league_0_f0MCeI4SaC.html",
+          "resumen": "Se trata del denominado \"clásico de Merseyside\", por la fecha 12 de la Liga de Inglaterra. Seguí la cobertura en Clarín.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Estudiantes vs. Palmeiras, por la final de la Copa Libertadores, en vivo",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/estudiantes-la-plata/estudiantes-vs-palmeiras-por-la-final-de-la-copa-libertadores-en-vivo-nid28112026/",
-          "resumen": "En el Centenario de Montevideo, el conjunto pincharrata busca el quinto trofeo continental; transmiten Fox Sports, Telefé y Disney+ Premium",
+          "titulo": "Así quedó la tabla de posiciones de la Fórmula 1 2026, tras el triunfo de Kimi Antonelli en el GP de Qatar",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/asi-quedo-la-tabla-de-posiciones-de-la-formula-1-2026-tras-el-triunfo-de-kimi-antonelli-en-el-gp-de-nid29112026/",
+          "resumen": "El italiano ganó por décima vez en el año y sacó aun más ventaja en un torneo del ya se coronó campeón de pilotos; Max Verstappen se aseguró el subcampeonato",
           "fuente": "La Nación"
         }
       ]
