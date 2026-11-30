@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "29 de noviembre de 2026",
-    "generada": "18:21",
+    "fecha": "30 de noviembre de 2026",
+    "generada": "22:58",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "España vota en unas elecciones en las que se está registrando la mayor participación de la historia en democracia",
-            "link": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-            "resumen": "España celebra elecciones generales, en unos comicios anticipados convocados por el presidente. Los principales candidatos son el propio Sánchez (PSOE), Alberto Núñez Feijóo (PP) y Santiago Abascal (Vox).",
+            "titulo": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
+            "link": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas…",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "España marca el inicio de un superciclo electoral en Europa",
-            "link": "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html",
-            "resumen": "La altura de la ola ultra se medirá en el continente en los próximos meses tras las derrotas de Trump en Estados Unidos y Bolsonaro en Brasil",
+            "titulo": "El conservador Ulf Kristersson es reelegido primer ministro en Suecia tras el fracaso del centroizquierda para formar Gobierno",
+            "link": "https://elpais.com/internacional/2026-11-30/el-conservador-ulf-kristersson-es-reelegido-primer-ministro-en-suecia-tras-el-fracaso-del-centroizquierda-para-formar-gobierno.html",
+            "resumen": "El mandatario logra la investidura en una votación parlamentaria en la que se ha abstenido la ultraderecha",
             "fuente": "El País"
           },
           {
-            "titulo": "Informe desde Madrid: los bulos de los discursos de los partidos de la derecha",
-            "link": "https://www.france24.com/es/video/20261129-informe-desde-madrid-los-bulos-de-los-discursos-de-los-partidos-de-la-derecha",
-            "resumen": "La campaña electoral de las elecciones anticipada estuvo marcada por los bulos de los candidatos, especialmente por los líderes de los partidos de derecha y de extrema derecha. Mientras el líder del PP, Alberto Núñez Feijóo, expresaba su…",
+            "titulo": "España en gráficos: ¿Qué deja el 29N?",
+            "link": "https://www.france24.com/es/programas/en-contexto/20261130-espa%C3%B1a-en-gr%C3%A1ficos-qu%C3%A9-deja-el-29n",
+            "resumen": "En nuestra sección 'En Contexto' visualizamos en gráficos el país que deja la elección del domingo en España. El mapa de la distribución del voto muestra una ola azul del Partido Popular (PP) con pocas excepciones en Cataluña y País…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Una España dividida acude a las urnas este domingo en unas elecciones en las que Pedro Sánchez busca una vez más ser el gran sobreviviente",
-            "link": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia.",
+            "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
+            "link": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
+            "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "El centroderecha francés se asoma a una lucha fratricida para buscar un candidato unitario",
-            "link": "https://elpais.com/internacional/2026-11-29/el-centroderecha-frances-se-asoma-a-una-lucha-fratricida-para-buscar-un-candidato-unitario.html",
-            "resumen": "El alcalde de Cannes, David Lisnard, una suerte de Milei a la francesa, es hoy la figura emergente de la derecha y la nueva esperanza para derrotar a Marine Le Pen en una hipotética segunda vuelta",
+            "titulo": "Nicolas Sarkozy, condenado a cinco años de cárcel por asociación ilícita para obtener financiación del régimen libio de Gadafi",
+            "link": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+            "resumen": "El expresidente francés ya había sido sentenciado en septiembre de 2025. El juez deja en suspenso la entrada en prisión hasta que se resuelva el último recurso presentado por el exmandatario",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "De qué sirve tener a españoles en el corazón del poder económico europeo",
-            "link": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
-            "resumen": "El próximo nombramiento de Cos al frente del BCE se suma al de Ribera en la Comisión Europea y Calviño en el Banco Europeo de Inversiones, pero la mejora de la influencia no pasa por la defensa de los intereses nacionales",
+            "titulo": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
+            "link": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
+            "resumen": "La Comisión Europea no detalla cuánto dinero detraerá pero dice que España ha incumplido siete compromisos de los 148 a examen",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
-            "link": "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html",
-            "resumen": "La presión del presidente para lograr la vuelta de Jensen Huang al frente de Nvidia culmina una serie de interferencias sistemáticas en los sectores públicos y privados sin visos de acabar",
+            "titulo": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
+            "link": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
+            "resumen": "Los desembolsos de las Administraciones crecen un 52% desde 2018 y supusieron el año pasado el 45,3% del PIB",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
-            "link": "https://elpais.com/economia/negocios/2026-11-29/amy-montagne-presidenta-de-nike-nuestro-futuro-pasa-por-volver-a-poner-al-deportista-en-el-centro.html",
-            "resumen": "La ejecutiva de la marca deportiva se muestra orgullosa del auge del deporte entre las mujeres. “Están cambiando el juego”, dice",
+            "titulo": "Cómo pagar el Estado del bienestar: el próximo Gobierno se enfrenta al gran reto de las economías europeas",
+            "link": "https://elpais.com/economia/2026-11-30/como-pagar-el-estado-del-bienestar-el-proximo-gobierno-se-enfrenta-al-gran-reto-de-las-economias-europeas.html",
+            "resumen": "El Ejecutivo entrante tendrá que lidiar con nuevas inversiones públicas en vivienda, infraestructuras y servicios con menos margen fiscal",
             "fuente": "El País"
           }
         ]
@@ -78,33 +78,33 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
+            "titulo": "La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados",
+            "link": "https://elpais.com/ciencia/2026-11-30/la-mayor-revista-cientifica-del-mundo-dispara-las-alarmas-50000-estudios-al-ano-chapuzas-con-ia-y-cientos-de-millones-de-euros-ingresados.html",
+            "resumen": "La cabecera ‘Scientific Reports’, en la que han publicado más de un millón de investigadores, está bajo sospecha por su crecimiento explosivo",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+            "link": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+            "resumen": "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos",
+            "fuente": "El País"
+          },
+          {
             "titulo": "De las sondas a los ‘taikonautas’: China acelera para dar su gran salto a la Luna",
             "link": "https://elpais.com/ciencia/2026-11-29/de-las-sondas-a-los-taikonautas-china-acelera-para-dar-su-gran-salto-a-la-luna.html",
             "resumen": "Pekín trabaja en una misión tripulada al satélite con el horizonte de llegar antes de 2030 y prepara una futura estación de investigación en el polo sur lunar, como sus competidores estadounidenses",
             "fuente": "El País"
           },
           {
-            "titulo": "Una avalancha de robots humanoides chinos en busca de empleo para hacer la colada, planchar o cocinar un filete",
-            "link": "https://elpais.com/tecnologia/2026-11-28/una-avalancha-de-robots-humanoides-chinos-en-busca-de-empleo-para-hacer-la-colada-planchar-o-cocinar-un-filete.html",
-            "resumen": "La nueva generación de autómatas asiáticos, de los que ya se fabrican decenas de miles de unidades, promete resolver múltiples tareas cotidianas",
+            "titulo": "La tecnología de la guerra ‘low cost’ trastorna el poder disuasorio de los Estados: “Con un dron de 3.600 euros, puedes cargarte un tanque de 9 millones”",
+            "link": "https://elpais.com/tecnologia/2026-11-30/la-tecnologia-de-la-guerra-low-cost-trastorna-el-poder-disuasorio-de-los-estados-con-un-dron-de-3600-euros-puedes-cargarte-un-tanque-de-9-millones.html",
+            "resumen": "Drones, lanchas rápidas reconvertidas y sin tripulación, así como GPS o las conexiones Starlink han transformado la capacidad de disuasión militar de los países",
             "fuente": "El País"
           },
           {
             "titulo": "Lourdes Prieto, experta en ADN de la policía: “Con una servilleta, podemos estimar la edad, el color de piel y el origen de la persona que la usó”",
             "link": "https://elpais.com/ciencia/2026-11-29/lourdes-prieto-experta-en-adn-de-la-policia-con-una-servilleta-podemos-estimar-la-edad-el-color-de-piel-y-el-origen-de-la-persona-que-la-uso.html",
             "resumen": "La bióloga pide cambios legislativos para poder investigar las características físicas y el árbol genealógico de un sospechoso a partir del material genético dejado en la escena de un delito grave",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Rebelión científica tras el anuncio de un colaborador de OpenAI que asegura haber resuelto el gran problema de la física",
-            "link": "https://elpais.com/ciencia/2026-11-27/rebelion-cientifica-tras-el-anuncio-de-un-colaborador-de-openai-que-asegura-haber-resuelto-el-gran-problema-de-la-fisica.html",
-            "resumen": "Ven Chandrasekaran, de Stanford, propone una descripción de la gravedad cuántica, difundida y aplaudida por Sam Altman en redes. La élite del campo la cuestiona y la tacha de operación de márketing",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Guillermo Cabezas, experto en abejas: “Un niño que no mata a un bicho, para mí es un logro conseguido”",
-            "link": "https://elpais.com/clima-y-medio-ambiente/2026-11-28/guillermo-cabezas-experto-en-abejas-un-nino-que-no-mata-a-un-bicho-para-mi-es-un-logro-conseguido.html",
-            "resumen": "El equipo coordinado por este biólogo logró que cuatro tipos de abejorros fueran considerados en peligro de extinción en el Catálogo Español de Especies Amenazadas",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Goleada y golpe de líder en Riazor",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004256983/deportivo-barcelona-liga.html",
-            "resumen": "El Barcelona no desaprovechó la oportunidad de dar un golpe sobre la mesa y ganó en Riazor. A excepción de diez minutos en los que al Dépor le impulsó la fe, los azulgranas fueron muy superiores. Controlaron el partido y desplegaron su…",
+            "titulo": "Fortuño salva un punto para un Espanyol congelado",
+            "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261130/1004257585/espanyol-getafe.html",
+            "resumen": "El Espanyol se estrelló este frío lunes en la telaraña del Getafe y no pudo vencer en un RCDE Stadium que se empieza a olvidar de cantar una victoria en casa pues el 17 de agosto (único triunfo local) queda lejos.",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "El segundo punto, en juego: Alcaraz, obligado a ganar a Cobolli",
-            "link": "https://www.mundodeportivo.com/tenis/copa-davis/20261129/1004256686/espana-italia-directo-copa-davis-final-partidos-alcaraz-jodar-vivo.html",
-            "resumen": "",
+            "titulo": "Ya hay fecha y hora para el Barça-Real Sociedad",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html",
+            "resumen": "LaLiga hizo público este lunes la programación oficial de fecha y hora de los partidos correspondientes a la jornada 17ª del campeonato 2026-27. E l FC Barcelona , actual líder del torneo, recibirá a la Real Sociedad en el Sportify Camp…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,40 +147,40 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "November 29, 2026",
-    "generada": "18:21",
+    "fecha": "November 30, 2026",
+    "generada": "22:58",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-            "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+            "titulo": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+            "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+            "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+            "resumen": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+            "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+            "resumen": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
+            "fuente": "N.Y. Times"
+          },
+          {
+            "titulo": "What Spain's election means for Europe",
+            "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
             "fuente": "BBC"
           },
           {
             "titulo": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
             "link": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
             "resumen": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "Live Updates: Spain Votes in Snap Election That Could Topple Sánchez",
-            "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-            "resumen": "Polls indicated that a right-wing bloc could win Sunday’s elections, potentially unseating Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-            "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-            "resumen": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
-            "link": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
-            "resumen": "The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid? Lana Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary…",
             "fuente": "The Guardian"
           }
         ]
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-            "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+            "titulo": "Should I fix my energy bill? Four things to consider as prices soar",
+            "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Who will reap the riches of the AI Gilded Age?",
-            "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-            "resumen": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been…",
+            "titulo": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
+            "link": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+            "resumen": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offs Paul Saunders believed in Amazon . Thanks to the online shopping giant, his home goods business had transformed from a garage experiment into…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
-            "link": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
-            "resumen": "The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+            "titulo": "A White House Ally Could Soon Assume Watchdog Role",
+            "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
+            "resumen": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-            "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
+            "titulo": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+            "resumen": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
             "fuente": "BBC"
           },
           {
-            "titulo": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-            "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-            "resumen": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior…",
+            "titulo": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+            "link": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+            "resumen": "Investigation will look into if private equity investments into $40bn US market have increased costs to families California ’s new consumer agency has opened an investigation into whether private equity’s multibillion-dollar investment in…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,33 +224,33 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Flood risk and travel warning as heavy rain to hit Scotland",
-            "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+            "titulo": "Los Angeles braces for 'life-threatening' storms and flash floods",
+            "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
             "fuente": "BBC"
           },
           {
-            "titulo": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-            "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
-            "resumen": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers…",
+            "titulo": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+            "link": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+            "resumen": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "A.I. Has Upended Math. Is Physics Next?",
-            "link": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
-            "resumen": "The need to test theories in the world will limit what the technology can do on its own. But physicists say it’s becoming increasingly skilled — and useful.",
+            "titulo": "How Many Species Still Exist?",
+            "link": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html",
+            "resumen": "And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-            "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+            "titulo": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
+            "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
-            "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
-            "resumen": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problems The mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than…",
+            "titulo": "Starwatch: the beauty of the Pleiades reaches peak visibility",
+            "link": "https://www.theguardian.com/science/2026/nov/30/starwatch-pleiades-star-cluster-visibility-night-sky",
+            "resumen": "Look for a misty patch of light this week in the constellation of Taurus that sharpens into a cluster of stars Concluding our trilogy of naked-eye counting challenges for November, this week we are going to count the stars in one of the…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
+            "titulo": "Man City contact Pro Ref over five incidents in Arsenal draw",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Arsenal v Manchester City: Premier League – live",
-            "link": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
-            "resumen": "⚽️ Premier League updates from the 4.30pm GMT kick-off ⚽️ Live match centre | Latest table | Follow us on BlueSky Declan Rice is the shock absentee from the Arsenal team. He picked up a dead leg in the Champions League game against…",
+            "titulo": "Deshaun Watson’s disastrous Browns career looks over after season-ending injury",
+            "link": "https://www.theguardian.com/sport/2026/nov/30/deshaun-watsons-disastrous-browns-career-looks-over-after-season-ending-injury",
+            "resumen": "QB suffered injuries during Sunday’s game Contract expires at end of season Career in Cleveland dogged by injury and controversy Cleveland Browns quarterback Deshaun Watson will miss the rest of the season with a fractured left tibial…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Antonelli wins in Qatar after offering victory to Russell",
-            "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
+            "titulo": "VAR-style manager challenges set for EFL Trophy trial",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+            "resumen": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
             "fuente": "BBC"
           },
           {
-            "titulo": "NFL week 12: Falcons v Vikings, Ravens v Texans, Saints v Bengals, and more – live",
-            "link": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
-            "resumen": "Howard Bryant: Rodgers exposes the NFL’s underbelly Tagovailoa released by Falcons | And message Graham It’s GOOD! Ravens 0-3 Texans 11:30, 1st quarter K Fairbairn 41 yard field goal Continue reading...",
+            "titulo": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
+            "link": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+            "resumen": "Rather than bemoan a system that broadcasters love in age of endless content, City should use their rage over the Gyökeres incident to fuel their season “The monkey’s out of the bottle, man.” “That’s not, like, even an expression.”…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "'I am here to win' - O'Sullivan targets ninth UK title",
-            "link": "https://www.bbc.co.uk/sport/snooker/articles/cm1wrl7e7g30o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Ronnie O'Sullivan delivers a statement of intent by advancing past Jack Lisowski 6-4 into the second round of the UK Championship.",
+            "titulo": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
             "fuente": "BBC"
           }
         ]
