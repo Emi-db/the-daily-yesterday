@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "30 de noviembre de 2026",
-    "generada": "22:58",
+    "fecha": "2 de diciembre de 2026",
+    "generada": "07:21",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
-            "link": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas…",
+            "titulo": "El vacío que deja la salida de Pedro Sánchez dentro de la izquierda en la escena internacional",
+            "link": "https://www.bbc.com/mundo/articles/c3rrgk725yy8o?at_medium=RSS&at_campaign=rss",
+            "resumen": "El mandatario español Pedro Sánchez se convirtió durante los últimos años en un referente de la política socialdemócrata y progresista en el mundo. Ante su salida del poder no parece haber un claro sucesor en la izquierda europea o global.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "El conservador Ulf Kristersson es reelegido primer ministro en Suecia tras el fracaso del centroizquierda para formar Gobierno",
-            "link": "https://elpais.com/internacional/2026-11-30/el-conservador-ulf-kristersson-es-reelegido-primer-ministro-en-suecia-tras-el-fracaso-del-centroizquierda-para-formar-gobierno.html",
-            "resumen": "El mandatario logra la investidura en una votación parlamentaria en la que se ha abstenido la ultraderecha",
+            "titulo": "Europa aumenta las compras de gas licuado ruso al filo de la prohibición total",
+            "link": "https://elpais.com/internacional/2026-12-02/europa-aumenta-las-compras-de-gas-licuado-ruso-al-filo-de-la-prohibicion-total.html",
+            "resumen": "Los Veintisiete transfieren más de 10.000 millones al consorcio gasista siberiano Yamal LNG en lo que va de año, un récord desde los días más crudos de la crisis energética",
             "fuente": "El País"
           },
           {
-            "titulo": "España en gráficos: ¿Qué deja el 29N?",
-            "link": "https://www.france24.com/es/programas/en-contexto/20261130-espa%C3%B1a-en-gr%C3%A1ficos-qu%C3%A9-deja-el-29n",
-            "resumen": "En nuestra sección 'En Contexto' visualizamos en gráficos el país que deja la elección del domingo en España. El mapa de la distribución del voto muestra una ola azul del Partido Popular (PP) con pocas excepciones en Cataluña y País…",
+            "titulo": "20 años de France 24: nuestros periodistas relatan la guerra en Ucrania",
+            "link": "https://www.france24.com/es/video/20261202-20-a%C3%B1os-de-france-24-nuestros-periodistas-relatan-la-guerra-en-ucrania",
+            "resumen": "\"Cuando Vladímir Putin pronunció ese discurso, comprendí que iba a atacar\". El 24 de febrero de 2022, Rusia lanzó una invasión a gran escala de Ucrania. . Desde entonces, los equipos de France 24 han cubierto la guerra, desde las grandes…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
-            "link": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
-            "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos.",
+            "titulo": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+            "link": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
+            "resumen": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Nicolas Sarkozy, condenado a cinco años de cárcel por asociación ilícita para obtener financiación del régimen libio de Gadafi",
-            "link": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
-            "resumen": "El expresidente francés ya había sido sentenciado en septiembre de 2025. El juez deja en suspenso la entrada en prisión hasta que se resuelva el último recurso presentado por el exmandatario",
+            "titulo": "Una flota de drones ‘invisibles’ kamikaze intimida a Rusia en su ruta para transportar armas",
+            "link": "https://elpais.com/internacional/2026-12-02/una-flota-de-drones-invisibles-kamikaze-intimida-a-rusia-en-su-ruta-para-transportar-armas.html",
+            "resumen": "El hundimiento de una corbeta rusa en Libia obliga a otro convoy vinculado a la industria de defensa a dar media vuelta en el Mediterráneo. Los materiales y geometría de estas lanchas de ataque permite sortear los radares de los barcos",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
-            "link": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
-            "resumen": "La Comisión Europea no detalla cuánto dinero detraerá pero dice que España ha incumplido siete compromisos de los 148 a examen",
+            "titulo": "Siete empresas de banca y petróleo copan el 60% del aumento de los beneficios",
+            "link": "https://elpais.com/economia/2026-12-02/hacienda-desvela-una-recaudacion-record-por-los-beneficios-de-grandes-bancos-y-petroleras.html",
+            "resumen": "La Agencia Tributaria registra una recaudación récord en el impuesto de sociedades y detecta una alta concentración de las ganancias. El dato coincide con las expectativas de la banca de que el nuevo Gobierno revise el impuesto…",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
-            "link": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
-            "resumen": "Los desembolsos de las Administraciones crecen un 52% desde 2018 y supusieron el año pasado el 45,3% del PIB",
+            "titulo": "El gigante de cruceros MSC redobla su apuesta por Barcelona y reabre el debate sobre el turismo masivo",
+            "link": "https://elpais.com/economia/2026-12-02/el-gigante-de-cruceros-msc-redobla-su-apuesta-por-barcelona-y-reabre-el-debate-sobre-el-turismo-masivo.html",
+            "resumen": "La empresa italosuiza envió el domingo desde el puerto de Le Havre (Francia) un barco que navegará en la capital catalana desde el 4 de diciembre",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Cómo pagar el Estado del bienestar: el próximo Gobierno se enfrenta al gran reto de las economías europeas",
-            "link": "https://elpais.com/economia/2026-11-30/como-pagar-el-estado-del-bienestar-el-proximo-gobierno-se-enfrenta-al-gran-reto-de-las-economias-europeas.html",
-            "resumen": "El Ejecutivo entrante tendrá que lidiar con nuevas inversiones públicas en vivienda, infraestructuras y servicios con menos margen fiscal",
+            "titulo": "Los empresarios advierten al próximo gobierno de que España necesita más mano de obra extranjera",
+            "link": "https://elpais.com/economia/2026-12-01/los-empresarios-advierten-al-proximo-gobierno-de-que-espana-necesita-mas-mano-de-obra-extranjera.html",
+            "resumen": "Las asociaciones patronales esperan que Vox suavice su posición en migración si entra en el ejecutivo",
             "fuente": "El País"
           }
         ]
@@ -78,33 +78,33 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados",
-            "link": "https://elpais.com/ciencia/2026-11-30/la-mayor-revista-cientifica-del-mundo-dispara-las-alarmas-50000-estudios-al-ano-chapuzas-con-ia-y-cientos-de-millones-de-euros-ingresados.html",
-            "resumen": "La cabecera ‘Scientific Reports’, en la que han publicado más de un millón de investigadores, está bajo sospecha por su crecimiento explosivo",
+            "titulo": "Katerina Harvati, premio mundial Albert Einstein: “La ciencia no es un lujo. Es la única vía para fortalecer nuestras sociedades“",
+            "link": "https://elpais.com/ciencia/2026-12-02/katerina-harvati-premio-mundial-albert-einstein-la-ciencia-no-es-un-lujo-es-la-unica-via-para-fortalecer-nuestras-sociedades.html",
+            "resumen": "La paleoantropóloga griega ha sido distinguida por sus aportes a la evolución, las migraciones y los procesos de adaptación de los homínidos",
             "fuente": "El País"
           },
           {
-            "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
-            "link": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
-            "resumen": "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos",
+            "titulo": "TikTok sigue ofreciendo vídeos de abuso sexual infantil tras el inicio de la investigación judicial",
+            "link": "https://elpais.com/tecnologia/2026-12-02/tiktok-sigue-ofreciendo-videos-de-abuso-sexual-infantil-tras-el-inicio-de-la-investigacion-judicial.html",
+            "resumen": "La mayoría de términos de búsqueda de material pedófilo en la red social que encontró Maldita.es en su investigación siguen activos",
             "fuente": "El País"
           },
           {
-            "titulo": "De las sondas a los ‘taikonautas’: China acelera para dar su gran salto a la Luna",
-            "link": "https://elpais.com/ciencia/2026-11-29/de-las-sondas-a-los-taikonautas-china-acelera-para-dar-su-gran-salto-a-la-luna.html",
-            "resumen": "Pekín trabaja en una misión tripulada al satélite con el horizonte de llegar antes de 2030 y prepara una futura estación de investigación en el polo sur lunar, como sus competidores estadounidenses",
+            "titulo": "Científicos belgas logran con IA que la cerveza sin alcohol sepa como la original",
+            "link": "https://elpais.com/ciencia/2026-12-01/cientificos-belgas-logran-con-ia-que-la-cerveza-sin-alcohol-sepa-como-la-original.html",
+            "resumen": "Una combinación de sustancias naturales le devuelve el aroma, cuerpo, sabor en boca y hasta la sensación alcohólica",
             "fuente": "El País"
           },
           {
-            "titulo": "La tecnología de la guerra ‘low cost’ trastorna el poder disuasorio de los Estados: “Con un dron de 3.600 euros, puedes cargarte un tanque de 9 millones”",
-            "link": "https://elpais.com/tecnologia/2026-11-30/la-tecnologia-de-la-guerra-low-cost-trastorna-el-poder-disuasorio-de-los-estados-con-un-dron-de-3600-euros-puedes-cargarte-un-tanque-de-9-millones.html",
-            "resumen": "Drones, lanchas rápidas reconvertidas y sin tripulación, así como GPS o las conexiones Starlink han transformado la capacidad de disuasión militar de los países",
+            "titulo": "Francis Halzen, ganador del Nobel de Física por un experimento que nunca ha visitado: “No sería posible ahora, es demasiado arriesgado”",
+            "link": "https://elpais.com/ciencia/2026-12-01/francis-halzen-ganador-del-nobel-de-fisica-por-un-experimento-que-nunca-ha-visitado-no-seria-posible-ahora-es-demasiado-arriesgado.html",
+            "resumen": "El científico belga ideó IceCube, un telescopio de un kilómetro cuadrado enterrado bajo el hielo de la Antártida, que descubrió los primeros neutrinos cósmicos",
             "fuente": "El País"
           },
           {
-            "titulo": "Lourdes Prieto, experta en ADN de la policía: “Con una servilleta, podemos estimar la edad, el color de piel y el origen de la persona que la usó”",
-            "link": "https://elpais.com/ciencia/2026-11-29/lourdes-prieto-experta-en-adn-de-la-policia-con-una-servilleta-podemos-estimar-la-edad-el-color-de-piel-y-el-origen-de-la-persona-que-la-uso.html",
-            "resumen": "La bióloga pide cambios legislativos para poder investigar las características físicas y el árbol genealógico de un sospechoso a partir del material genético dejado en la escena de un delito grave",
+            "titulo": "Acabar con la privacidad para luchar contra la pedofilia: la controvertida propuesta de la UE vuelve a estar sobre la mesa",
+            "link": "https://elpais.com/tecnologia/2026-12-01/acabar-con-la-privacidad-para-luchar-contra-la-pedofilia-la-controvertida-propuesta-de-la-ue-vuelve-a-estar-sobre-la-mesa.html",
+            "resumen": "La presidencia irlandesa del Consejo trata de recuperar el proyecto, que ya ha sido frenado en otras ocasiones y que España apoya, sin especificar si implicará escanear todas las comunicaciones de los ciudadanos",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Fortuño salva un punto para un Espanyol congelado",
-            "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261130/1004257585/espanyol-getafe.html",
-            "resumen": "El Espanyol se estrelló este frío lunes en la telaraña del Getafe y no pudo vencer en un RCDE Stadium que se empieza a olvidar de cantar una victoria en casa pues el 17 de agosto (único triunfo local) queda lejos.",
+            "titulo": "El Barça, a dar otro golpe a la Liga ante el Atlético y con el morbo de Julián Álvarez",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258114/barca-dar-golpe-liga-atletico-morbo-julian-alvarez.html",
+            "resumen": "Después de que el pasado fin de semana el Barça lograra distanciarse del Real Madrid a seis puntos, después de su goleada al Deportivo en Riazor (1-5) y de que los blancos pincharan sorpresivamente ante el Alavés (1-2), el equipo de Flick…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Ya hay fecha y hora para el Barça-Real Sociedad",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html",
-            "resumen": "LaLiga hizo público este lunes la programación oficial de fecha y hora de los partidos correspondientes a la jornada 17ª del campeonato 2026-27. E l FC Barcelona , actual líder del torneo, recibirá a la Real Sociedad en el Sportify Camp…",
+            "titulo": "Horario, canal y dónde ver por TV el FC Barcelona - Atlético",
+            "link": "https://www.mundodeportivo.com/horarios/futbol/20261129/1004257065/horario-canal-ver-tv-fc-barcelona-atletico-madrid-laliga-ea-sports.html",
+            "resumen": "Se disputa un duelo directo por el liderato de LaLiga EA Sports, donde el FC Barcelona llega con un ritmo espectacular contra un Atlético que quiere dar la sorpresa en el Camp Nou. El partido se juega adelantado de la jornada 23 de…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,40 +147,40 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "November 30, 2026",
-    "generada": "22:58",
+    "fecha": "December 2, 2026",
+    "generada": "07:21",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-            "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+            "titulo": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+            "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+            "resumen": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+            "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+            "resumen": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week.…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+            "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+            "resumen": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+            "fuente": "N.Y. Times"
+          },
+          {
+            "titulo": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+            "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+            "resumen": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
             "fuente": "BBC"
           },
           {
             "titulo": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
             "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
             "resumen": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
-            "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
-            "resumen": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "What Spain's election means for Europe",
-            "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
-            "link": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
-            "resumen": "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his…",
             "fuente": "The Guardian"
           }
         ]
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Should I fix my energy bill? Four things to consider as prices soar",
-            "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+            "titulo": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+            "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+            "resumen": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
             "fuente": "BBC"
           },
           {
-            "titulo": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-            "link": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-            "resumen": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offs Paul Saunders believed in Amazon . Thanks to the online shopping giant, his home goods business had transformed from a garage experiment into…",
+            "titulo": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+            "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+            "resumen": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for over 50 years, died ‘peacefully’, son Howard says Warren Buffett, the famed investor and philanthropist, died Tuesday aged 96, Berkshire Hathaway announced in a statement.…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "A White House Ally Could Soon Assume Watchdog Role",
-            "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
-            "resumen": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
+            "titulo": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+            "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+            "resumen": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-            "resumen": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+            "titulo": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+            "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
             "fuente": "BBC"
           },
           {
-            "titulo": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
-            "link": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
-            "resumen": "Investigation will look into if private equity investments into $40bn US market have increased costs to families California ’s new consumer agency has opened an investigation into whether private equity’s multibillion-dollar investment in…",
+            "titulo": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+            "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+            "resumen": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,9 +224,9 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Los Angeles braces for 'life-threatening' storms and flash floods",
-            "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+            "titulo": "'Gnarly' storm causes flash flooding and rescues across southern California",
+            "link": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+            "resumen": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
             "fuente": "BBC"
           },
           {
@@ -236,21 +236,21 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "How Many Species Still Exist?",
-            "link": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html",
-            "resumen": "And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.",
+            "titulo": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+            "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+            "resumen": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
-            "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock.",
+            "titulo": "England's waste mountains are growing. Why are they so hard to stop?",
+            "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
             "fuente": "BBC"
           },
           {
-            "titulo": "Starwatch: the beauty of the Pleiades reaches peak visibility",
-            "link": "https://www.theguardian.com/science/2026/nov/30/starwatch-pleiades-star-cluster-visibility-night-sky",
-            "resumen": "Look for a misty patch of light this week in the constellation of Taurus that sharpens into a cluster of stars Concluding our trilogy of naked-eye counting challenges for November, this week we are going to count the stars in one of the…",
+            "titulo": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
+            "link": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
+            "resumen": "Ross, home to just 400 people, is hoping to trade on its biggest asset – the night sky – to attract astrotourists Get our breaking news email , free app or daily news podcast A tiny town in the middle of Tasmania is celebrating turning…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Man City contact Pro Ref over five incidents in Arsenal draw",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+            "titulo": "Did Man City make a mistake in selling Trafford to Leeds?",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+            "resumen": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Deshaun Watson’s disastrous Browns career looks over after season-ending injury",
-            "link": "https://www.theguardian.com/sport/2026/nov/30/deshaun-watsons-disastrous-browns-career-looks-over-after-season-ending-injury",
-            "resumen": "QB suffered injuries during Sunday’s game Contract expires at end of season Career in Cleveland dogged by injury and controversy Cleveland Browns quarterback Deshaun Watson will miss the rest of the season with a fractured left tibial…",
+            "titulo": "Deshaun Watson’s Browns career has been terrible. So has the discussion of his alleged assaults | Melissa Jacobs",
+            "link": "https://www.theguardian.com/sport/2026/dec/01/deshaun-watson-nfl-cleveland-browns",
+            "resumen": "The quarterback was the subject of serious claims by more than two dozen women. Yet many would have you believe he was a plucky underdog story As a tearful Deshaun Watson was carted off the field on Sunday in Cleveland with a…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "VAR-style manager challenges set for EFL Trophy trial",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-            "resumen": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
+            "titulo": "Staying in London for 53 days - how Arsenal schedule compares to rivals",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+            "resumen": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
             "fuente": "BBC"
           },
           {
-            "titulo": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
-            "link": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
-            "resumen": "Rather than bemoan a system that broadcasters love in age of endless content, City should use their rage over the Gyökeres incident to fuel their season “The monkey’s out of the bottle, man.” “That’s not, like, even an expression.”…",
+            "titulo": "Major League Baseball lockout to begin as owners and players hit impasse",
+            "link": "https://www.theguardian.com/sport/2026/dec/01/major-league-baseball-lockout",
+            "resumen": "Commissioner Rob Manfred says owners will lock out players seeking a salary cap during collective bargaining Major League Baseball will come to a halt with its 10th work stoppage early Wednesday after Commissioner Rob Manfred announced…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Tactics, January spending and financial fears as Man Utd face relegation fight",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+            "titulo": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
             "fuente": "BBC"
           }
         ]

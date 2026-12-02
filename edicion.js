@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "30 de noviembre de 2026",
-  "generada": "22:58",
+  "fecha": "2 de diciembre de 2026",
+  "generada": "07:21",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Adoctrinamiento en Zárate: el Gobierno exige saber qué medidas tomará la Provincia para evitar la propaganda política en escuelas",
-          "link": "https://www.clarin.com/politica/adoctrinamiento-zarate-gobierno-exige-saber-medidas-tomara-provincia-evitar-propaganda-politica-escuelas_0_d5o3KLGvm3.html",
-          "resumen": "La controversia surgió a partir de una grabación donde se elogiaba la administración kirchnerista y al Gobierno bonaerense durante una entrega de computadoras a estudiantes con discapacidad. Ante ello, las autoridades educativas…",
+          "titulo": "Diputados: el oficialismo confía en que tiene los números para un dictamen exprés de la reforma electoral que suspende las PASO",
+          "link": "https://www.clarin.com/politica/diputados-oficialismo-confia-numeros-dictamen-expres-reforma-electoral-suspende-paso_0_M4VLNdmO96.html",
+          "resumen": "El proyecto será debatido este miércoles en las comisiones de Asuntos Constitucionales y Justicia. La Libertad Avanza también quiere destrabar el proyecto de Biocombustibles. Apuntan a aprobar todo en una megasesión, con la Ley Malvinas…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El Gobierno denunció una operación aérea no autorizada entre Punta Arenas y las Islas Malvinas",
-          "link": "https://www.lanacion.com.ar/politica/el-gobierno-denuncio-una-operacion-aerea-no-autorizada-entre-punta-arenas-y-las-islas-malvinas-nid30112026/",
-          "resumen": "A través de un comunicado, el Ejecutivo advirtió que la aeronave no presentó un plan de vuelo aprobado ni estableció contacto con las autoridades durante su recorrido",
+          "titulo": "Javier Milei y sus medidas, en vivo: el Gobierno cerró un nuevo acuerdo con el BID y avanza con la suspensión de las PASO",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-gobierno-cerro-un-nuevo-acuerdo-con-el-bid-y-avanza-con-la-nid02122026/",
+          "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "El Gobierno denunció adoctrinamiento en una escuela bonaerense y le pidió explicaciones a la gestión de Kicillof",
-          "link": "https://www.infobae.com/politica/2026/11/30/el-gobierno-denuncio-adoctrinamiento-en-una-escuela-bonaerense-y-le-pidio-explicaciones-a-la-gestion-de-kicillof/",
-          "resumen": "Ocurrió en un acto escolar en Zárate, donde el presidente del Concejo Deliberante Leandro Matilla participó de la entrega de computadoras y destacó que fue una política de Estado durante la presidencia de Cristina Kirchner discontinuada…",
+          "titulo": "Fentanilo mortal: la Cámara Federal confirmó el procesamiento de los 13 primeros imputados y avaló lo actuado en primera instancia",
+          "link": "https://www.infobae.com/politica/2026/12/02/fentanilo-mortal-la-camara-federal-confirmo-el-procesamiento-de-los-13-primeros-imputados-y-avalo-lo-actuado-en-primera-instancia/",
+          "resumen": "La resolución es un avance clave hacia el juicio oral. Las defensas de los acusados por la fabricación y distribución del anestésico contaminado de HLB Pharma intentaron invalidar la investigación del juez Ernesto Kreplak. Los camaristas…",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Damon Albarn visitó a las Abuelas de Plaza de Mayo y cantó un tema de Gorillaz con Estela de Carlotto",
-          "link": "https://www.clarin.com/politica/damon-albarn-visito-abuelas-plaza-mayo-canto-tema-gorillaz-estela-carlotto_0_VAjUEa8nJa.html",
-          "resumen": "Tras su paso por los escenarios de Córdoba y Buenos Aires, el líder de Blur se acercó a la casa de las Abuelas. En redes se compartieron fotos y videos del encuentro, donde también estuvo León Gieco.",
+          "titulo": "Presupuesto: en la oposición admiten que tienen poco margen si Milei veta el financiamiento universitario",
+          "link": "https://www.clarin.com/politica/presupuesto-oposicion-admiten-margen-milei-veta-financiamiento-universitario_0_DBdpjxk1WC.html",
+          "resumen": "Es que el oficialismo tiene el número para avalar el veto del Presidente al artículo que elevó las partidas para las universidades. La UCR y Patricia Bullrich desalientan la posibilidad de modificar la versión aprobada en Diputados. Este…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Javier Milei y sus medidas, EN VIVO: el presidente dijo que “la Argentina pisa fuerte en el mundo”",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-argentina-tuvo-un-mes-de-julio-muy-malo-nid30112026/",
-          "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+          "titulo": "Murió Hugo Curto, exintendente de Tres de Febrero",
+          "link": "https://www.lanacion.com.ar/politica/murio-hugo-curto-exintendente-de-tres-de-febrero-nid01122026/",
+          "resumen": "Tenía 88 años y estuvo a cargo del municipio entre 1991 y 2015, cuando fue desplazado por Diego Valenzuela; también fue diputado nacional y dirigente de la UOM",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "Caputo busca financiamiento por US$ 7.000 millones de una agencia de crédito del Gobierno de EE.UU.",
-          "link": "https://www.clarin.com/economia/caputo-busca-financiamiento-us-7000-millones-agencia-credito-gobierno-eeuu_0_ZdOXMis7MP.html",
-          "resumen": "Luis Caputo y Santiago Bausili se reunieron con autoridades del EXIM Bank y el embajador estadounidense, Peter Lamelas. Buscan avanzar con la ejecución del acuerdo marco firmado en septiembre pasado para financiar proyectos de minerales…",
+          "titulo": "Los 5 consejos de inversión de Warren Buffett para ganar dinero a largo plazo sin especular",
+          "link": "https://www.clarin.com/economia/5-consejos-inversion-warren-buffett-ganar-dinero-largo-plazo-especular_0_RKijQYwte8.html",
+          "resumen": "El magnate, conocido como 'Oráculo de Omaha', murió este martes a los 96 años. Las recomendaciones del gurú de las finanzas: de la regla que nunca se debe olvidar a las dos enfermedades \"supercontagiosas\".",
           "fuente": "Clarín"
         },
         {
-          "titulo": "La paradoja del atraso: por qué los países menos desarrollados podrían tener más para ganar con la IA",
-          "link": "https://www.lanacion.com.ar/economia/la-paradoja-del-atraso-por-que-los-paises-menos-desarrollados-podrian-tener-mas-para-ganar-con-la-ia-nid30112026/",
-          "resumen": "Una economista del Banco Mundial sostiene que la tecnología podría conseguir en diez años avances que de otro modo llevarían un siglo; las oportunidades para América Latina, la carrera por las inversiones y los obstáculos que enfrenta la…",
+          "titulo": "“Arranqué con US$1 millón”: llegó a Hungría antes de la caída del comunismo, fundó una bodega y vende miles de botellas de vino",
+          "link": "https://www.lanacion.com.ar/economia/campo/arranque-con-us1-millon-llego-a-hungria-antes-de-la-caida-del-comunismo-fundo-una-bodega-y-vende-nid02122026/",
+          "resumen": "Carlos Alberto Coelho produce medio millón de botellas anuales en tierras de ese país; también avanzó en la gastronomía y el real estate",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Recaudación en alerta: cedió la coparticipación en noviembre y el IVA sumó 13 meses en baja, con una caída del 10%",
-          "link": "https://www.ambito.com/economia/recaudacion-alerta-cedio-la-coparticipacion-noviembre-y-el-iva-sumo-13-meses-baja-una-caida-del-10-n6350972",
-          "resumen": "Las provincias recibieron en total $6,67 billones en el undécimo mes del año, lo que marcó una baja del 4% real respecto de igual período del año pasado.",
+          "titulo": "Wall Street, tasas y dólar: los 10 pronósticos de Bank of America para la economía y los mercados en 2027",
+          "link": "https://www.ambito.com/economia/wall-street-tasas-y-dolar-los-10-pronosticos-bank-of-america-la-y-los-mercados-2027-n6351498",
+          "resumen": "BofA Global Research prevé un crecimiento económico mundial sostenido en 2027, impulsado por una continua y sólida inversión en IA. El sólido crecimiento del PBI y de los beneficios, junto con valoraciones más atractivas, debería…",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "El embajador de EE.UU. dijo que la Casa Blanca no objetará el uso del swap con China para el pago de la deuda",
-          "link": "https://www.clarin.com/economia/embajador-eeuu-dijo-casa-blanca-objetara-uso-swap-china-pago-deuda_0_Q4i7BHdpPY.html",
-          "resumen": "Peter Lamelas dijo que EE.UU. no obstaculizará la operación. Es un giro respecto a su negativa fuerte de que el gigante asiático incremente su relación con Argentina. Aunque no garantizó fondos, dice que tanto el partido republicano como…",
+          "titulo": "La deuda que el Fondo de Asistencia Laboral saca a la luz",
+          "link": "https://www.clarin.com/economia/deuda-fondo-asistencia-laboral-saca-luz_0_FTbH1Wz6LA.html",
+          "resumen": "Para el autor de esta columna muchos sostienen que el FAL no cambia cuánto se paga ni a quién, que tampoco reemplaza la indemnización ni elimina los juicios porque el régimen de despido sigue siendo el mismo. Pero lo que sí cambia es la…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "China: las supermáquinas para el agro, la minería y el petróleo y gas que anticipan el futuro",
-          "link": "https://www.lanacion.com.ar/economia/campo/china-las-supermaquinas-para-el-agro-la-mineria-y-el-petroleo-y-gas-que-anticipan-el-futuro-nid30112026/",
-          "resumen": "En el gigante asiático hay oportunidades para las empresas argentinas que buscan abastecerse de tecnología y exportar",
+          "titulo": "“Área de prevención”: confirmaron un brote de gripe aviar en la provincia de Buenos Aires",
+          "link": "https://www.lanacion.com.ar/economia/campo/area-de-prevencion-confirmaron-un-brote-de-gripe-aviar-en-la-provincia-de-buenos-aires-nid01122026/",
+          "resumen": "El Senasa detectó la enfermedad en aves de traspatio en el partido de Esteban Echeverría y activó medidas para evitar la propagación del virus; el hallazgo no afecta el estatus sanitario del país ni las operaciones comerciales",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "María Corina Machado presentó su plan para Venezuela: auditará la deuda y apunta a un megaplan de inversiones energéticas",
-          "link": "https://www.clarin.com/mundo/maria-corina-machado-presento-plan-venezuela-auditara-deuda-apunta-megaplan-inversiones-energeticas_0_eTAkjsPw8T.html",
-          "resumen": "La propuesta busca captar 200.000 millones de dólares para el sector energético y auditar la deuda externa antes de renegociarla con el Fondo Monetario Internacional y el Banco Mundial. El esquema contempla licitaciones transparentes,…",
+          "titulo": "Intensas lluvias vinculadas a El Niño provocan inundaciones en Los Ángeles: autos bajo el agua, gente atrapada y rescates en helicóptero",
+          "link": "https://www.clarin.com/mundo/intensas-lluvias-vinculadas-nino-provocan-inundaciones-angeles-autos-agua-gente-atrapada-rescates-helicoptero_0_F45Jce1TlR.html",
+          "resumen": "También se registraron cierres de caminos, mientras que una persona estaba desaparecida tras ser arrastrada por la corriente. Los socorristas rescataron a cinco personas y dos perros.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Y Pedro Sánchez tiró la toalla",
-          "link": "https://www.lanacion.com.ar/el-mundo/y-pedro-sanchez-tiro-la-toalla-nid30112026/",
-          "resumen": "Los españoles ponen fin a una década de intensa polarización política y abren una etapa inédita, con Feijóo en La Moncloa y Vox convertido en un actor decisivo del nuevo escenario",
+          "titulo": "Kim Jong-un aseguró que estrechar lazos con China es su “primera tarea estratégica”",
+          "link": "https://www.lanacion.com.ar/el-mundo/kim-jong-un-aseguro-que-estrechar-lazos-con-china-es-su-primera-tarea-estrategica-nid02122026/",
+          "resumen": "El líder norcoreano mantuvo una reunión con Xi Jinping en la que destacó la importancia de fortalecer las relaciones bilaterales",
           "fuente": "La Nación"
         },
         {
-          "titulo": "La renuncia de Pedro Sánchez cómo líder del PSOE: ¿Se abre una amenaza judicial sin fueros parlamentarios?",
-          "link": "https://www.clarin.com/mundo/renuncia-pedro-sanchez-lider-psoe-abre-amenaza-judicial-fueros-parlamentarios_0_7DFSuU8zls.html",
-          "resumen": "Tras admitir la derrota electoral frente a Alberto Núñez Feijóo, el mandatario comunicó su renuncia a la secretaría general del partido y a la presidencia de la Internacional Socialista. Además, resolvió no asumir su banca en el Congreso…",
+          "titulo": "De Barack Obama a Bill Gates: empresarios y políticos despidieron a Warren Buffett y lo recordaron como \"un mentor\" de las finanzas",
+          "link": "https://www.clarin.com/mundo/bill-gates-mostro-destrozado-muerte-warren-buffett-personas-importantes-vida_0_LNYZJevvu4.html",
+          "resumen": "El expresidente compartió en su mensaje los detalles de su último encuentro con el magnate. El fundador de Microsoft calificó como su \"mentor\" y \"figura paterna\" al famoso inversor, que falleció a los 96 años. Los mensajes de los…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Quién ganó las elecciones generales de España 2026",
-          "link": "https://www.lanacion.com.ar/el-mundo/resultados-en-vivo-de-las-elecciones-en-espana-como-van-las-generales-para-presidente-2026-nid29112026/",
-          "resumen": "El PP logró 132 escaños; PSOE, 116; y Vox, 52; después de ocho años en La Moncloa, el presidente Pedro Sánchez pierde el poder; Alberto Núñez Feijóo (PP) quedó posicionado para ser el próximo mandatario; los detalles en la nota",
+          "titulo": "Murió a los 96 años Warren Buffett, el legendario oráculo de las inversiones que creó un imperio financiero",
+          "link": "https://www.lanacion.com.ar/el-mundo/murio-a-los-96-anos-warren-buffett-el-legendario-guru-de-las-inversores-nid01122026/",
+          "resumen": "Al frente de Berkshire Hathaway durante seis décadas, convirtió una empresa textil en un compañía de más de un billón de dólares; con una filosofía de inversión basada en la paciencia y la sencillez, fue uno de los empresarios más…",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Antes de dar explicaciones en el Congreso, Jensen Huang anunció que Nvidia endurece controles para evitar el desvío de chips a China",
-          "link": "https://www.clarin.com/mundo/dar-explicaciones-congreso-jensen-huang-anuncio-nvidia-endurece-controles-evitar-desvio-chips-china_0_Nrnfryr7fD.html",
-          "resumen": "\"Reforzamos nuestros programas de cumplimiento y los mecanismos de control para proteger la tecnología estadounidense\", sostuvo el CEO. Esta semana comparecerá por el escándalo de su amante, señalada como presunta espía china.",
+          "titulo": "Récord de incendios en el Amazonas: en noviembre se registró la peor cifra en dos décadas",
+          "link": "https://www.clarin.com/mundo/record-incendios-amazonas-noviembre-registro-peor-cifra-decadas_0_xVqBsHJTaG.html",
+          "resumen": "El INPE contabilizó 21.638 focos durante noviembre en el sector brasileño de la selva, la cifra mensual más alta reportada desde 2004. Las autoridades denuncian que las quemas son provocadas intencionalmente y el avance del humo ya obligó…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Preocupación por el estado del campo de juego del estadio de La Plata: cómo es el plan de 12 días para recuperarlo para la final del Torneo Clausura",
-          "link": "https://www.clarin.com/deportes/preocupacion-estado-campo-juego-estadio-plata-plan-12-dias-recuperarlo-final-torneo-clausura_0_psqXx9yo2Y.html",
-          "resumen": "La AFA reinauguró el escenario, un año después de tomar posesión tras un acuerdo con el Gobierno provincial. En el histórico amistoso de la Selección femenina contra Alemania, al césped no se lo vio bien estéticamente. Según la…",
+          "titulo": "Escándalo en Brasil: Jorginho, estrella del Flamengo, dio doping en la semifinal de la Copa Libertadores contra Estudiantes de La Plata",
+          "link": "https://www.clarin.com/deportes/escandalo-brasil-jorginho-estrella-flamengo-dio-doping-semifinal-copa-libertadores-estudiantes-plata_0_gAycfSDBsh.html",
+          "resumen": "El brasileño que fue campeón de la Eurocopa con Italia en 2021, falló un penal en la definición contra el Pincha. Tendrá que presentarse ante la Conmebol y, de ser declarado culpable, podría ser suspendido hasta por dos años.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Enner Valencia y los secretos de una preparación física que desafía el paso del tiempo",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/enner-valencia-y-los-secretos-de-una-preparacion-fisica-que-desafia-el-paso-del-tiempo-nid30112026/",
-          "resumen": "El ecuatoriano trabaja en una disciplina que le permite potenciar sus saltos y seguir marcando diferencias a los 37 años",
+          "titulo": "Carlos Tevez reveló que estuvo a un paso de jugar en Real Madrid: “Había firmado un precontrato”",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/carlos-tevez-revelo-que-estuvo-a-un-paso-de-jugar-en-real-madrid-habia-firmado-un-precontrato-nid02122026/",
+          "resumen": "El exdelantero relató que, tras ganar la Champions League 2008, fue pretendido por el club español; finalmente, el Merengue terminó incorporando a Cristiano Ronaldo",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Miles de corredores contra el calor: la adidas HyperNight 10K cerró la temporada de running",
-          "link": "https://www.ole.com.ar/running/miles-runners-corredores-despedir-ano-adidas-hyperboost-carrera-puerto-madero_0_xjdJzr1BoB.html",
-          "resumen": "La segunda edición de la carrera nocturna por Puerto Madero contó con más de 7.000 runners para despedir el 2026.",
+          "titulo": "Boca y Platense ya están en la Libertadores 2027: por qué la Copa Argentina no define el cupo",
+          "link": "https://www.ole.com.ar/copa-argentina/boca-platense-cupos-libertadores-copa-argentina-2027_0_3iO5PtPPaB.html",
+          "resumen": "Independientemente de lo que suceda en la final, tanto el Xeneize como el Calamar tienen asegurado un cupo en la máxima competencia continental. ¿A qué se debe?",
           "fuente": "Olé"
         },
         {
-          "titulo": "Pochettino no encuentra respuestas en Manchester United: dos goleadas consecutivas, protestas de los hinchas y el fantasma del descenso",
-          "link": "https://www.clarin.com/deportes/pochettino-encuentra-respuestas-manchester-united-goleadas-consecutivas-protestas-hinchas-fantasma-descenso_0_ulBtDQrAQK.html",
-          "resumen": "El entrenador argentino acumula tres partidos sin victorias desde su llegada a Old Trafford y su equipo está penúltimo en la Premier League. Defendió su decisión de dar la cara ante los fanáticos y reclamó participación en el próximo…",
+          "titulo": "Punto de partida para el 101° Argentino de ajedrez: la atracción de Faustino Oro, el récord que busca Diego Flores y un mix de la \"vieja guardia\" con jóvenes talentosos",
+          "link": "https://www.clarin.com/deportes/punto-partida-101-argentino-ajedrez-atraccion-faustino-oro-record-busca-diego-flores-mix-vieja-guardia-jovenes-talentosos_0_nEdFhCEPWq.html",
+          "resumen": "El tradicional campeonato tuvo su ceremonia inaugural en la Casa de Gobierno de la Provincia de Buenos Aires. El torneo se llevará a cabo del miércoles 2 al viernes 11 en La Plata. Lo jugarán 12 ajedrecistas, incluidos seis grandes…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "De Fuerte Apache a la selección argentina: Tobías Goytía, la joya de River que marcó un golazo en el Mundial Sub 17",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/de-fuerte-apache-a-la-seleccion-argentina-tobias-goytia-la-joya-de-river-que-marco-un-golazo-en-el-nid30112026/",
-          "resumen": "Se inició en el fútbol en el club apadrinado por Carlos Tevez y el Millonario lo blindó con una cláusula de rescisión de 100 millones de euros",
+          "titulo": "Bianchi revivió una anécdota desconocida de la final de la Copa Intercontinental con Vélez: “No me di cuenta”",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/bianchi-revivio-una-anecdota-desconocida-de-la-final-de-la-copa-intercontinental-con-velez-no-me-di-nid02122026/",
+          "resumen": "El exentrenador multicampeón con Boca y el Fortín rememoró un particular episodio del partido que el equipo de Liniers le ganó al Milan de Italia en 1994",
           "fuente": "La Nación"
         }
       ]
