@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "2 de diciembre de 2026",
-    "generada": "07:21",
+    "fecha": "3 de diciembre de 2026",
+    "generada": "12:07",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "El vacío que deja la salida de Pedro Sánchez dentro de la izquierda en la escena internacional",
-            "link": "https://www.bbc.com/mundo/articles/c3rrgk725yy8o?at_medium=RSS&at_campaign=rss",
-            "resumen": "El mandatario español Pedro Sánchez se convirtió durante los últimos años en un referente de la política socialdemócrata y progresista en el mundo. Ante su salida del poder no parece haber un claro sucesor en la izquierda europea o global.",
+            "titulo": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+            "link": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
+            "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Europa aumenta las compras de gas licuado ruso al filo de la prohibición total",
-            "link": "https://elpais.com/internacional/2026-12-02/europa-aumenta-las-compras-de-gas-licuado-ruso-al-filo-de-la-prohibicion-total.html",
-            "resumen": "Los Veintisiete transfieren más de 10.000 millones al consorcio gasista siberiano Yamal LNG en lo que va de año, un récord desde los días más crudos de la crisis energética",
+            "titulo": "El laberinto judicial de Sarkozy: el expresidente francés tiene dos condenas firmes y tres procesos pendientes",
+            "link": "https://elpais.com/internacional/2026-12-03/el-laberinto-judicial-de-nicolas-sarkozy.html",
+            "resumen": "El exdirigente conservador ha estado implicado en otras seis investigaciones en las que ha quedado exculpado o ha declarado solo como testigo",
             "fuente": "El País"
           },
           {
-            "titulo": "20 años de France 24: nuestros periodistas relatan la guerra en Ucrania",
-            "link": "https://www.france24.com/es/video/20261202-20-a%C3%B1os-de-france-24-nuestros-periodistas-relatan-la-guerra-en-ucrania",
-            "resumen": "\"Cuando Vladímir Putin pronunció ese discurso, comprendí que iba a atacar\". El 24 de febrero de 2022, Rusia lanzó una invasión a gran escala de Ucrania. . Desde entonces, los equipos de France 24 han cubierto la guerra, desde las grandes…",
+            "titulo": "Un ataque ruso mata a cuatro personas en Kiev mientras Ucrania lanza un ataque masivo con drones",
+            "link": "https://www.france24.com/es/europa/20261203-un-ataque-ruso-mata-a-cuatro-personas-en-kiev-mientras-ucrania-lanza-un-ataque-masivo-con-drones",
+            "resumen": "Un ataque ruso contra Kiev, la capital de Ucrania, mató a cuatro personas este jueves, informó el alcalde, Vitali Klitschko. El ministerio de Defensa ruso afirmó que sus fuerzas derribaron unos 918 drones lanzados por Ucrania durante la…",
             "fuente": "France 24"
           },
           {
-            "titulo": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
-            "link": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
-            "resumen": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
+            "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
+            "link": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
+            "resumen": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\".",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Una flota de drones ‘invisibles’ kamikaze intimida a Rusia en su ruta para transportar armas",
-            "link": "https://elpais.com/internacional/2026-12-02/una-flota-de-drones-invisibles-kamikaze-intimida-a-rusia-en-su-ruta-para-transportar-armas.html",
-            "resumen": "El hundimiento de una corbeta rusa en Libia obliga a otro convoy vinculado a la industria de defensa a dar media vuelta en el Mediterráneo. Los materiales y geometría de estas lanchas de ataque permite sortear los radares de los barcos",
+            "titulo": "Noruega destituye al presidente del Comité del Nobel de la Paz tras tres años en el cargo",
+            "link": "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html",
+            "resumen": "El Partido Laborista se oponía a la continuidad de Jorgen Watne Frydnes por su polémico papel al frente de la sociedad que controla la isla de Utoya, según la prensa local",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "Siete empresas de banca y petróleo copan el 60% del aumento de los beneficios",
-            "link": "https://elpais.com/economia/2026-12-02/hacienda-desvela-una-recaudacion-record-por-los-beneficios-de-grandes-bancos-y-petroleras.html",
-            "resumen": "La Agencia Tributaria registra una recaudación récord en el impuesto de sociedades y detecta una alta concentración de las ganancias. El dato coincide con las expectativas de la banca de que el nuevo Gobierno revise el impuesto…",
+            "titulo": "Garamendi insta a Vox a “dejar de ser populista” e insiste en que “hay sitio” para más extranjeros",
+            "link": "https://elpais.com/economia/2026-12-03/garamendi-insta-a-vox-a-dejar-de-ser-populista-e-insiste-en-que-hay-sitio-para-mas-extranjeros.html",
+            "resumen": "El presidente de la CEOE contesta a las críticas de la ultraderecha. La patronal de la construcción dice que la “velocidad de la solución” del problema de la vivienda depende de “la disponibilidad de mano de obra”",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "El gigante de cruceros MSC redobla su apuesta por Barcelona y reabre el debate sobre el turismo masivo",
-            "link": "https://elpais.com/economia/2026-12-02/el-gigante-de-cruceros-msc-redobla-su-apuesta-por-barcelona-y-reabre-el-debate-sobre-el-turismo-masivo.html",
-            "resumen": "La empresa italosuiza envió el domingo desde el puerto de Le Havre (Francia) un barco que navegará en la capital catalana desde el 4 de diciembre",
+            "titulo": "¿En qué trabajan los extranjeros regularizados? Del 18% de la hostelería al 5% de la industria",
+            "link": "https://elpais.com/economia/2026-12-03/en-que-trabajan-los-extranjeros-regularizados-del-18-de-la-hosteleria-al-5-de-la-industria.html",
+            "resumen": "Estos empleados se concentran en algunas de las actividades más precarias, mientras continúan las críticas de Vox a los empresarios por defender la conveniencia de reclutar más mano de obra foránea",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Los empresarios advierten al próximo gobierno de que España necesita más mano de obra extranjera",
-            "link": "https://elpais.com/economia/2026-12-01/los-empresarios-advierten-al-proximo-gobierno-de-que-espana-necesita-mas-mano-de-obra-extranjera.html",
-            "resumen": "Las asociaciones patronales esperan que Vox suavice su posición en migración si entra en el ejecutivo",
+            "titulo": "Las herencias disparan el número de multimillonarios hasta un máximo histórico",
+            "link": "https://elpais.com/economia/2026-12-03/las-herencias-disparan-el-numero-de-multimillonarios-hasta-un-maximo-historico.html",
+            "resumen": "El patrimonio de los megarricos españoles registra el mayor aumento de Europa occidental y casi el 70% de ellos procede de fortunas familiares, según UBS",
             "fuente": "El País"
           }
         ]
@@ -78,33 +78,33 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "Katerina Harvati, premio mundial Albert Einstein: “La ciencia no es un lujo. Es la única vía para fortalecer nuestras sociedades“",
-            "link": "https://elpais.com/ciencia/2026-12-02/katerina-harvati-premio-mundial-albert-einstein-la-ciencia-no-es-un-lujo-es-la-unica-via-para-fortalecer-nuestras-sociedades.html",
-            "resumen": "La paleoantropóloga griega ha sido distinguida por sus aportes a la evolución, las migraciones y los procesos de adaptación de los homínidos",
+            "titulo": "Los secretos del huevo, al descubierto: así logra ser duro por fuera y frágil por dentro",
+            "link": "https://elpais.com/ciencia/2026-12-02/los-secretos-del-huevo-al-descubierto-asi-logra-ser-duro-por-fuera-y-fragil-por-dentro.html",
+            "resumen": "Un estudio muestra cómo la conexión de la cáscara exterior con la membrana interior y su geometría lo hacen resistente, pero rompible por el polluelo",
             "fuente": "El País"
           },
           {
-            "titulo": "TikTok sigue ofreciendo vídeos de abuso sexual infantil tras el inicio de la investigación judicial",
-            "link": "https://elpais.com/tecnologia/2026-12-02/tiktok-sigue-ofreciendo-videos-de-abuso-sexual-infantil-tras-el-inicio-de-la-investigacion-judicial.html",
-            "resumen": "La mayoría de términos de búsqueda de material pedófilo en la red social que encontró Maldita.es en su investigación siguen activos",
+            "titulo": "Bruselas acusa a Meta de falta de control sobre los anuncios fraudulentos en Instagram y Facebook",
+            "link": "https://elpais.com/tecnologia/2026-12-03/bruselas-acusa-a-meta-de-falta-de-control-sobre-los-anuncios-fraudulentos-en-instagram-y-facebook.html",
+            "resumen": "La Comisión exige al gigante tecnológico medidas para corregir la situación como mecanismos para saber “quién está detrás de los anuncios” o formar a verificadores",
             "fuente": "El País"
           },
           {
-            "titulo": "Científicos belgas logran con IA que la cerveza sin alcohol sepa como la original",
-            "link": "https://elpais.com/ciencia/2026-12-01/cientificos-belgas-logran-con-ia-que-la-cerveza-sin-alcohol-sepa-como-la-original.html",
-            "resumen": "Una combinación de sustancias naturales le devuelve el aroma, cuerpo, sabor en boca y hasta la sensación alcohólica",
+            "titulo": "Llega la era de los agentes de IA: “Es como un secretario personal superinteligente que me pone a huevo tomar una decisión”",
+            "link": "https://elpais.com/tecnologia/2026-12-02/llega-la-era-de-los-agentes-de-ia-es-como-un-secretario-personal-superinteligente-que-me-pone-a-huevo-tomar-una-decision.html",
+            "resumen": "OpenAI estrena en la UE los dots, la apuesta de la compañía para que su inteligencia artificial haga tareas de manera autónoma más allá de conversar",
             "fuente": "El País"
           },
           {
-            "titulo": "Francis Halzen, ganador del Nobel de Física por un experimento que nunca ha visitado: “No sería posible ahora, es demasiado arriesgado”",
-            "link": "https://elpais.com/ciencia/2026-12-01/francis-halzen-ganador-del-nobel-de-fisica-por-un-experimento-que-nunca-ha-visitado-no-seria-posible-ahora-es-demasiado-arriesgado.html",
-            "resumen": "El científico belga ideó IceCube, un telescopio de un kilómetro cuadrado enterrado bajo el hielo de la Antártida, que descubrió los primeros neutrinos cósmicos",
+            "titulo": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet por un avance de la IA que amenaza a la seguridad",
+            "link": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html",
+            "resumen": "Las organizaciones piden cambiar el cifrado que protege algunas de las actividades más comunes en la red: comprar con tarjeta o usar la banca ‘online’",
             "fuente": "El País"
           },
           {
-            "titulo": "Acabar con la privacidad para luchar contra la pedofilia: la controvertida propuesta de la UE vuelve a estar sobre la mesa",
-            "link": "https://elpais.com/tecnologia/2026-12-01/acabar-con-la-privacidad-para-luchar-contra-la-pedofilia-la-controvertida-propuesta-de-la-ue-vuelve-a-estar-sobre-la-mesa.html",
-            "resumen": "La presidencia irlandesa del Consejo trata de recuperar el proyecto, que ya ha sido frenado en otras ocasiones y que España apoya, sin especificar si implicará escanear todas las comunicaciones de los ciudadanos",
+            "titulo": "Una petición al nuevo Gobierno: mantengan el Ministerio de Ciencia",
+            "link": "https://elpais.com/ciencia/2026-12-03/una-peticion-al-nuevo-gobierno-mantengan-el-ministerio-de-ciencia.html",
+            "resumen": "Seis propuestas para situar la investigación, el conocimiento y la tecnología en el centro de la política económica del país",
             "fuente": "El País"
           }
         ]
@@ -113,33 +113,33 @@ const EDICION_MUNDO = {
         "nombre": "Deportes",
         "notas": [
           {
-            "titulo": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
-            "link": "https://www.marca.com/paralimpicos/2026/11/26/reina-letizia-juega-boccia-zarzuela-langui.html",
-            "resumen": "El cantante, actor y director de cine es miembro de la selección nacional de esta disciplina paralímpica",
+            "titulo": "Una bandera rusa siete años después",
+            "link": "https://www.marca.com/natacion/mundial/2026/12/02/bandera-rusa-siete-anos-despues.html",
+            "resumen": "Alex Kornev, oro en 50 mariposa, simboliza una nueva y controvertida era",
             "fuente": "Marca"
           },
           {
-            "titulo": "El Barça, a dar otro golpe a la Liga ante el Atlético y con el morbo de Julián Álvarez",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258114/barca-dar-golpe-liga-atletico-morbo-julian-alvarez.html",
-            "resumen": "Después de que el pasado fin de semana el Barça lograra distanciarse del Real Madrid a seis puntos, después de su goleada al Deportivo en Riazor (1-5) y de que los blancos pincharan sorpresivamente ante el Alavés (1-2), el equipo de Flick…",
+            "titulo": "Lamine, de recital en recital antes del susto sin consecuencias",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258583/lamine-recital-recital-susto-consecuencias.html",
+            "resumen": "Y Lamine volvió a bailar, aunque la fiesta tuvo su suspense y alivio al final al confirmar Hansi Flick que lo cambió en el minuto 60 por cansancio. Nada de lesión. El ‘10’ del Barça , que venía de exhibirse en Riazor , protagonizó otro…",
             "fuente": "Mundo Deportivo"
           },
           {
-            "titulo": "McGregor anuncia su regreso: \"La rodilla está a punto y el cuerpo a pleno rendimiento\"",
-            "link": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html",
-            "resumen": "Tras sufrir una grave lesión en el ligamento cruzado el pasado julio, 'The Notorious' ya está preparado para cerrar su combate de despedida con la UFC en 2027",
+            "titulo": "La advertencia de Gabriel Rufián ante una posible abstención del PSOE para un Gobierno del PP en solitario: \"Un respeto\"",
+            "link": "https://www.marca.com/tiramillas/politica/2026/12/02/advertencia-gabriel-rufian-posible-abstencion-psoe-gobierno-pp-solitario-respeto.html",
+            "resumen": "El dirigente señala que el error de 2016 marcó un precedente negativo",
             "fuente": "Marca"
           },
           {
-            "titulo": "Horario, canal y dónde ver por TV el FC Barcelona - Atlético",
-            "link": "https://www.mundodeportivo.com/horarios/futbol/20261129/1004257065/horario-canal-ver-tv-fc-barcelona-atletico-madrid-laliga-ea-sports.html",
-            "resumen": "Se disputa un duelo directo por el liderato de LaLiga EA Sports, donde el FC Barcelona llega con un ritmo espectacular contra un Atlético que quiere dar la sorpresa en el Camp Nou. El partido se juega adelantado de la jornada 23 de…",
+            "titulo": "Flick: \"Lamine estaba cansado, no está lesionado\"",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258545/flick-lamine-cansado-no-lesionado.html",
+            "resumen": "Hansi Flick , técnico del FC Barcelona , respiró tranquilo e hizo respirar tranquilos a todos los culés. Nada más acabar el encuentro ante el Atlético de Madrid , el entrenador azulgrana dio una muy buena noticia, que se sumaba al triunfo…",
             "fuente": "Mundo Deportivo"
           },
           {
-            "titulo": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\"",
-            "link": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html",
-            "resumen": "Pondrá la chispa necesaria para intentar evitar un Indonesia 2025",
+            "titulo": "\"Los que hemos jugado al fútbol sabemos que cuando arrastras el pie...\"",
+            "link": "https://www.marca.com/futbol/primera-division/2026/12/02/laporta-madrid-dedique-hablar.html",
+            "resumen": "Joan Laporta atendió a los medios en la previa del Barça-Atleti",
             "fuente": "Marca"
           }
         ]
@@ -147,40 +147,40 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 2, 2026",
-    "generada": "07:21",
+    "fecha": "December 3, 2026",
+    "generada": "12:07",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-            "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-            "resumen": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+            "titulo": "Tech companies issue urgent call for advanced security over AI threat",
+            "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+            "resumen": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-            "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-            "resumen": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week.…",
+            "titulo": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+            "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+            "resumen": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-            "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-            "resumen": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+            "titulo": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+            "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+            "resumen": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-            "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+            "titulo": "Record-breaking El Niño pushes global temperatures to new heights",
+            "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+            "resumen": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-            "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-            "resumen": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be…",
+            "titulo": "Ibrahim Mahama tops annual art power list for second consecutive year",
+            "link": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+            "resumen": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the…",
             "fuente": "The Guardian"
           }
         ]
@@ -189,34 +189,34 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-            "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-            "resumen": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+            "titulo": "Petrol prices fall 16p in November in biggest monthly drop on record",
+            "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-            "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
-            "resumen": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for over 50 years, died ‘peacefully’, son Howard says Warren Buffett, the famed investor and philanthropist, died Tuesday aged 96, Berkshire Hathaway announced in a statement.…",
+            "titulo": "From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops",
+            "link": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
+            "resumen": "‘Oracle of Omaha’ spent more than six decades buying shares in some of world’s most familiar brands Warren Buffett, famed investor and philanthropist, dies aged 96 Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom During…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
-            "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
-            "resumen": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
+            "titulo": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+            "link": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+            "resumen": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-            "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-            "fuente": "BBC"
+            "titulo": "Bari Weiss radically overhauled 60 Minutes. So far, it hasn’t moved the needle with viewers",
+            "link": "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
+            "resumen": "The first 10 episodes of the show were down 15% in total average viewership from last season, but executive producer Nick Bilton says he’s not worried When Nick Bilton, a journalist best known for writing about technology, surprised the…",
+            "fuente": "The Guardian"
           },
           {
-            "titulo": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-            "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-            "resumen": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of…",
-            "fuente": "The Guardian"
+            "titulo": "The Woman at the Center of the Nvidia Spy Saga",
+            "link": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+            "resumen": "Our reporter explains what we know about Alice Huang, who U.S. officials believe spied on Jensen Huang during their affair.",
+            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -224,33 +224,33 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "'Gnarly' storm causes flash flooding and rescues across southern California",
-            "link": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
-            "resumen": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+            "titulo": "Botswana investigates deaths of over 40 elephants after water pump failure",
+            "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Patients in England could get blood test to identify their ‘mystery’ cancers",
-            "link": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
-            "resumen": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary…",
+            "titulo": "Lightning strikes could increase 140% as world heats up, study finds",
+            "link": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
+            "resumen": "New forecast says global incidence of cloud-to-ground lightning could soar by end of century As the world heats up, lightning could strike more than twice as often, a study has revealed. The new numbers far outstrip previous estimates and…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
-            "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
-            "resumen": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+            "titulo": "The World’s Largest Wildlife Crossing Opens Near Los Angeles",
+            "link": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html",
+            "resumen": "The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "England's waste mountains are growing. Why are they so hard to stop?",
-            "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+            "titulo": "Farmers could be 'legally exposed' unless water pollution rules approved",
+            "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
             "fuente": "BBC"
           },
           {
-            "titulo": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
-            "link": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
-            "resumen": "Ross, home to just 400 people, is hoping to trade on its biggest asset – the night sky – to attract astrotourists Get our breaking news email , free app or daily news podcast A tiny town in the middle of Tasmania is celebrating turning…",
+            "titulo": "The best science, tech and nature books of 2026",
+            "link": "https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026",
+            "resumen": "From the invention of chemistry to tech fascism and the complex life and legacy of Stephen Hawking – plus reasons to feel hopeful about climate change This has been a feast of a year for science books, and particularly for chemistry,…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Did Man City make a mistake in selling Trafford to Leeds?",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
-            "resumen": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+            "titulo": "Pro Ref admits VAR error over Gyokeres handball",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Deshaun Watson’s Browns career has been terrible. So has the discussion of his alleged assaults | Melissa Jacobs",
-            "link": "https://www.theguardian.com/sport/2026/dec/01/deshaun-watson-nfl-cleveland-browns",
-            "resumen": "The quarterback was the subject of serious claims by more than two dozen women. Yet many would have you believe he was a plucky underdog story As a tearful Deshaun Watson was carted off the field on Sunday in Cleveland with a…",
+            "titulo": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
+            "link": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+            "resumen": "It says VAR should have asked for on-field review No apology to City in relation to their five complaints Pro Ref has told Manchester City the video assistant referee decision not to recommend an on-field review after a potential handball…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Staying in London for 53 days - how Arsenal schedule compares to rivals",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
+            "titulo": "Bielle-Biarrey to miss Six Nations after leg break",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3174zeprqr4o?at_medium=RSS&at_campaign=rss",
+            "resumen": "France's superstar wing Louis Bielle-Biarrey sustained the leg injury in the Nations Championship final win over South Africa.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Major League Baseball lockout to begin as owners and players hit impasse",
-            "link": "https://www.theguardian.com/sport/2026/dec/01/major-league-baseball-lockout",
-            "resumen": "Commissioner Rob Manfred says owners will lock out players seeking a salary cap during collective bargaining Major League Baseball will come to a halt with its 10th work stoppage early Wednesday after Commissioner Rob Manfred announced…",
+            "titulo": "Gil and Harrison send Revs over Union as LAFC and Son’s season ends in St Louis: MLS roundup",
+            "link": "https://www.theguardian.com/football/2026/dec/02/mls-playoffs-roundup-revolution-philadelphia-union-lafc-st-louis-earthquakes-dynamo",
+            "resumen": "New England advance to face Columbus Crew St Louis City will play at FC Dallas in Western semi-final San Jose Earthquakes advance with win over Houston Carles Gil drove in a brilliant 89th-minute free-kick to send the New England…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+            "titulo": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+            "resumen": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
             "fuente": "BBC"
           }
         ]
