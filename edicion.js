@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "3 de diciembre de 2026",
-  "generada": "12:07",
+  "fecha": "4 de diciembre de 2026",
+  "generada": "18:30",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "La Cámara Federal cerró la denuncia de Pagano contra Lemoine por insultos en redes y le impuso el pago de las costas del juicio",
-          "link": "https://www.clarin.com/politica/camara-federal-cerro-denuncia-pagano-lemoine-insultos-redes-impuso-pago-costas-juicio_0_Cg3S4sv60t.html",
-          "resumen": "Pagano no se presentó a la audiencia. Alegó que tenía reunión de Comisión en Diputados, pero los jueces no postergaron la audiencia y dieron por desistida la apelación. En primera instancia, el fiscal Carlos Stornelli consideró que los…",
+          "titulo": "Javier Milei habló de un Mercosur \"vetusto\" y advirtió: \"Cuando haya coincidencias iremos juntos y cuando no, cada país seguirá su camino\"",
+          "link": "https://www.clarin.com/politica/javier-milei-hablo-mercosur-vetusto-advirtio-coincidencias-iremos-juntos-pais-seguira-camino_0_T4lNnXCmmE.html",
+          "resumen": "El presidente argentino defendió las negociaciones individuales de los países que integran el bloque regional. Argentina asumirá la presidencia pro témpore del Mercosur tras este encuentro en Montevideo.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Javier Milei y sus medidas, en VIVO: el Presidente dijo que “la minería les va a dar autonomía” a las provincias",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-mineria-les-va-a-dar-autonomia-a-las-nid03122026/",
-          "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+          "titulo": "Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la presidencia del Mercosur",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-continua-la-discusion-por-el-presupuesto-universitario-y-la-nid04122026/",
+          "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo",
-          "link": "https://www.infobae.com/politica/2026/12/03/un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/",
-          "resumen": "Será el jueves 10 de diciembre por la tarde. Lo organizó el intendente local Javier Gastón. La dirigencia opositora buscará dar un mensaje de convivencia. Habrá presencia de la UCR",
+          "titulo": "Tensión en el Mercosur: Milei advirtió que no tolerará vetos a los acuerdos individuales y Lula anunció que Brasil negociará por su cuenta con otros países",
+          "link": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/",
+          "resumen": "Ambos mandatarios se cruzaron en Montevideo luego de una serie de incidentes que escalaron hasta la actual crisis diplomática. No hubo saludo formal. La Argentina asumió la presidencia pro tempore del bloque",
           "fuente": "Infobae"
         },
         {
-          "titulo": "La señal de Macri a Milei: el PRO va a acompañar a LLA para que no le pase lo mismo que a él",
-          "link": "https://www.clarin.com/politica/senal-macri-milei-pro-va-acompanar-lla-pase-mismo_0_y51YDQA8Xz.html",
-          "resumen": "Ese mensaje fue el que bajó el ex presidente en la presentación de su documental, frente a Karina Milei. Cree que para no volver atrás no hay otro camino que competir juntos y dejar de medir fuerzas tanto en Nación como en Ciudad.",
+          "titulo": "Corrupción en la AFA: arrancó un megaoperativo para tasar la nueva mansión de Pilar adjudicada a Pablo Toviggino",
+          "link": "https://www.clarin.com/politica/corrupcion-afa-arranco-megaoperativo-tasar-nueva-mansion-pilar-adjudicada-pablo-toviggino_0_9NkqSofL5g.html",
+          "resumen": "Peritos de la Corte Suprema con la Policía Federal llegaron esta mañana a la propiedad de La Lonja por orden del juez Rafecas. Se estima que en 15 días se conocerá el valor del inmueble, sus mejoras, el mobiliario y elementos de valor.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Calendario electoral 2027: cuándo se vota gobernador en Salta",
-          "link": "https://www.lanacion.com.ar/politica/calendario-electoral-2027-cuando-se-vota-gobernador-en-salta-nid17112026/",
-          "resumen": "La provincia desdobla la votación de las elecciones nacionales del año próximo; cuándo serán los comicios locales",
+          "titulo": "El duro discurso de Lula da Silva sobre el futuro del Mercosur, con citas a Raúl Alfonsín y golpes a la mesa",
+          "link": "https://www.lanacion.com.ar/politica/el-duro-discurso-de-lula-da-silva-sobre-el-futuro-del-mercosur-con-citas-a-raul-alfonsin-y-golpes-a-nid04122026/",
+          "resumen": "El presidente de Brasil dijo que el acuerdo individual que firmó la Argentina con EE.UU. “viola el espíritu” del bloque regional y confirmó que negociará de manera unilateral con otros países",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "Cumbre del Mercosur en Montevideo: Milei asume la presidencia del bloque",
-          "link": "https://www.clarin.com/economia/cumbre-mercosur-montevideo-milei-asume-presidencia-bloque_0_727UKeX0lc.html",
-          "resumen": "Los presidentes del Mercosur se reunirán este viernes en la cumbre número 69 de Estados miembros y países asociados. El uruguayo Yamandú Orsi le traspasará la presidencia pro tempore del bloque al argentino.",
+          "titulo": "La producción automotriz cayó 17,8% en noviembre y acumula -15,7% en el año",
+          "link": "https://www.clarin.com/economia/produccion-automotriz-cayo-178-noviembre-acumula-157-ano_0_ZgZJn1aH7l.html",
+          "resumen": "Las terminales agrupadas en ADEFA fabricaron 31.210 vehículos el mes pasado y 391.654 en 11 meses. El mes pasado retrocedieron tanto las ventas al mercado interno como las exportaciones.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "“Que tengamos una salida”: un pueblo reclama una obra luego de quedar aislado tras una lluvia de más de 100 milímetros",
-          "link": "https://www.lanacion.com.ar/economia/campo/que-tengamos-una-salida-un-pueblo-reclama-una-obra-luego-de-quedar-aislado-tras-una-lluvia-de-mas-de-nid02122026/",
-          "resumen": "Los cuatro accesos a La Carolina El Potosí, en Córdoba, quedaron intransitables; la provincia busca alternativas para financiar una iniciativa ante la falta de acuerdo con los productores",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 4 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid04122026/",
+          "resumen": "La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Qué es y cómo funciona \"Agente de cálculo\", el organismo del Gobierno para medir cuánto pesan los impuestos en los precios",
-          "link": "https://www.ambito.com/economia/que-es-y-como-funciona-agente-calculo-el-organismo-del-gobierno-medir-cuanto-pesan-los-impuestos-los-precios-n6351994",
-          "resumen": "La nueva instancia, llamada \"Agente de Cálculo\", va a armar una matriz que muestre qué parte del precio final corresponde a tributos nacionales, provinciales y municipales. Va a funcionar dentro de la Subsecretaría de Defensa del…",
+          "titulo": "Baja el ABL y las patentes en CABA: cuánto se reduce el costo y qué trámite tengo que hacer",
+          "link": "https://www.ambito.com/economia/baja-el-abl-y-las-patentes-caba-cuanto-se-reduce-el-costo-y-que-tramite-tengo-que-hacer-n6352723",
+          "resumen": "Los cambios empiezan a regir en enero y alcanzarán a más de 1,5 millones de propiedades y a unos 980.000 vehículos radicados en la Ciudad.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "Polémica por la pobreza: la UCA dice que es del 43,4% y el Gobierno replicó que hay que guiarse por el INDEC",
-          "link": "https://www.clarin.com/economia/uca-pobreza-afecta-434-poblacion-pega-fuerte-clase-media_0_mqgBMv4KX6.html",
-          "resumen": "La cifra oficial del primer semestre alcanzó el 32,3%. Pero el Observatorio de la Deuda Social marca que es mayor. La ministra Pettovello advirtió que las mediciones alternativas son inferiores en cobertura geográfica y cantidad de…",
+          "titulo": "El sueño coreano: cómo es el caso con el que se compara el Gobierno para \"transformar la Argentina\"",
+          "link": "https://www.clarin.com/economia/sueno-coreano-caso-compara-gobierno-transformar-argentina_0_g2otqN4LMs.html",
+          "resumen": "En un foro del BID, el viceministro José Luis Daza comparó la apertura de Corea del Sur en 1964 con el giro que inició Milei en 2023. Qué lecciones toma el Gobierno y qué condiciones mira la banca coreana para financiar proyectos en la…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "“Profunda preocupación”: enojo de productores que se quedaron afuera de la discusión por un parque y reserva de casi 130.000 hectáreas",
-          "link": "https://www.lanacion.com.ar/economia/campo/profunda-preocupacion-enojo-de-productores-que-se-quedaron-afuera-de-la-discusion-por-un-parque-y-nid02122026/",
-          "resumen": "La Sociedad Rural de Reconquista reaccionó ante el avance en la Cámara de Senadores de Santa Fe de una iniciativa para una gran área de protección",
+          "titulo": "El INTA cumple 70 años: los 10 hitos que transformaron para siempre el agro argentino",
+          "link": "https://www.lanacion.com.ar/economia/campo/el-inta-cumple-70-anos-los-10-hitos-que-transformaron-para-siempre-el-agro-argentino-nid04122026/",
+          "resumen": "Desde el primer mapa de suelos de la región pampeana hasta la secuenciación genómica de plagas y la exportación de genética local, un recorrido por las innovaciones del organismo que cumple 70 años",
           "fuente": "La Nación"
         }
       ]
@@ -77,9 +77,9 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Despiadado ataque con drones en Ucrania: Rusia bombardeó el centro de Kiev y dañó la Ópera y la Embajada de Alemania",
-          "link": "https://www.clarin.com/mundo/despiadado-ataque-drones-ucrania-rusia-bombardeo-centro-kiev-dano-opera-embajada-alemania_0_LpE4HmfCw7.html",
-          "resumen": "Nueve personas murieron y 59 resultaron heridas en el incidente en la capital ucraniana. En otras ciudades hubo hasta un ataque a una terminal de ómnibus y 17 muertos. Marco Rubio advirtió en la OTAN sobre el creciente riesgo de que la…",
+          "titulo": "Rusia insiste con la supuesta charla entre Macron y Burnham, un caso de manual de desinformación de Moscú",
+          "link": "https://www.clarin.com/mundo/rusia-insiste-supuesta-charla-macron-burnham-caso-manual-desinformacion-moscu_0_eVSM8LKXzQ.html",
+          "resumen": "El Kremlin asegura que un presunto diálogo entre ambos líderes, filtrado a las redes, sobre prolongar la guerra en Ucrania hasta 2029 es auténtico. ¿Qué buscaría el gobierno ruso con esta acusación?",
           "fuente": "Clarín"
         },
         {
@@ -89,21 +89,21 @@ const EDICION = {
           "fuente": "La Nación"
         },
         {
-          "titulo": "Multan y ordenan la salida inmediata de los 14 atletas franceses que dañaron un sitio arqueológico en Chile",
-          "link": "https://www.clarin.com/mundo/multan-ordenan-salida-inmediata-14-atletas-franceses-danaron-sitio-arqueologico-chile_0_JmJDuucFbV.html",
-          "resumen": "Tras permanecer cuatro noches arrestados, los imputados consiguieron la suspensión del proceso penal y recibieron una prohibición de reingreso por tres años. Los europeos deberán pagar 50 mil dólares por \"profanar el Gigante de Tarapacá\",…",
+          "titulo": "Antes de que el matrimonio abierto se popularizara, Warren Buffett hacía lo suyo",
+          "link": "https://www.clarin.com/new-york-times-international-weekly/matrimonio-abierto-popularizara-warren-buffett_0_QbHplOkX9G.html",
+          "resumen": "El «Oráculo de Omaha» parecía adelantarse a su tiempo en lo que respecta a los asuntos del corazón menos convencionales.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Lembit Uibo, embajador de Estonia en la Argentina: “Rusia busca sembrar el caos en los países occidentales”",
-          "link": "https://www.lanacion.com.ar/el-mundo/lembit-uibo-embajador-de-estonia-en-la-argentina-rusia-busca-sembrar-el-caos-en-los-paises-nid03122026/",
-          "resumen": "En una entrevista con LA NACION, el diplomático advirtió sobre las tácticas de intimidación y sabotaje del Kremlin contra los países europeos y aseguró que su gobierno confía en el compromiso de EE.UU. con la OTAN",
+          "titulo": "Tras un fallido operativo y las denuncias por condiciones inhumanas, EE.UU. deportará a 18 argentinos la próxima semana",
+          "link": "https://www.lanacion.com.ar/estados-unidos/tras-un-fallido-operativo-y-las-denuncias-por-condiciones-inhumanas-eeuu-deportara-a-18-argentinos-nid04122026/",
+          "resumen": "Está previsto que el grupo, en el que se encuentran Mayra Jazmin Nicolini Álvarez, Camila Ferro y Victorio Merli, llegue a Ezeiza el 12 de diciembre",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Cumbre de la OTAN en Bruselas: Marco Rubio presiona a los aliados europeos con el fantasma de una escalada rusa",
-          "link": "https://www.clarin.com/mundo/cumbre-otan-bruselas-marco-rubio-presiona-aliados-europeos-fantasma-escalada-rusa_0_k3HMEVSFOC.html",
-          "resumen": "El secretario de Estado norteamericano advirtió sobre el peligro de que las hostilidades se expandan a otros países. Al mismo tiempo, Washington presiona a los socios del continente para que aceleren el incremento de su presupuesto de…",
+          "titulo": "Seguimiento de las muertes de militares estadounidenses en ataques con embarcaciones",
+          "link": "https://www.clarin.com/new-york-times-international-weekly/seguimiento-muertes-militares-estadounidenses-ataques-embarcaciones_0_LkEudTBBzY.html",
+          "resumen": "La administración de Trump ha matado a decenas de personas a las que acusó de traficar con drogas a bordo de embarcaciones. A continuación se presentan los ataques reconocidos hasta la fecha.",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "La maldición de las lesiones de los atletas que hicieron récord mundiales de maratón: por qué el running de elite está en alerta",
-          "link": "https://www.clarin.com/deportes/maldicion-lesiones-atletas-hicieron-record-mundiales-maraton-running-elite-alerta_0_XuReNVKFoX.html",
-          "resumen": "En el ambiente, así como entre los especialistas en ciencias deportivas, ya están alertando por esta seguidilla de lesiones de los atletas top. Uno de los artículos – de Jessy Carveth en MarathonHandbook- se pregunta si los maratonistas…",
+          "titulo": "Boca y River, ante la chance de una final que puede ser el paraíso o el infierno",
+          "link": "https://www.clarin.com/deportes/boca-river-chance-final-puede-paraiso-infierno_0_lsaLkuQp0t.html",
+          "resumen": "Boca viene de ganarle la Copa Argentina a Platense, acumula tres títulos en apenas 25 días y lleva tres Superclásicos consecutivos sin perder. River, en cambio, necesita conquistar el Clausura para salvar un año difícil y clasificarse a…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Así es la lista completa de invitados a la despedida de Tevez: de Messi a Colapinto y Riquelme",
-          "link": "https://www.lanacion.com.ar/deportes/la-lista-de-todos-los-jugadores-confirmados-para-la-despedida-de-carlos-tevez-nid01122026/",
-          "resumen": "El evento homenaje “Adiós Apache” reunirá figuras de jerarquía internacional en la Bombonera; la organización oficializó parte de la nómina para el 20 de diciembre; los detalles en la nota",
+          "titulo": "Alpine puertas adentro: cómo mejorar el rendimiento y la percepción de que Colapinto va a dar pelea en Abu Dhabi",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/alpine-puertas-adentro-como-mejorar-el-rendimiento-y-la-percepcion-de-que-colapinto-va-a-dar-pelea-nid04122026/",
+          "resumen": "El argentino terminó 12° en la FP2 y apuesta a poder clasificarse más adelante. Norris fue el más veloz, seguido por Verstappen",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Partidos de hoy, jueves 3 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
-          "link": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-jueves-3-diciembre-horario-ver-futbol-vivo-tv-online-formaciones_0_trHtqyiTR1.html",
-          "resumen": "Argentina enfrenta a Croacia por los octavos del Mundial Sub 17, hay partidos en Inglaterra, Italia, España y más. Mirá la programación completa.",
+          "titulo": "Las claves de la Reserva de Talleres que buscará hacer historia ante Boca en la final del Torneo Proyección",
+          "link": "https://www.ole.com.ar/talleres/talleres-river-boca-final-torneoproyeccion-laboutique-rodrigoacosta-valentindavila-santinobarbi-giovannibaroni_0_h55LPbdbKb.html",
+          "resumen": "La T pasó de quedar afuera de los playoffs en el Apertura a convertirse en uno de los grandes protagonistas del Clausura. Con una ofensiva contundente y varios juveniles que empiezan a pedir pista en Primera, el equipo de Rodrigo Acosta…",
           "fuente": "Olé"
         },
         {
-          "titulo": "Alvaro Montero y Sebastián Villa: de arco a arco, los dos colombianos se transformaron en récord en la historia de Boca campeón",
-          "link": "https://www.clarin.com/deportes/alvaro-montero-sebastian-villa-arco-arco-colombianos-transformaron-record-historia-boca-campeon_0_BAZkLURAUz.html",
-          "resumen": "El delantero es el futbolista cafetero con más títulos en el club. El arquero es el primero en mantener el arco invicto en ocho partidos seguidos.",
+          "titulo": "El TC define su campeón en La Plata: 15 pilotos con chances de festejar y un circuito con historia de desenlaces infartantes",
+          "link": "https://www.clarin.com/deportes/tc-define-campeon-plata-15-pilotos-chances-festejar-circuito-historia-desenlaces-infartantes_0_QeiGZdMwad.html",
+          "resumen": "Julián Santero, Agustín Canapino, Otto Fritzler y Matías Rossi, separados por apenas 23 puntos, son los principales candidatos a conquistar la Copa de Oro. De la consagración agónica del Titán en 2017 al escándalo del sabotaje a Mariano…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "En qué canal pasan Argentina vs. Croacia hoy, por el Mundial Sub 17 de Qatar 2026",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/en-que-canal-pasan-argentina-vs-croacia-hoy-por-el-mundial-sub-17-de-qatar-2026-nid03122026/",
-          "resumen": "El encuentro de octavos de final entre argentinos y croatas se disputa este jueves a las 11 (hora argentina) en la cancha 5 del complejo Aspire Zone de Doha",
+          "titulo": "Los Pumas 7s van por la confirmación en Ciudad del Cabo, donde deben afrontar ausencias por lesiones",
+          "link": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-van-por-la-confirmacion-en-ciudad-del-cabo-donde-deben-afrontar-ausencias-por-lesiones-nid04122026/",
+          "resumen": "Tras el segundo puesto en Dubái, debutarán este sábado, a las 7.52 de Buenos Aires, ante España; luego jugarán con el local y Australia",
           "fuente": "La Nación"
         }
       ]
