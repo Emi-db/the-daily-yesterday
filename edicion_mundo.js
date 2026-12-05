@@ -1,16 +1,34 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "4 de diciembre de 2026",
-    "generada": "18:30",
+    "fecha": "5 de diciembre de 2026",
+    "generada": "18:29",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
-            "link": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Francesca Albanese, relatora especial de la ONU para los territorios palestinos ocupados, llegó a México esta semana después de que Costa Rica no le permitiera la entrada por “motivos de seguridad”. BBC Mundo habló con ella.",
+            "titulo": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
+            "link": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko?at_medium=RSS&at_campaign=rss",
+            "resumen": "La proliferación de nuevos restaurantes de parrillada evidencia el auge de la clase consumidora en Corea del Norte. Pero, ¿de dónde viene esa prosperidad?",
+            "fuente": "BBC Mundo"
+          },
+          {
+            "titulo": "Los populares sucumben al empuje ultra y dinamitan el equilibrio de las mayorías en el Parlamento Europeo",
+            "link": "https://elpais.com/internacional/2026-12-05/los-populares-sucumben-al-empuje-ultra-y-dinamitan-el-equilibrio-de-las-mayorias-en-el-parlamento-europeo.html",
+            "resumen": "Las tres formaciones más conservadoras de la Eurocámara logran imponer partes esenciales de su agenda pese a contar con solo 197 de los 720 escaños",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "El Ejército de EE. UU. se prepara para fusilar a Nidal Hasan, un hecho inédito en más de 60 años",
+            "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-el-ej%C3%A9rcito-de-ee-uu-se-prepara-para-fusilar-a-nidal-hasan-un-hecho-in%C3%A9dito-en-m%C3%A1s-de-60-a%C3%B1os",
+            "resumen": "Un pelotón de fusilamiento del Ejército estadounidense ejecutará este sábado a Nidal Hasan, un expsiquiatra de las Fuerzas Armadas que mató a 13 personas en un tiroteo en 2009 en la base militar de Fort Hood. La ejecución tendrá lugar a…",
+            "fuente": "France 24"
+          },
+          {
+            "titulo": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
+            "link": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
+            "resumen": "El apoyo del presidente a Jensen Huang está en desacuerdo con muchos miembros de su partido, e incluso podría marcar su legado.",
             "fuente": "BBC Mundo"
           },
           {
@@ -18,24 +36,6 @@ const EDICION_MUNDO = {
             "link": "https://elpais.com/internacional/2026-12-04/expulsar-migrantes-es-mas-facil-de-decir-que-de-hacer-meloni-no-logra-cambiar-las-cifras-en-cuatro-anos.html",
             "resumen": "El Gobierno italiano ha duplicado el gasto en repatriaciones, pero los datos son similares o menores a los del pasado, incluso con Ejecutivos de centroizquierda. En esencia, depende de la voluntad de los países de origen",
             "fuente": "El País"
-          },
-          {
-            "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-            "link": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
-            "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\".",
-            "fuente": "BBC Mundo"
-          },
-          {
-            "titulo": "Ley del silencio y del miedo en Trappes: “Nunca pensamos que podríamos ser el foco de un ataque racista”",
-            "link": "https://elpais.com/internacional/2026-12-04/ley-del-silencio-y-del-miedo-en-trappes-nunca-pensamos-que-podriamos-ser-el-foco-de-un-ataque-racista.html",
-            "resumen": "Francia celebra un homenaje a las víctimas del atentado terrorista que dejó un fallecido y cuatro heridos, todos negros y árabes",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
-            "link": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
-            "resumen": "El director de Nvidia se enfrentó a un intenso interrogatorio por parte de los legisladores estadounidenses sobre el contrabando de chips de IA, su relación extramatrimonial con una supuesta espía china y las preocupaciones en materia de…",
-            "fuente": "BBC Mundo"
           }
         ]
       },
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "El PP busca un tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
-            "link": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
-            "resumen": "Los ministros de Economía más exitosos en democracia no han tenido carnet del partido, pero la polarización estrecha cada vez más el perfil del candidato",
+            "titulo": "El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz",
+            "link": "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html",
+            "resumen": "La bajada de los peajes del 3,7% propuesta por el regulador y la de los cargos del 5,65% que plantea Transición aliviarán los altos precios de la energía",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
-            "link": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
-            "resumen": "La organización mantiene la previsión de PIB en el 2,6% para 2026 y eleva la inflación una décima, hasta el 3,8%",
+            "titulo": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+            "link": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+            "resumen": "El bloque de la derecha propone reducir los desembolsos del sector público, pero los expertos ven imposible una reducción ambiciosa sin tocar pensiones o sanidad",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "El fiasco de Fly2Galicia: la operadora suspende vuelos y venta de billetes pero aún aspira a despegar",
-            "link": "https://elpais.com/economia/2026-12-04/el-fiasco-de-fly2galicia-la-operadora-suspende-vuelos-y-venta-de-billetes-pero-aun-aspira-a-despegar.html",
-            "resumen": "La compañía, que no pudo inaugurar sus conexiones desde Santiago por falta de aviones, tiene 15.000 reservas en el aire. Busca otro socio para operar pero admite que no sabe cuándo lo encontrará",
+            "titulo": "Wall Street se prepara para trasnochar",
+            "link": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
+            "resumen": "El Nasdaq, el NYSE Arca y otros tres mercados estadounidenses de valores amplían su horario de negociación hasta 23 horas diarias durante cinco días a la semana",
             "fuente": "El País"
           }
         ]
@@ -78,9 +78,9 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "Descubierto el primer caso de humanos que migraron con animales: ualabíes transportados por mar hace 42.000 años",
-            "link": "https://elpais.com/ciencia/2026-12-03/descubierto-el-primer-caso-de-humanos-que-migraron-con-animales-ualabies-transportados-por-mar-hace-42000-anos.html",
-            "resumen": "Un equipo de arqueólogos halla restos óseos de estos marsupiales en una región donde no eran autóctonos y apunta a los ‘Homo sapiens’ como los responsables de su llegada",
+            "titulo": "China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra",
+            "link": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html",
+            "resumen": "Si la sonda ‘Tianwen-2’ logra regresar con éxito en 2027, será la tercera nación en traer material de una roca espacial tras Japón y EE UU",
             "fuente": "El País"
           },
           {
@@ -90,9 +90,9 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "Los secretos del huevo, al descubierto: así logra ser duro por fuera y frágil por dentro",
-            "link": "https://elpais.com/ciencia/2026-12-02/los-secretos-del-huevo-al-descubierto-asi-logra-ser-duro-por-fuera-y-fragil-por-dentro.html",
-            "resumen": "Un estudio muestra cómo la conexión de la cáscara exterior con la membrana interior y su geometría lo hacen resistente, pero rompible por el polluelo",
+            "titulo": "Descubierto el primer caso de humanos que migraron con animales: ualabíes transportados por mar hace 42.000 años",
+            "link": "https://elpais.com/ciencia/2026-12-03/descubierto-el-primer-caso-de-humanos-que-migraron-con-animales-ualabies-transportados-por-mar-hace-42000-anos.html",
+            "resumen": "Un equipo de arqueólogos halla restos óseos de estos marsupiales en una región donde no eran autóctonos y apunta a los ‘Homo sapiens’ como los responsables de su llegada",
             "fuente": "El País"
           },
           {
@@ -102,9 +102,9 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "Llega la era de los agentes de IA: “Es como un secretario personal superinteligente que me pone a huevo tomar una decisión”",
-            "link": "https://elpais.com/tecnologia/2026-12-02/llega-la-era-de-los-agentes-de-ia-es-como-un-secretario-personal-superinteligente-que-me-pone-a-huevo-tomar-una-decision.html",
-            "resumen": "OpenAI estrena en la UE los dots, la apuesta de la compañía para que su inteligencia artificial haga tareas de manera autónoma más allá de conversar",
+            "titulo": "Los secretos del huevo, al descubierto: así logra ser duro por fuera y frágil por dentro",
+            "link": "https://elpais.com/ciencia/2026-12-02/los-secretos-del-huevo-al-descubierto-asi-logra-ser-duro-por-fuera-y-fragil-por-dentro.html",
+            "resumen": "Un estudio muestra cómo la conexión de la cáscara exterior con la membrana interior y su geometría lo hacen resistente, pero rompible por el polluelo",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Flick da un toque a Bisiwu",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259213/flick-aprieta-bisiwu.html",
-            "resumen": "Jesse Bisiwu es una apuesta de futuro del FC Barcelona , que se decidió a pagar más de ocho millones de euros el pasado verano por fichar al talentoso extremo del Brujas firmándole un contrato hasta 2031. Aunque en pretemporada dejó…",
+            "titulo": "El posible once de Flick ante el Celta",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259314/posible-once-flick-celta.html",
+            "resumen": "Hansi Flick prepara una alineación para recibir al Celta sin demasiadas rotaciones , más allá de la obligada por la lesión de Lamine Yamal . Sí planea dar algún descanso, tanto de inicio como después, a lo largo del partido, a los…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Así quedan los dieciseisavos de final de la Copa del Rey: emociones fuertes",
-            "link": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261204/1004259144/asi-quedan-dieciseisavos-copa-rey.html",
-            "resumen": "Emociones fuertes las que se vivirán en los dieciseisavos de final de la Copa del Rey Mapfre una vez conocidos los emparejamientos tras el sorteo celebrado en la Ciudad del Fútbol de Las Rozas.",
+            "titulo": "Barça - Recoletas Atlético Valladolid, en directo",
+            "link": "https://www.mundodeportivo.com/balonmano/20261205/1004259494/barca-recoletas-atletico-valladolid-directo-liga-nexus-energia-asobal-balonmano.html",
+            "resumen": "",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,16 +147,16 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 4, 2026",
-    "generada": "18:30",
+    "fecha": "December 5, 2026",
+    "generada": "18:29",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Five killed in explosion at Russian nuclear centre, officials say",
-            "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+            "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
+            "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
             "fuente": "BBC"
           },
           {
@@ -166,15 +166,15 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-            "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-            "resumen": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+            "titulo": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+            "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+            "resumen": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-            "resumen": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+            "titulo": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+            "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
             "fuente": "BBC"
           },
           {
@@ -195,27 +195,27 @@ const EDICION_MUNDO = {
             "fuente": "BBC"
           },
           {
-            "titulo": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-            "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-            "resumen": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked…",
+            "titulo": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+            "link": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+            "resumen": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI)…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Christine Lagarde Lands a New Job Running the Davos Forum",
-            "link": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
-            "resumen": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
+            "titulo": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+            "link": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+            "resumen": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "OECD upgrades UK growth outlook but says inflation risks remain",
-            "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+            "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+            "resumen": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Trump seems more than willing to hand control to the Huang gang",
-            "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-            "resumen": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future There were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he…",
+            "titulo": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+            "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+            "resumen": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment rate ticked…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,33 +224,33 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
+            "titulo": "From floods to wildfires, how El Niño is driving severe weather around the world",
+            "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+            "resumen": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+            "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+            "resumen": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Gaia Telescope May Have Found the Debated Planet Proxima c",
+            "link": "https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html",
+            "resumen": "In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for Proxima c, the contested world next door.",
+            "fuente": "N.Y. Times"
+          },
+          {
             "titulo": "Two people and dog rescued from fast moving floodwaters in Arizona",
             "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
             "resumen": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Why are we shy, and can we change? - video",
-            "link": "https://www.theguardian.com/science/video/2026/dec/04/why-are-we-shy-and-can-we-change-video",
-            "resumen": "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking, what is shyness? And is it something you can…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "The Filmmakers Training Their Lens on Polar Bears and People",
-            "link": "https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html",
-            "resumen": "In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "'I can't go home', Nepal flood survivor recalls",
-            "link": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
-            "link": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
-            "resumen": "The wheel, from the $450m Viper project rover, was posted on Facebook Marketplace for $2,000 A man who previously worked as a Nasa contractor has pleaded guilty to stealing a wheel intended for a lunar exploration vehicle and attempting…",
+            "titulo": "26.2 miles, 250 miles above Earth: Nasa astronaut to run marathon in space",
+            "link": "https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space",
+            "resumen": "Anil Menon, who flew to international space station in July, to run St Jude Memphis marathon on station’s treadmill A Nasa astronaut is preparing to run Saturday’s St Jude Memphis marathon – while orbiting 250 miles above Earth on the…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Fernandes needs to show calmness and manners with officials - Pochettino",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+            "titulo": "Lethargic Liverpool struggle to maintain Iraola intensity",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
+            "resumen": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Why are so many people celebrating the struggles of the great Nikola Jokić?",
-            "link": "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba",
-            "resumen": "The Nuggets star’s haters have been sharpening their knives ever since he rose to prominence. Now they’re ready to feast Had somebody watched Wednesday night’s Philadelphia 76ers-Denver Nuggets game with no knowledge of the players…",
+            "titulo": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+            "link": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+            "resumen": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision. The Spaniard’s start to life as a manager in England has been less sure-footed, but every career has its low points and Chelsea will feel better about…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Trump overcomes O'Sullivan to reach UK semi-finals",
-            "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-            "resumen": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.",
+            "titulo": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+            "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Donald Trump says he’s prepared to ‘be involved’ in MLB lockout",
-            "link": "https://www.theguardian.com/sport/2026/dec/04/donald-trump-prepared-to-intervene-in-major-league-baseballs-labor-dispute",
-            "resumen": "US president ready to intervene ‘if it helps’ MLB owners locked out players on Wednesday Donald Trump has said he ⁠would intervene in Major League Baseball’s labor dispute “at the right point” ⁠but insisted owners and players should be…",
+            "titulo": "Elina Svitolina’s car-crash interview laid bare the strain of playing through war",
+            "link": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+            "resumen": "Elina Svitolina’s interview on Ukrainian TV about her split from Gaël Monfils has alienated fans. It also lays bare the strain of playing on while Ukraine is under attack Tennis is no stranger to the epic meltdown. But Elina Svitolina’s…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Norris heads Verstappen in Abu Dhabi practice",
-            "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-            "resumen": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+            "titulo": "Trump beats Chang to reach third UK final in a row",
+            "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
             "fuente": "BBC"
           }
         ]

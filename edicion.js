@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "4 de diciembre de 2026",
-  "generada": "18:30",
+  "fecha": "5 de diciembre de 2026",
+  "generada": "18:29",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Javier Milei habló de un Mercosur \"vetusto\" y advirtió: \"Cuando haya coincidencias iremos juntos y cuando no, cada país seguirá su camino\"",
-          "link": "https://www.clarin.com/politica/javier-milei-hablo-mercosur-vetusto-advirtio-coincidencias-iremos-juntos-pais-seguira-camino_0_T4lNnXCmmE.html",
-          "resumen": "El presidente argentino defendió las negociaciones individuales de los países que integran el bloque regional. Argentina asumirá la presidencia pro témpore del Mercosur tras este encuentro en Montevideo.",
+          "titulo": "Tras el cruce en la Cumbre del Mercosur, Javier Milei volvió a apuntar contra Lula: \"Tiembla la peronería y sus siniestros socios\"",
+          "link": "https://www.clarin.com/politica/cruce-cumbre-mercosur-javier-milei-volvio-apuntar-lula-tiembla-peroneria-siniestros-socios_0_OVxkg3puD4.html",
+          "resumen": "El libertario compartió una publicación que pone en duda los datos de pobreza de Brasil. Los mandatarios vienen de un fuerte contrapunto en la Cumbre que se realizó en Montevideo este viernes.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Javier Milei y sus medidas, en vivo: el mandatario ya está en Montevideo para asumir la presidencia del Mercosur",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-continua-la-discusion-por-el-presupuesto-universitario-y-la-nid04122026/",
-          "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+          "titulo": "Milei va a Rosario para un acto con la juventud de LLA cruzado por dos polémicos videos y un evento previo del Gordo Dan",
+          "link": "https://www.lanacion.com.ar/politica/milei-va-a-rosario-para-un-acto-con-la-juventud-de-lla-cruzado-por-dos-polemicos-videos-y-un-evento-nid05122026/",
+          "resumen": "El Presidente participará del congreso nacional de un sector de la juventud que responde a su hermana; Eugenia Rolón, una de las referentes, fue denunciada penalmente por “apología del crimen”",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Tensión en el Mercosur: Milei advirtió que no tolerará vetos a los acuerdos individuales y Lula anunció que Brasil negociará por su cuenta con otros países",
-          "link": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/",
-          "resumen": "Ambos mandatarios se cruzaron en Montevideo luego de una serie de incidentes que escalaron hasta la actual crisis diplomática. No hubo saludo formal. La Argentina asumió la presidencia pro tempore del bloque",
+          "titulo": "La juventud karinista tendrá su primer acto con Javier Milei y buscan ganar poder rumbo a las elecciones del 2027",
+          "link": "https://www.infobae.com/politica/2026/12/05/la-juventud-karinista-tendra-su-primer-acto-con-javier-milei-y-buscan-ganar-poder-rumbo-a-las-elecciones-del-2027/",
+          "resumen": "El Presidente cerrará el Congreso Nacional de los jóvenes estructurados en el partido de La Libertad Avanza en Rosario. Esperan más de 5.500 militantes y una foto que muestre estructura y alcance hacia el armado de las listas. Las Fuerzas…",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Corrupción en la AFA: arrancó un megaoperativo para tasar la nueva mansión de Pilar adjudicada a Pablo Toviggino",
-          "link": "https://www.clarin.com/politica/corrupcion-afa-arranco-megaoperativo-tasar-nueva-mansion-pilar-adjudicada-pablo-toviggino_0_9NkqSofL5g.html",
-          "resumen": "Peritos de la Corte Suprema con la Policía Federal llegaron esta mañana a la propiedad de La Lonja por orden del juez Rafecas. Se estima que en 15 días se conocerá el valor del inmueble, sus mejoras, el mobiliario y elementos de valor.",
+          "titulo": "Corrupción en la AFA: se frena el pliego de Rafecas en el Senado mientras avanza la investigación por el escándalo de las mansiones de Pilar",
+          "link": "https://www.clarin.com/politica/corrupcion-afa-daniel-rafecas-pidio-frenar-pliego-senado-investigar-escandalo-mansiones-pilar_0_T9aUfrBH08.html",
+          "resumen": "El juez federal fue propuesto por el Gobierno para la Cámara de Casación pero no fue incluido en la próxima audiencia pública. La comisión de Acuerdos del Senado no lo incluyó en la audiencia pública convocada para el viernes 18.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El duro discurso de Lula da Silva sobre el futuro del Mercosur, con citas a Raúl Alfonsín y golpes a la mesa",
-          "link": "https://www.lanacion.com.ar/politica/el-duro-discurso-de-lula-da-silva-sobre-el-futuro-del-mercosur-con-citas-a-raul-alfonsin-y-golpes-a-nid04122026/",
-          "resumen": "El presidente de Brasil dijo que el acuerdo individual que firmó la Argentina con EE.UU. “viola el espíritu” del bloque regional y confirmó que negociará de manera unilateral con otros países",
+          "titulo": "Javier Milei sostuvo que no tolerará “vetos” a su acuerdo comercial con Donald Trump",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-continua-la-discusion-por-el-presupuesto-universitario-y-la-nid04122026/",
+          "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "La producción automotriz cayó 17,8% en noviembre y acumula -15,7% en el año",
-          "link": "https://www.clarin.com/economia/produccion-automotriz-cayo-178-noviembre-acumula-157-ano_0_ZgZJn1aH7l.html",
-          "resumen": "Las terminales agrupadas en ADEFA fabricaron 31.210 vehículos el mes pasado y 391.654 en 11 meses. El mes pasado retrocedieron tanto las ventas al mercado interno como las exportaciones.",
+          "titulo": "Plazos fijos que cotizan en Bolsa y nuevas formas de conseguir crédito: cómo es la megarreforma financiera que el Gobierno envió al Congreso",
+          "link": "https://www.clarin.com/economia/plazos-fijos-cotizan-bolsa-nuevas-formas-conseguir-credito-megarreforma-financiera-gobierno-envio-congreso_0_oH1BbhigmM.html",
+          "resumen": "El proyecto tiene 234 artículos y será tratado en las sesiones extraordinarias. Amplía los bienes que se pueden usar como garantía, permite que los comerciantes se financien con los cupones de las tarjetas y que los fondos comunes puedan…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 4 de diciembre",
-          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid04122026/",
-          "resumen": "La divisa oficial se comercializa a $1645 para la venta; por su parte, el dólar informal se ubica en los $1665 para la misma operación",
+          "titulo": "A cuánto abre el dólar el miércoles 9 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-miercoles-9-de-diciembre-nid05122026/",
+          "resumen": "La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Baja el ABL y las patentes en CABA: cuánto se reduce el costo y qué trámite tengo que hacer",
-          "link": "https://www.ambito.com/economia/baja-el-abl-y-las-patentes-caba-cuanto-se-reduce-el-costo-y-que-tramite-tengo-que-hacer-n6352723",
-          "resumen": "Los cambios empiezan a regir en enero y alcanzarán a más de 1,5 millones de propiedades y a unos 980.000 vehículos radicados en la Ciudad.",
+          "titulo": "Domingo Cavallo reclamó el fin del cepo al dólar y explicó cómo reactivar la economía sin generar un \"efecto inflacionario\"",
+          "link": "https://www.ambito.com/economia/domingo-cavallo-reclamo-el-fin-del-cepo-al-dolar-y-explico-como-reactivar-la-generar-un-efecto-inflacionario-n6352934",
+          "resumen": "El exministro consideró que el superávit comercial ofrece una oportunidad para liberar el mercado cambiario. También propuso una estrategia para acumular reservas y expandir el crédito.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "El sueño coreano: cómo es el caso con el que se compara el Gobierno para \"transformar la Argentina\"",
-          "link": "https://www.clarin.com/economia/sueno-coreano-caso-compara-gobierno-transformar-argentina_0_g2otqN4LMs.html",
-          "resumen": "En un foro del BID, el viceministro José Luis Daza comparó la apertura de Corea del Sur en 1964 con el giro que inició Milei en 2023. Qué lecciones toma el Gobierno y qué condiciones mira la banca coreana para financiar proyectos en la…",
+          "titulo": "Las finanzas perdieron dos colosos en 2026: Alan Greenspan y Warrent Buffet",
+          "link": "https://www.clarin.com/economia/finanzas-perdieron-colosos-2026-alan-greenspan-warrent-buffet_0_Tgdi2Y2sBp.html",
+          "resumen": "Economía de No Ficción. Fueron dos sabios de la economía y las finanzas. Ambos sentían curiosidad por los datos, su procesamiento y sus análisis. No siempre acertaron y lo aceptaban.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El INTA cumple 70 años: los 10 hitos que transformaron para siempre el agro argentino",
-          "link": "https://www.lanacion.com.ar/economia/campo/el-inta-cumple-70-anos-los-10-hitos-que-transformaron-para-siempre-el-agro-argentino-nid04122026/",
-          "resumen": "Desde el primer mapa de suelos de la región pampeana hasta la secuenciación genómica de plagas y la exportación de genética local, un recorrido por las innovaciones del organismo que cumple 70 años",
+          "titulo": "YPF aplica un sistema de amortiguación para mantener estable el precio de las garrafas",
+          "link": "https://www.lanacion.com.ar/economia/ypf-aplica-un-sistema-de-amortiguacion-para-mantener-estable-el-precio-de-las-garrafas-nid05122026/",
+          "resumen": "Horacio Marín, el presidente y CEO de la petrolera estatal, anunció la medida que arranca este sábado",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Rusia insiste con la supuesta charla entre Macron y Burnham, un caso de manual de desinformación de Moscú",
-          "link": "https://www.clarin.com/mundo/rusia-insiste-supuesta-charla-macron-burnham-caso-manual-desinformacion-moscu_0_eVSM8LKXzQ.html",
-          "resumen": "El Kremlin asegura que un presunto diálogo entre ambos líderes, filtrado a las redes, sobre prolongar la guerra en Ucrania hasta 2029 es auténtico. ¿Qué buscaría el gobierno ruso con esta acusación?",
+          "titulo": "Donald Trump nombró como portavoz de la Casa Blanca a un embajador que cometió un grave error en un chat confidencial",
+          "link": "https://www.clarin.com/mundo/donald-trump-nombro-portavoz-casa-blanca-embajador-cometio-grave-error-chat-confidencial_0_hCBAQiT5iH.html",
+          "resumen": "El actual embajador ante Naciones Unidas asumirá el 1 de enero un cargo que está vacante desde la salida abrupta de Katie Zacharia. Waltz estuvo involucrado en un escándalo dentro del Gobierno cuando sumó a un periodista a una lista de…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos los ojos”",
-          "link": "https://www.lanacion.com.ar/el-mundo/cristina-koch-y-una-experiencia-en-artemis-ii-veiamos-destellos-azules-cuando-cerrabamos-los-ojos-nid02122026/",
-          "resumen": "Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II",
+          "titulo": "Atacaron la caravana de María Corina Machado en la primera amenaza a su seguridad desde que volvió a Venezuela",
+          "link": "https://www.lanacion.com.ar/el-mundo/atacaron-la-caravana-de-maria-corina-machado-en-la-primera-amenaza-a-su-seguridad-desde-que-volvio-a-nid05122026/",
+          "resumen": "La dirigente opositora salió ilesa y llegó al santuario donde también estuvo Edmundo González Urrutia; el sindicato de prensa atribuyó la agresión a simpatizantes chavistas",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Antes de que el matrimonio abierto se popularizara, Warren Buffett hacía lo suyo",
-          "link": "https://www.clarin.com/new-york-times-international-weekly/matrimonio-abierto-popularizara-warren-buffett_0_QbHplOkX9G.html",
-          "resumen": "El «Oráculo de Omaha» parecía adelantarse a su tiempo en lo que respecta a los asuntos del corazón menos convencionales.",
+          "titulo": "\"Fuego amigo\", Irán apuntó a Estados Unidos por el derribo de un Caza F-16 sobre estrecho de Ormuz",
+          "link": "https://www.clarin.com/mundo/fuego-amigo-iran-apunto-estados-unidos-derribo-caza-f-16-estrecho-ormuz_0_xl6UoTEaYF.html",
+          "resumen": "Se trata de un avión de combate estadounidense que se estrelló el viernes. Para Teherán, otro avión de Estados Unidos le disparó por error. El piloto fue rescatado",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Tras un fallido operativo y las denuncias por condiciones inhumanas, EE.UU. deportará a 18 argentinos la próxima semana",
-          "link": "https://www.lanacion.com.ar/estados-unidos/tras-un-fallido-operativo-y-las-denuncias-por-condiciones-inhumanas-eeuu-deportara-a-18-argentinos-nid04122026/",
-          "resumen": "Está previsto que el grupo, en el que se encuentran Mayra Jazmin Nicolini Álvarez, Camila Ferro y Victorio Merli, llegue a Ezeiza el 12 de diciembre",
+          "titulo": "Máxima Zorreguieta y sus hijas estrenaron sus nuevos retratos oficiales y sorprendieron con sus elegantes looks",
+          "link": "https://www.lanacion.com.ar/el-mundo/maxima-zorreguieta-y-sus-hijas-estrenaron-sus-nuevos-retratos-oficiales-y-sorprendieron-con-sus-nid05122026/",
+          "resumen": "La monarca y sus herederas lucieron elegantes en la producción realizada en el Palacio Noordeinde y cada una reflejó su estilo y personalidad a la hora de vestirse y pararse frente a la cámara",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Seguimiento de las muertes de militares estadounidenses en ataques con embarcaciones",
-          "link": "https://www.clarin.com/new-york-times-international-weekly/seguimiento-muertes-militares-estadounidenses-ataques-embarcaciones_0_LkEudTBBzY.html",
-          "resumen": "La administración de Trump ha matado a decenas de personas a las que acusó de traficar con drogas a bordo de embarcaciones. A continuación se presentan los ataques reconocidos hasta la fecha.",
+          "titulo": "Autos atrapados y decenas de muertos por el incendio y explosión de un camión en un túnel de China",
+          "link": "https://www.clarin.com/mundo/autos-atrapados-decenas-muertos-incendio-explosion-camion-tunel-china_0_Z8d4xuscuq.html",
+          "resumen": "Ocurrió este sábado a la madrugada en la ciudad de Ningde, en la provincia de Fujian. Hay, al menos, 26 personas muertas.",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Boca y River, ante la chance de una final que puede ser el paraíso o el infierno",
-          "link": "https://www.clarin.com/deportes/boca-river-chance-final-puede-paraiso-infierno_0_lsaLkuQp0t.html",
-          "resumen": "Boca viene de ganarle la Copa Argentina a Platense, acumula tres títulos en apenas 25 días y lleva tres Superclásicos consecutivos sin perder. River, en cambio, necesita conquistar el Clausura para salvar un año difícil y clasificarse a…",
+          "titulo": "Premier League: Dibu Martínez mantuvo el arco en cero y Chelsea goleó al Liverpool de Alexis Mac Allister",
+          "link": "https://www.clarin.com/deportes/premier-league-dibu-martinez-mantuvo-arco-cero-chelsea-goleo-liverpool-alexis-mac-allister_0_L7Gm2fUbW1.html",
+          "resumen": "El conjunto londinense se impuso por 3 a 0 en Stamford Bridge gracias a los tantos de Moisés Caicedo, Emmanuel Emegha y Estêvão. Emiliano Martínez sostuvo su valla invicta a lo largo del encuentro, mientras que Alexis Mac Allister fue…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Alpine puertas adentro: cómo mejorar el rendimiento y la percepción de que Colapinto va a dar pelea en Abu Dhabi",
-          "link": "https://www.lanacion.com.ar/deportes/automovilismo/alpine-puertas-adentro-como-mejorar-el-rendimiento-y-la-percepcion-de-que-colapinto-va-a-dar-pelea-nid04122026/",
-          "resumen": "El argentino terminó 12° en la FP2 y apuesta a poder clasificarse más adelante. Norris fue el más veloz, seguido por Verstappen",
+          "titulo": "Faustino Oro, imparable, le ganó a Mareco y lleva cinco sobre cinco: veo en su juego a un futuro campeón mundial",
+          "link": "https://www.lanacion.com.ar/deportes/ajedrez/faustino-oro-imparable-le-gano-a-mareco-y-lleva-cinco-sobre-cinco-veo-en-su-juego-a-un-futuro-nid05122026/",
+          "resumen": "En la partida de la quinta ronda del campeonato argentino que se está desarrollando en La Plata, este sábado se podía tomar un descanso, pero en su personalidad sólo existe ganar",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Las claves de la Reserva de Talleres que buscará hacer historia ante Boca en la final del Torneo Proyección",
-          "link": "https://www.ole.com.ar/talleres/talleres-river-boca-final-torneoproyeccion-laboutique-rodrigoacosta-valentindavila-santinobarbi-giovannibaroni_0_h55LPbdbKb.html",
-          "resumen": "La T pasó de quedar afuera de los playoffs en el Apertura a convertirse en uno de los grandes protagonistas del Clausura. Con una ofensiva contundente y varios juveniles que empiezan a pedir pista en Primera, el equipo de Rodrigo Acosta…",
+          "titulo": "El fuerte contraste en River respecto al último cruce con Independiente",
+          "link": "https://www.ole.com.ar/river-plate/river-plate-independiente-ultimo-antecedente-sobrevivientes_0_JI2WXeGI2L.html",
+          "resumen": "De los 22 convocados en el 0-0 de agosto de 2025 en Avellaneda, solo cuatro siguen en el plantel actual de Ponzio.",
           "fuente": "Olé"
         },
         {
-          "titulo": "El TC define su campeón en La Plata: 15 pilotos con chances de festejar y un circuito con historia de desenlaces infartantes",
-          "link": "https://www.clarin.com/deportes/tc-define-campeon-plata-15-pilotos-chances-festejar-circuito-historia-desenlaces-infartantes_0_QeiGZdMwad.html",
-          "resumen": "Julián Santero, Agustín Canapino, Otto Fritzler y Matías Rossi, separados por apenas 23 puntos, son los principales candidatos a conquistar la Copa de Oro. De la consagración agónica del Titán en 2017 al escándalo del sabotaje a Mariano…",
+          "titulo": "Pochettino, cara a cara con los hinchas del Manchester United que se presentaron en la ciudad deportiva para increpar a los jugadores",
+          "link": "https://www.clarin.com/deportes/pochettino-cara-cara-hinchas-manchester-united-presentaron-ciudad-deportiva-increpar-jugadores_0_lOCsZxUqIg.html",
+          "resumen": "El entrenador argentino salió a dialogar con uno de los manifestantes que se acercaron a la ciudad deportiva de Carrington. Unos 80 aficionados bloquearon la salida del micro hacia Old Trafford para el duelo con Coventry City. El club…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Los Pumas 7s van por la confirmación en Ciudad del Cabo, donde deben afrontar ausencias por lesiones",
-          "link": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-van-por-la-confirmacion-en-ciudad-del-cabo-donde-deben-afrontar-ausencias-por-lesiones-nid04122026/",
-          "resumen": "Tras el segundo puesto en Dubái, debutarán este sábado, a las 7.52 de Buenos Aires, ante España; luego jugarán con el local y Australia",
+          "titulo": "Fórmula 1: Isack Hadjar, el volcánico francés que bajó dos cambios en la vida para acelerar en la pista",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/formula-1-isack-hadjar-el-volcanico-frances-que-bajo-dos-cambios-en-la-vida-para-acelerar-en-la-nid05122026/",
+          "resumen": "El novato piloto de Red Bull marcó la pole en Abu Dabi, derrotando al multicampeón Max Verstappen (4º) y a los dos Mercedes de Antonelli y Russell en la clasificación para el GP de Abu Dhabi, el último del año",
           "fuente": "La Nación"
         }
       ]
