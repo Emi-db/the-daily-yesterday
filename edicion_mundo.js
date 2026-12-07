@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "6 de diciembre de 2026",
-    "generada": "18:21",
+    "fecha": "7 de diciembre de 2026",
+    "generada": "23:26",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
-            "link": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
-            "resumen": "El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá.",
+            "titulo": "Por qué se reinició la búsqueda del vuelo MH370 más de una década después de que desapareciera",
+            "link": "https://www.bbc.com/mundo/articles/c9p83dln0152o?at_medium=RSS&at_campaign=rss",
+            "resumen": "El avión de Malaysia Airlines desapareció en 2014, desencadenando una de las mayores operaciones de búsqueda en la historia de la aviación.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
-            "link": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
-            "resumen": "El veterano senador, de 76 años y uno de los hombres más influyentes en la política nacional, acaba de renovar su mandato al frente del grupo político, pese a crecientes llamamientos de las bases para una renovación en las altas esferas…",
+            "titulo": "Eisenkot inicia el tortuoso camino para asegurarse la investidura en Israel",
+            "link": "https://elpais.com/internacional/2026-12-07/eisenkot-inicia-el-tortuoso-camino-para-asegurarse-la-investidura-en-israel.html",
+            "resumen": "Unos pocos diputados de su bloque se plantean votar en contra o dimitir, por rechazo a los pactos con ultraortodoxos o árabes",
             "fuente": "El País"
           },
           {
-            "titulo": "Hamás confirma la muerte de su jefe militar en un ataque israelí en Gaza",
-            "link": "https://www.france24.com/es/video/20261206-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-en-un-ataque-israel%C3%AD-en-gaza",
-            "resumen": "El dirigente de Hamás Bassem Naim lamentó en X la muerte de Nafez Sabih y de sus compañeros, que calificó de \"una pérdida inmensa\". También criticó la impotencia de quienes presencian la muerte de los líderes palestinos y aseguró que su…",
+            "titulo": "La ultraderechista AfD roza el poder en Sajonia - Anhalt: ¿qué significa para Alemania?",
+            "link": "https://www.france24.com/es/europa/20261207-la-ultraderechista-afd-roza-el-poder-en-sajonia-anhalt-qu%C3%A9-significa-para-alemania",
+            "resumen": "Las formaciones políticas históricas alemanas impulsan una alianza para intentar evitar que el partido ultraderechista Alternativa para Alemania (AfD) llegue al Gobierno de Sajonia - Anhalt. Esto en la víspera de una votación del…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
-            "link": "https://www.bbc.com/mundo/articles/c6x294ljjz57o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Teherán ha puesto en marcha un programa que permite a las mujeres obtener un permiso de conducir motocicletas, sujeto a condiciones impuestas por la policía.",
+            "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
+            "link": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "La relevancia de los partidos árabes expande el discurso racista en Israel",
-            "link": "https://elpais.com/internacional/2026-12-06/la-relevancia-de-los-partidos-arabes-expande-el-discurso-racista-en-israel.html",
-            "resumen": "Buena parte del arco político nacional trata a los 19 diputados palestinos como terroristas, apestados o socios indeseados, pero necesarios",
+            "titulo": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
+            "link": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
+            "resumen": "Ulrich Siegmund, de AfD, se somete este martes a votación para ser presidente del ‘land’ de Sajonia-Anhalt",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "El hacinamiento se dispara en las grandes ciudades: “A nadie le gusta vivir con 13 personas”",
-            "link": "https://elpais.com/espana/catalunya/2026-12-06/el-hacinamiento-se-dispara-en-las-grandes-ciudades-a-nadie-le-gusta-vivir-con-13-personas.html",
-            "resumen": "La UE cifra en un 9,5% los hogares en España sobreocupados. “Es un combo de pobreza, migrantes sin derechos y racismo estructural”, constata una trabajadora social",
+            "titulo": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
+            "link": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
+            "resumen": "El exgobernador del Banco de España ha recibido un voto mayoritario en la Comisión de Economía de la Eurocámara",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
-            "link": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
-            "resumen": "El descenso de la inflación se estanca y los motores que tiran de la economía no tienen fuerza para llegar todos los hogares",
+            "titulo": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
+            "link": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
+            "resumen": "La respuesta ante una posible crisis con la deuda francesa o la lucha contra la inflación centrarán la comparecencia del exgobernador ante la Eurocámara",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
-            "link": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
-            "resumen": "El bloque de la derecha propone reducir los desembolsos del sector público, pero los expertos ven imposible una reducción ambiciosa sin tocar pensiones o sanidad",
+            "titulo": "Audi planea eliminar otros 12.500 puestos de trabajo en Alemania",
+            "link": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
+            "resumen": "El fabricante automovilístico ya había anunciado la supresión de 7.500 empleos en un plan de ajustes que implicará también rebajas salariales",
             "fuente": "El País"
           }
         ]
@@ -78,33 +78,33 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
+            "titulo": "La NASA abre una ventana a los grandes enigmas del universo: primeras imágenes del telescopio ‘Nancy Grace Roman’",
+            "link": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html",
+            "resumen": "El nuevo observatorio espacial cartografiará más de mil millones de galaxias para entender cómo la materia oscura da forma al cosmos y por qué la energía oscura acelera su expansión",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "España y Europa tratan de acelerar su paso a la criptografía postcuántica tras la alerta de EE UU",
+            "link": "https://elpais.com/tecnologia/2026-12-07/espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-alerta-de-ee-uu.html",
+            "resumen": "El anuncio de que la IA amenaza con romper la seguridad de internet en breve pone contra las cuerdas los planes nacionales",
+            "fuente": "El País"
+          },
+          {
             "titulo": "China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra",
             "link": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html",
             "resumen": "Si la sonda ‘Tianwen-2’ logra regresar con éxito en 2027, será la tercera nación en traer material de una roca espacial tras Japón y EE UU",
             "fuente": "El País"
           },
           {
-            "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
-            "link": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
-            "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los más jóvenes nunca lleguen a desarrollarlas",
+            "titulo": "Una comunicación irresponsable de los avances criptográficos de la IA",
+            "link": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
+            "resumen": "Una empresa privada y una agencia estatal han decidido que solamente un puñado de empresas privilegiadas pueden tener información crítica sobre encriptación",
             "fuente": "El País"
           },
           {
             "titulo": "Descubierto el primer caso de humanos que migraron con animales: ualabíes transportados por mar hace 42.000 años",
             "link": "https://elpais.com/ciencia/2026-12-03/descubierto-el-primer-caso-de-humanos-que-migraron-con-animales-ualabies-transportados-por-mar-hace-42000-anos.html",
             "resumen": "Un equipo de arqueólogos halla restos óseos de estos marsupiales en una región donde no eran autóctonos y apunta a los ‘Homo sapiens’ como los responsables de su llegada",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
-            "link": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
-            "resumen": "Las compañías no darán detalles sobre qué avances ha logrado la inteligencia artificial en este campo para no ayudar a actores maliciosos",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Los secretos del huevo, al descubierto: así logra ser duro por fuera y frágil por dentro",
-            "link": "https://elpais.com/ciencia/2026-12-02/los-secretos-del-huevo-al-descubierto-asi-logra-ser-duro-por-fuera-y-fragil-por-dentro.html",
-            "resumen": "Un estudio muestra cómo la conexión de la cáscara exterior con la membrana interior y su geometría lo hacen resistente, pero rompible por el polluelo",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "1-1: Un Real Madrid en inferioridad empata y queda a ocho del Barça",
-            "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259932/asd.html",
-            "resumen": "Un Real Madrid en inferioridad numérica durante más de una hora no pudo pasar del empate ante el Athletic en la Catedral (1-1) y sumó un punto insuficiente que le aleja hasta los ocho de un Barça que no afloja al frente de la…",
+            "titulo": "El once que medita Flick ante el Manchester City",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260364/once-medita-flick-manchester-city.html",
+            "resumen": "Hansi Flick tiene que recomponer su once inicial de cara al partido ante el Manchester City dada la importante baja de Pedri , el último futbolista azulgrana en caer lesionado. La ausencia por motivos físicos del canario se suma a la de…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Mourinho encuentra los gatos pero pierde los puntos",
-            "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259942/mourinho-encuentra-gatos-pierde-puntos.html",
-            "resumen": "Fiel a su estilo inconfundible de tantos y tantos años de 'show' en las salas de prensa, José Mourinho adoptó una expresión portuguesa (\"Los gatos escondidos\") para dar a entender que a su equipo, el Real Madrid , es el único al que le…",
+            "titulo": "Rodri: \"Soy un poco pesado con Lamine, un poco padre\"",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260196/rodri-poco-pesado-lamine-poco-padre.html",
+            "resumen": "Rodri , centrocampista del FC Barcelona , fue el futbolista elegido para comparecer en la previa del duelo de este martes ante el Manchester City , su ex equipo. Además de diseccionar al conjunto inglés, al que conoce muy bien de sus…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,16 +147,16 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 6, 2026",
-    "generada": "18:21",
+    "fecha": "December 7, 2026",
+    "generada": "23:26",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-            "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+            "titulo": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+            "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
             "fuente": "BBC"
           },
           {
@@ -166,15 +166,9 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
-            "link": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
-            "resumen": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-            "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+            "titulo": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+            "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+            "resumen": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
             "fuente": "BBC"
           },
           {
@@ -182,6 +176,12 @@ const EDICION_MUNDO = {
             "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
             "resumen": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged…",
             "fuente": "The Guardian"
+          },
+          {
+            "titulo": "When Will Israel’s New Government Take Office? It’s Complicated.",
+            "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+            "resumen": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Business secretary warns against laws to slow AI development",
-            "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+            "titulo": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+            "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
             "fuente": "BBC"
           },
           {
-            "titulo": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
-            "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-            "resumen": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling…",
+            "titulo": "Elon Musk’s Tesla and SpaceX end merger talks",
+            "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+            "resumen": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
-            "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-            "resumen": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
+            "titulo": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+            "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
+            "resumen": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-            "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-            "resumen": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+            "titulo": "UK social media ban for under-16s to start on 26 May",
+            "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+            "resumen": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
-            "link": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
-            "resumen": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years . But…",
+            "titulo": "New York Times agrees to acquire film platform Letterboxd for $330m",
+            "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+            "resumen": "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts,…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,10 +224,22 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Five celestial events to look out for this winter",
-            "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+            "titulo": "AI told the BBC how to build and detonate a bomb",
+            "link": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
+            "resumen": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
             "fuente": "BBC"
+          },
+          {
+            "titulo": "Starwatch: Prolific Geminids meteor shower to appear around celestial twins",
+            "link": "https://www.theguardian.com/science/2026/dec/07/starwatch-geminids-meteor-shower-sunday-monday-celestial-twins",
+            "resumen": "Wrap up warm and spend an hour looking towards Gemini to see shooting stars on Sunday and Monday It is meteor season and one of the most reliable showers of the year turns up this week: the Geminids. Start your vigil on the evening of…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images",
+            "link": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html",
+            "resumen": "Colorful cosmic clouds, bright stars and distant galaxies are just a few of the telescope’s initial sights.",
+            "fuente": "N.Y. Times"
           },
           {
             "titulo": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
@@ -236,22 +248,10 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Like Humans, These Wasps Can Recognize Faces",
-            "link": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
-            "resumen": "Paper wasps have specialized brains cells that help them know each one of their frenemies’ faces.",
+            "titulo": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
+            "link": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html",
+            "resumen": "Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don’t become mental scars.",
             "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "Meet the goats soft-launching Scottish-grown cashmere",
-            "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-            "resumen": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "26.2 miles, 250 miles above Earth: Nasa astronaut to run marathon in space",
-            "link": "https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space",
-            "resumen": "Anil Menon, who flew to international space station in July, to run St Jude Memphis marathon on station’s treadmill A Nasa astronaut is preparing to run Saturday’s St Jude Memphis marathon – while orbiting 250 miles above Earth on the…",
-            "fuente": "The Guardian"
           }
         ]
       },
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Trump takes control of UK Championship final against Wu",
-            "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.",
+            "titulo": "The unexpected and surprising details in the 958-page Man City document",
+            "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+            "resumen": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
             "fuente": "BBC"
           },
           {
-            "titulo": "NFL week 13: Jaguars v Bears, 49ers v Giants, Bengals v Browns and more – live",
-            "link": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
-            "resumen": "Updates from 6pm (GMT) kick-offs across the NFL NFL investigate handling of Hurts’ clots | Mail Graham It’s GOOD! 49ers 0-3 Giants 11:57, 1st quarter D Zvada 31 yard field goal D Samson 17 yard rush Continue reading...",
+            "titulo": "MLB star Emmanuel Clase found guilty of conspiring with gamblers over rigged pitches",
+            "link": "https://www.theguardian.com/sport/2026/dec/07/emmanuel-clase-luis-ortiz-sports-gambling-rigged-pitches",
+            "resumen": "Luis Ortiz convicted of money laundering conspiracy Trial came as US leagues embrace sports betting sites Cleveland Guardians pitcher Emmanuel Clase was convicted Monday of conspiring with sports gamblers and helping them win bets by…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Emotional Verstappen passes Piastri for thrilling win",
-            "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
+            "titulo": "Pochettino criticises Premier League over Yoro injury",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
             "fuente": "BBC"
           },
           {
-            "titulo": "College Football Playoff: Georgia, Utah, Notre Dame and Wake Forest earn byes as Alabama and USC miss out",
-            "link": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
-            "resumen": "Bulldogs and Utes have been top teams for five weeks USC and Alabama could not force way into bracket Georgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling out the ranks of the…",
+            "titulo": "Manchester City findings have exposed a weak point in football regulator’s powers | Barney Ronay",
+            "link": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
+            "resumen": "There was no evidence Sheikh Mansour was aware of the club’s misdeeds, but does this remote and unknowable person sound like a fit owner of a football club? Wake up babe. New Manchester City 958-page judgment just dropped. How are you…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Watch: FA Cup second round highlights",
-            "link": "https://www.bbc.co.uk/iplayer/episode/m0035b8l?at_medium=RSS&at_campaign=rss",
-            "resumen": "Jason Mohammad presents highlights from the second round of the FA Cup.",
+            "titulo": "Former England captain Knight retires from cricket",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
             "fuente": "BBC"
           }
         ]
