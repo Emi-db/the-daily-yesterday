@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "7 de diciembre de 2026",
-    "generada": "23:26",
+    "fecha": "8 de diciembre de 2026",
+    "generada": "21:37",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "Por qué se reinició la búsqueda del vuelo MH370 más de una década después de que desapareciera",
-            "link": "https://www.bbc.com/mundo/articles/c9p83dln0152o?at_medium=RSS&at_campaign=rss",
-            "resumen": "El avión de Malaysia Airlines desapareció en 2014, desencadenando una de las mayores operaciones de búsqueda en la historia de la aviación.",
+            "titulo": "Quién es Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y al que la revista Time considera una \"estrella emergente\"",
+            "link": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Luis Carlos Rúa obtuvo un escaño en el Senado colombiano gracias a las denuncias que hace disfrazado de elefante blanco. Hablamos con él.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Eisenkot inicia el tortuoso camino para asegurarse la investidura en Israel",
-            "link": "https://elpais.com/internacional/2026-12-07/eisenkot-inicia-el-tortuoso-camino-para-asegurarse-la-investidura-en-israel.html",
-            "resumen": "Unos pocos diputados de su bloque se plantean votar en contra o dimitir, por rechazo a los pactos con ultraortodoxos o árabes",
+            "titulo": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+            "link": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+            "resumen": "La izquierda votará a favor de derribar al Ejecutivo, que confía en la ultraderecha de Marine Le Pen para sobrevivir y aprobar las cuentas",
             "fuente": "El País"
           },
           {
-            "titulo": "La ultraderechista AfD roza el poder en Sajonia - Anhalt: ¿qué significa para Alemania?",
-            "link": "https://www.france24.com/es/europa/20261207-la-ultraderechista-afd-roza-el-poder-en-sajonia-anhalt-qu%C3%A9-significa-para-alemania",
-            "resumen": "Las formaciones políticas históricas alemanas impulsan una alianza para intentar evitar que el partido ultraderechista Alternativa para Alemania (AfD) llegue al Gobierno de Sajonia - Anhalt. Esto en la víspera de una votación del…",
+            "titulo": "Francia: Lecornu fuerza la aprobación del presupuesto social sin votación",
+            "link": "https://www.france24.com/es/video/20261208-francia-lecornu-fuerza-la-aprobaci%C3%B3n-del-presupuesto-social-sin-votaci%C3%B3n",
+            "resumen": "Lecornu activó el artículo 49.3 de la Constitución, que permite al Gobierno aprobar un proyecto de ley sin una votación parlamentaria. La decisión constituye el primer paso para avanzar con el presupuesto, después de que las discusiones…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
-            "link": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo.",
+            "titulo": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
+            "link": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro…",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
-            "link": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
-            "resumen": "Ulrich Siegmund, de AfD, se somete este martes a votación para ser presidente del ‘land’ de Sajonia-Anhalt",
+            "titulo": "Un nuevo temporal inunda en Gaza las tiendas de campaña de los desplazados por la invasión israelí",
+            "link": "https://elpais.com/internacional/2026-12-08/un-temporal-inunda-de-nuevo-los-refugios-de-los-desplazados-en-la-franja-de-gaza.html",
+            "resumen": "Las fuertes lluvias dejan sin cobijo a 144.000 personas. El Ministerio de Sanidad da cuenta de 13 muertos en el último mes por el frío y el agua",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
-            "link": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
-            "resumen": "El exgobernador del Banco de España ha recibido un voto mayoritario en la Comisión de Economía de la Eurocámara",
+            "titulo": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
+            "link": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
+            "resumen": "Todos los grupos políticos del Parlamento Europeo usaron guante blanco en la comparecencia de Hernández de Cos para convertirse en presidente del BCE",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
-            "link": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
-            "resumen": "La respuesta ante una posible crisis con la deuda francesa o la lucha contra la inflación centrarán la comparecencia del exgobernador ante la Eurocámara",
+            "titulo": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+            "link": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
+            "resumen": "La Comisión Europea busca evitar que ambas empresas incurran en abuso de mercado por su dominio actual",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Audi planea eliminar otros 12.500 puestos de trabajo en Alemania",
-            "link": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
-            "resumen": "El fabricante automovilístico ya había anunciado la supresión de 7.500 empleos en un plan de ajustes que implicará también rebajas salariales",
+            "titulo": "Hacienda exige a los no residentes acreditar sus impuestos en el extranjero para poder reducirse en España el de patrimonio",
+            "link": "https://elpais.com/economia/2026-12-08/hacienda-exige-a-los-no-residentes-acreditar-sus-impuestos-en-el-extranjero-para-poder-reducirse-en-espana-el-de-patrimonio.html",
+            "resumen": "El TEAC defiende que es necesario acreditar la liquidación del impuesto equivalente al IRPF y la tributación efectivamente soportada en otro país",
             "fuente": "El País"
           }
         ]
@@ -78,9 +78,9 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "La NASA abre una ventana a los grandes enigmas del universo: primeras imágenes del telescopio ‘Nancy Grace Roman’",
-            "link": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html",
-            "resumen": "El nuevo observatorio espacial cartografiará más de mil millones de galaxias para entender cómo la materia oscura da forma al cosmos y por qué la energía oscura acelera su expansión",
+            "titulo": "Los caballos recurren al azufre cuando se les acaba el oxígeno",
+            "link": "https://elpais.com/ciencia/2026-12-08/los-caballos-recurren-al-azufre-cuando-se-les-acaba-el-oxigeno.html",
+            "resumen": "Un gen duplicado hace millones de años les permite aprovechar sulfuros que en el resto de mamíferos pueden provocar muerte celular",
             "fuente": "El País"
           },
           {
@@ -90,9 +90,9 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra",
-            "link": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html",
-            "resumen": "Si la sonda ‘Tianwen-2’ logra regresar con éxito en 2027, será la tercera nación en traer material de una roca espacial tras Japón y EE UU",
+            "titulo": "La NASA abre una ventana a los grandes enigmas del universo: primeras imágenes del telescopio ‘Nancy Grace Roman’",
+            "link": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html",
+            "resumen": "El nuevo observatorio espacial cartografiará más de mil millones de galaxias para entender cómo la materia oscura da forma al cosmos y por qué la energía oscura acelera su expansión",
             "fuente": "El País"
           },
           {
@@ -102,9 +102,9 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "Descubierto el primer caso de humanos que migraron con animales: ualabíes transportados por mar hace 42.000 años",
-            "link": "https://elpais.com/ciencia/2026-12-03/descubierto-el-primer-caso-de-humanos-que-migraron-con-animales-ualabies-transportados-por-mar-hace-42000-anos.html",
-            "resumen": "Un equipo de arqueólogos halla restos óseos de estos marsupiales en una región donde no eran autóctonos y apunta a los ‘Homo sapiens’ como los responsables de su llegada",
+            "titulo": "China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra",
+            "link": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html",
+            "resumen": "Si la sonda ‘Tianwen-2’ logra regresar con éxito en 2027, será la tercera nación en traer material de una roca espacial tras Japón y EE UU",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "El once que medita Flick ante el Manchester City",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260364/once-medita-flick-manchester-city.html",
-            "resumen": "Hansi Flick tiene que recomponer su once inicial de cara al partido ante el Manchester City dada la importante baja de Pedri , el último futbolista azulgrana en caer lesionado. La ausencia por motivos físicos del canario se suma a la de…",
+            "titulo": "¡Cherki la manda arriba solo entrar!",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004258981/barcelona-manchester-city-directo-hoy-champions-league-futbol.html",
+            "resumen": "Sigue el partido de la Champions que el Barça de Flick disputa contra el City de Maresca.",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Rodri: \"Soy un poco pesado con Lamine, un poco padre\"",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260196/rodri-poco-pesado-lamine-poco-padre.html",
-            "resumen": "Rodri , centrocampista del FC Barcelona , fue el futbolista elegido para comparecer en la previa del duelo de este martes ante el Manchester City , su ex equipo. Además de diseccionar al conjunto inglés, al que conoce muy bien de sus…",
+            "titulo": "El 1x1 del Barça ante el City al descanso",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260699/1x1-barca-city-descanso.html",
+            "resumen": "Joan Garcia Atento",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,41 +147,41 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 7, 2026",
-    "generada": "23:26",
+    "fecha": "December 8, 2026",
+    "generada": "21:37",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-            "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+            "titulo": "World on borrowed time with AI safety, Microsoft warns",
+            "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
-            "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-            "resumen": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged…",
+            "titulo": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+            "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+            "resumen": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-            "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-            "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-            "resumen": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "When Will Israel’s New Government Take Office? It’s Complicated.",
-            "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
-            "resumen": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+            "titulo": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+            "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+            "resumen": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
             "fuente": "N.Y. Times"
+          },
+          {
+            "titulo": "Far right takes power in German state for first time since World War Two",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+            "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+            "resumen": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them.…",
+            "fuente": "The Guardian"
           }
         ]
       },
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
-            "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
+            "titulo": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+            "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Elon Musk’s Tesla and SpaceX end merger talks",
-            "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-            "resumen": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have…",
+            "titulo": "Americans split on whether their quality of life will improve under new Congress, poll finds",
+            "link": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
+            "resumen": "Exclusive: People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found The majority of Americans, across party lines, are united in their hope that the new Congress will…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-            "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-            "resumen": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
+            "titulo": "Sustainable Shopping Tips",
+            "link": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
+            "resumen": "How to buy greener without breaking your budget.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "UK social media ban for under-16s to start on 26 May",
-            "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-            "resumen": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+            "titulo": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+            "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
             "fuente": "BBC"
           },
           {
-            "titulo": "New York Times agrees to acquire film platform Letterboxd for $330m",
-            "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
-            "resumen": "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts,…",
+            "titulo": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+            "link": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+            "resumen": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files Business live – latest updates Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,34 +224,34 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
+            "titulo": "Why are data centres such a big deal in Scotland?",
+            "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+            "resumen": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "100 experts wargamed climate breakdown. Here's what happened",
+            "link": "https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened",
+            "resumen": "European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings warm tropical water to Europe. The current has already weakened because of climate…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Watch This NASA Astronaut Spin a Dreidel in Zero Gravity",
+            "link": "https://www.nytimes.com/2026/12/08/science/nasa-astronaut-dreidel-zero-gravity-hannukah.html",
+            "resumen": "The astronaut Jessica U. Meir commemorated Hanukkah aboard the International Space Station. In the vacuum of space, the top could spin forever.",
+            "fuente": "N.Y. Times"
+          },
+          {
             "titulo": "AI told the BBC how to build and detonate a bomb",
-            "link": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
+            "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
             "resumen": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Starwatch: Prolific Geminids meteor shower to appear around celestial twins",
-            "link": "https://www.theguardian.com/science/2026/dec/07/starwatch-geminids-meteor-shower-sunday-monday-celestial-twins",
-            "resumen": "Wrap up warm and spend an hour looking towards Gemini to see shooting stars on Sunday and Monday It is meteor season and one of the most reliable showers of the year turns up this week: the Geminids. Start your vigil on the evening of…",
+            "titulo": "Allow scientists to grow human embryos for 30 days, says Nuffield report",
+            "link": "https://www.theguardian.com/science/2026/dec/08/allow-scientists-grow-human-embryos-30-days-nuffield-report-uk",
+            "resumen": "Extension of current 14-day rule would require UK law change – although some groups are opposed Scientists should be able to grow human embryos for up to a month so they can pursue medical advances that could save lives, but only on a…",
             "fuente": "The Guardian"
-          },
-          {
-            "titulo": "NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images",
-            "link": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html",
-            "resumen": "Colorful cosmic clouds, bright stars and distant galaxies are just a few of the telescope’s initial sights.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
-            "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
-            "resumen": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
-            "link": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html",
-            "resumen": "Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don’t become mental scars.",
-            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "The unexpected and surprising details in the 958-page Man City document",
-            "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+            "titulo": "Manchester City say their defence is irrefutable - this is their argument",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+            "resumen": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
             "fuente": "BBC"
           },
           {
-            "titulo": "MLB star Emmanuel Clase found guilty of conspiring with gamblers over rigged pitches",
-            "link": "https://www.theguardian.com/sport/2026/dec/07/emmanuel-clase-luis-ortiz-sports-gambling-rigged-pitches",
-            "resumen": "Luis Ortiz convicted of money laundering conspiracy Trial came as US leagues embrace sports betting sites Cleveland Guardians pitcher Emmanuel Clase was convicted Monday of conspiring with sports gamblers and helping them win bets by…",
+            "titulo": "Barcelona v Manchester City: Champions League – live",
+            "link": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
+            "resumen": "⚽️ Champions League updates from the 8pm GMT kick-off ⚽️ Live scores | Studious Rodri faces City reunion | Mail Scott Manchester City get the ball rolling. Quite the atmosphere at Camp Nou. The teams are out! Barcelona in their blaugrana…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Pochettino criticises Premier League over Yoro injury",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+            "titulo": "Klitschko predicts victory for 'powerhouse' Joshua",
+            "link": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
+            "resumen": "Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-anticipated fight in Cardiff on Friday.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Manchester City findings have exposed a weak point in football regulator’s powers | Barney Ronay",
-            "link": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
-            "resumen": "There was no evidence Sheikh Mansour was aware of the club’s misdeeds, but does this remote and unknowable person sound like a fit owner of a football club? Wake up babe. New Manchester City 958-page judgment just dropped. How are you…",
+            "titulo": "Zion Williamson has become the big kid living a very messy, modern life",
+            "link": "https://www.theguardian.com/sport/2026/dec/08/zion-williamson-pelicans-nba",
+            "resumen": "The ‘generational’ Pelicans forward has endured problems on and off the court and sadly for him, we all know about it Say it’s a slow night and you’re curious. What happened to Zion Williamson? You know, the big kid. The one with the dunk…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Former England captain Knight retires from cricket",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
+            "titulo": "Ethiopian athlete Gesese killed and body hidden under bed",
+            "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
             "fuente": "BBC"
           }
         ]

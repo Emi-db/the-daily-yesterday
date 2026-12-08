@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "7 de diciembre de 2026",
-  "generada": "23:26",
+  "fecha": "8 de diciembre de 2026",
+  "generada": "21:37",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Cruce político por la reelección de Jaldo, desde el PJ dicen que \"la oposición intenta ganar en los tribunales lo que no puede en las urnas\"",
-          "link": "https://www.clarin.com/politica/cruce-politico-reeleccion-jaldo-tucuman-peronismo-dicen-oposicion-intenta-ganar-tribunales_0_Z3vlLseh4o.html",
-          "resumen": "La intendenta de San Miguel de Tucumán defendió la candidatura del gobernador luego de que el máximo tribunal nacional se declarara competente para revisar el artículo 90 de la Constitución provincial. La Fiscalía de Estado alista el…",
+          "titulo": "Pese a las tensiones entre Milei y Lula, Argentina suma exportaciones de gas a Brasil a través de Bolivia",
+          "link": "https://www.clarin.com/energia-y-mineria/pese-tensiones-milei-lula-argentina-suma-exportaciones-gas-brasil-traves-bolivia_0_q9mQROOKr6.html",
+          "resumen": "Nueve empresas firmaron contratos para transportar gas argentino al mercado brasileño hasta abril de 2027. El crecimiento de Vaca Muerta y las nuevas obras de infraestructura amplían las posibilidades de abastecer a la mayor economía de…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión entre Milei y la UCA por la pobreza",
-          "link": "https://www.lanacion.com.ar/politica/el-video-de-agustin-salvia-con-francisco-y-prevost-que-se-viralizo-en-medio-de-la-tension-entre-nid07122026/",
-          "resumen": "El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del observatorio; el Santo Padre destacaba la solidez de su metodología y advertía sobre posibles intentos de influir en sus…",
+          "titulo": "Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del entretenimiento”, dijo el Presidente",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-si-yo-tuviera-que-invertir-lo-haria-en-el-sector-del-nid08122026/",
+          "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "El intendente de PBA que busca ser gobernador cumplió su promesa: caminó más de 350 kilómetros en 21 días hasta La Plata",
-          "link": "https://www.infobae.com/politica/2026/12/07/el-intendente-de-pba-que-busca-ser-gobernador-cumplio-su-promesa-camino-mas-de-350-kilometros-en-21-dias-hasta-la-plata/",
-          "resumen": "Franco Flexas inició su campaña para llegar a la gobernación con una caminata de más de 350 kilómetros que inició en la localidad de Los Toldos y finalizó en la puerta de la Casa de Gobierno bonaerense",
+          "titulo": "Tensión por los acuerdos comerciales: Milei y Quirno le respondieron a Brasil y hablaron sobre el futuro del Mercosur",
+          "link": "https://www.infobae.com/politica/2026/12/08/tension-por-los-acuerdos-comerciales-milei-y-quirno-le-respondieron-a-brasil-y-hablaron-sobre-el-futuro-del-mercosur/",
+          "resumen": "El Presidente descartó que la pelea con Lula rompa el bloque porque \"los acuerdos tienen rango constitucional\". Quirno acusó a Brasilia de doble vara. En la Cancillería anticipan que la Argentina negociará por su cuenta \"cuando las…",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Milei promete reequipar a las Fuerzas Armadas, pero no logra calmar el malestar militar por los salarios, la obra social y la demora en los ascensos",
-          "link": "https://www.clarin.com/politica/milei-promete-reequipar-fuerzas-armadas-logra-calmar-malestar-militar-salarios-obra-social-demora-ascensos_0_tioVYlmwRq.html",
-          "resumen": "La intención de reequipamiento no logró opacar los problemas internos y el malestar El cajoneo del ascenso del subjefe de la fuerza de aire desde hace dos años por un caso de un abuso sexual que no lo afecta directamente sino de manera…",
+          "titulo": "Pilar, Mar del Plata y Córdoba: Javier y Karina Milei aceleran el \"modo campaña\" antes de viajar a Estados Unidos",
+          "link": "https://www.clarin.com/politica/pilar-mar-plata-cordoba-javier-karina-milei-aceleran-modo-campana-viajar-eeuu_0_e29w8TWq0I.html",
+          "resumen": "El sábado estuvieron en Rosario y ahora recorren juntos y por separados esos distritos. Preparan impugnación contra Martín Llaryora. Además, el Presidente hará un acto en el Banco Central por la nueva Carta Orgánica y se mostrará con…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos”, dijo el Presidente",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-anticipo-un-triunfo-en-primera-vuelta-para-las-nid07122026/",
-          "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+          "titulo": "Milei redobló su ataque contra el periodismo y apuntó contra Nelson Castro por una opinión sobre Malvinas",
+          "link": "https://www.lanacion.com.ar/politica/el-gobierno-redoblo-su-ataque-al-periodismo-y-apunto-contra-nelson-castro-nid08122026/",
+          "resumen": "Además del Presidente, el canciller Pablo Quirno y el asesor presidencial Santiago Caputo también salieron al cruce del conductor; con el miso tono, el ministro de Economía le contestó también a Andrés Oppenheimer",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "Por qué Milei le carga la responsabilidad de la recesión al conflicto en Medio Oriente",
-          "link": "https://www.clarin.com/economia/milei-carga-responsabilidad-recesion-conflicto-medio-oriente_0_UMCY4yThUI.html",
-          "resumen": "En una entrevista con CNN, el Presidente dijo que se equivocó al estimar la duración del conflicto de Medio Oriente. Cuál es el impacto concreto en la economía local de la guerra de Estados Unidos e Israel con Irán desde febrero.",
+          "titulo": "Milei sugirió una posible recompra de deuda: \"Uno puede explorar hacer un rescate\"",
+          "link": "https://www.clarin.com/economia/milei-sugirio-posible-recompra-deuda-puede-explorar-hacer-rescate_0_wUz3TJm5BJ.html",
+          "resumen": "El Presidente dijo que el Gobierno podría avanzar en esa operación ante la baja de los precios de los bonos. Planteó que si, por ejemplo, se utilizaran US$ 30.000 millones \"podría llevarse toda la deuda\".",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Cuántos dólares podrían comprar los argentinos en el año electoral y por qué el Gobierno es optimista",
-          "link": "https://www.lanacion.com.ar/economia/cuantos-dolares-podrian-comprar-los-argentinos-en-el-ano-electoral-y-por-que-el-gobierno-es-nid07122026/",
-          "resumen": "Comafi estimó que la demanda privada de divisas crecería un 26% respecto de este año; Caputo apuesta a que las inversiones del RIGI y las exportaciones fortalezcan la oferta",
+          "titulo": "El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas",
+          "link": "https://www.lanacion.com.ar/economia/el-banco-central-hace-equilibrio-para-tratar-de-evitar-presiones-sobre-las-tasas-en-medio-del-nid08122026/",
+          "resumen": "En medio del repunte estacional de la demanda de pesos, la entidad retira e inyecta a la vez liquidez a plaza mientras mantiene tutelado al dólar y busca no cortar la compra de reservas",
           "fuente": "La Nación"
         },
         {
-          "titulo": "La masa de ingresos se estancó con la llegada de Javier Milei y depende cada vez más del trabajo informal",
-          "link": "https://www.ambito.com/economia/la-masa-ingresos-se-estanco-la-llegada-javier-milei-y-depende-cada-vez-mas-del-trabajo-informal-n6353451",
-          "resumen": "La pérdida de poder adquisitivo y el cambio en la composición del empleo, con mayor informalidad, explican el estancamiento de los ingresos en Argentina.",
+          "titulo": "Córdoba definió el cronograma del Presupuesto 2027, que incluye nuevas bajas de impuestos",
+          "link": "https://www.ambito.com/economia/cordoba-definio-el-cronograma-del-presupuesto-2027-que-incluye-nuevas-bajas-impuestos-n6353735",
+          "resumen": "El paquete de Martín Llaryora prevé beneficios para comercios, viviendas y vehículos. El 17 de diciembre se realizará la audiencia pública.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "Después de Vicuña, la mayor minera del mundo busca nuevos proyectos en Argentina",
-          "link": "https://www.clarin.com/energia-y-mineria/despues-vicuna-mayor-minera-mundo-busca-nuevos-proyectos-argentina_0_SUv5HWXZaZ.html",
-          "resumen": "La australiana BHP destaca el potencial en cobre de Argentina. Busca sumar empresas argentinas a un programa para incentivar la exploración. El vicepresidente de Asuntos Corporativos para América Latina explica los planes de la minera…",
+          "titulo": "El banco de Mercado Pago en 12 preguntas: qué cambia en la app y cuándo se podrá cobrar el sueldo",
+          "link": "https://www.clarin.com/economia/banco-mercado-pago-12-preguntas-cambia-app-podra-cobrar-sueldo_0_eFp13THIz0.html",
+          "resumen": "La Argentina será el primer mercado de la región en el que la fintech operará como banco. La compañía estima que la puesta en marcha llevará entre nueve y doce meses. Qué pasará con la cuenta de la billetera y qué opciones se abren para…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "En un día con poco movimiento, el riesgo país arrancó la semana al alza y se consolidó por encima de los 900 puntos",
-          "link": "https://www.lanacion.com.ar/economia/dolar/dia-de-poco-movimiento-el-riesgo-pais-arranca-la-semana-al-alza-y-se-consolida-por-encima-de-los-900-nid07122026/",
-          "resumen": "Los títulos soberanos en dólares operaron con pérdidas, mientras que las acciones argentinas que cotizan en Wall Street tendieron a la baja",
+          "titulo": "Se desarma un mito: bajan las retenciones y la recaudación se mantiene en niveles elevados",
+          "link": "https://www.lanacion.com.ar/economia/campo/se-desarma-un-mito-bajan-las-retenciones-y-la-recaudacion-se-mantiene-en-niveles-elevados-nid08122026/",
+          "resumen": "La cosecha récord permitió sostener un importante ingreso por derechos de exportación; el dato no prueba que el alivio fiscal se autofinancie, pero sí que una menor alícuota no implica necesariamente una caída proporcional de recursos",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Ajuste en Brasil: el Gobierno de Lula anuncia unnuevo paquete de recortes e impuestos a la banca y \"big techs\"",
-          "link": "https://www.clarin.com/mundo/ajuste-brasil-gobierno-lula-anuncia-unnuevo-paquete-recortes-impuestos-banca-big-techs_0_O82NOEXeyn.html",
-          "resumen": "El plan económico busca un impacto de unos 20.000 millones de dólares para equilibrar las cuentas públicas mediante la reducción de erogaciones y mayores cargas impositivas. La iniciativa legislativa contempla gravar a las grandes…",
+          "titulo": "Francia amplía su apuesta por la energía nuclear y construirá ocho nuevos reactores",
+          "link": "https://www.clarin.com/energia-y-mineria/francia-amplia-apuesta-energia-nuclear-construira-nuevos-reactores_0_l2xegIDRDw.html",
+          "resumen": "El presidente Emmanuel Macron anunció que el país elevará a 14 el número de reactores previstos en su plan de expansión nuclear. Busca reducir la dependencia de los combustibles fósiles y mejorar la competitividad de la economía.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Hezbollah redobla la presión sobre el gobierno libanés con protestas y bloqueos en Beirut",
-          "link": "https://www.lanacion.com.ar/el-mundo/hezbollah-redobla-la-presion-sobre-el-gobierno-libanes-con-protestas-y-bloqueos-en-beirut-nid07122026/",
-          "resumen": "Los manifestantes del grupo terrorista bloquearon la principal ruta de acceso al aeropuerto de la capital libanesa, en la sexta noche consecutiva de movilizaciones contra la decisión del Ejecutivo de avanzar con el desarme de su brazo…",
+          "titulo": "El principal diario de Chile cuestionó la estrategia de Milei y pidió que la disputa no contamine la relación bilateral",
+          "link": "https://www.lanacion.com.ar/el-mundo/el-principal-diario-de-chile-cuestiono-la-estrategia-de-milei-y-pidio-que-la-disputa-no-contamine-la-nid08122026/",
+          "resumen": "En un editorial, El Mercurio sostuvo que la ofensiva diplomática y legal de la Casa Rosada mezcla asuntos distintos: el reclamo de soberanía, el tránsito por aguas argentinas y el proyecto de conexión marítima entre Punta Arenas y Puerto…",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Denuncian que Nicolás Maduro y Cilia Flores lideraron una red de corrupción de más de 36.000 millones de dólares",
-          "link": "https://www.clarin.com/mundo/denuncian-nicolas-maduro-cilia-flores-lideraron-red-corrupcion-36000-millones-dolares_0_gbadxz97cn.html",
-          "resumen": "Un documento de Transparencia Venezuela entregado a los tribunales de Nueva York expone maniobras que involucraron a más de 860 firmas entre 2013 y 2026. La investigación detalla 154 episodios ilícitos con ramificaciones financieras que…",
+          "titulo": "Fin de año bajo amenaza en Estados Unidos: el Congreso negocia a contrarreloj para evitar un nuevo cierre del gobierno",
+          "link": "https://www.clarin.com/mundo/fin-ano-amenaza-estados-unidos-congreso-negocia-contrarreloj-evitar-nuevo-cierre-gobierno_0_qbVAuTZEMM.html",
+          "resumen": "La falta de financiamiento paralizaría áreas federales clave y obligaría a empleados esenciales a cumplir tareas sin percibir su salario de inmediato. El transporte aéreo enfrentaría cancelaciones y demoras masivas por el posible…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Sigue la tensión entre los Windsor: el príncipe Harry expresó su deseo de reconciliarse con la familia real",
-          "link": "https://www.lanacion.com.ar/el-mundo/sigue-la-tension-entre-los-windsor-el-principe-harry-expreso-su-deseo-de-reconciliarse-con-la-nid07122026/",
-          "resumen": "Durante una conversación en la Universidad de Georgetown, en Washington, el duque de Sussex habló sobre el futuro que imagina",
+          "titulo": "Nueva York aumenta la presencia de la policía y de la Guardia Nacional en el subte por el asesinato del chef chino",
+          "link": "https://www.lanacion.com.ar/estados-unidos/nueva-york-aumenta-la-presencia-de-la-policia-y-de-la-guardia-nacional-en-el-subte-por-el-asesinato-nid08122026/",
+          "resumen": "Hubo anuncios del Departamento de Policía local y de la gobernadora del estado, la demócrata Kathy Hochul; Trump calificó de “animal” al menor de los tres atacantes de Liang y pidió un castigo severo",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Alerta en Europa por las reservas de gas: temen un invierno más frío y nuevas subas de precios",
-          "link": "https://www.clarin.com/mundo/alerta-europa-reservas-gas-temen-invierno-frio-nuevas-subas-precios_0_95IMAVMfSC.html",
-          "resumen": "Los depósitos subterráneos del bloque iniciaron la temporada fría por debajo del 70 % de su capacidad, el registro más bajo para esta época desde 2013. El encarecimiento del megavatio hora en el mercado de referencia complica el…",
+          "titulo": "Festejo multitudinario en Roma: el Papa homenajeó a la Virgen de la Inmaculada Concepción y dejó un mensaje de esperanza",
+          "link": "https://www.clarin.com/mundo/festejo-multitudinario-roma-papa-homenajeo-virgen-inmaculada-concepcion-dejo-mensaje-esperanza_0_aCVF7cRrME.html",
+          "resumen": "Durante la emotiva jornada en Roma, el pontífice dedicó 40 minutos a saludar y abrazar de manera individual a más de doscientos enfermos y a sus familias. Acompañado por el cardenal vicario Baldo Reina y el alcalde Roberto Gualtieri, el…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Di María y Correa, los dos \"Ángeles\" de la final del Torneo Clausura: de las calles de Rosario a Qatar y de la gloria compartida a un título como rivales",
-          "link": "https://www.clarin.com/deportes/di-maria-correa-angeles-final-torneo-clausura-calles-rosario-qatar-gloria-compartida-titulo-rivales_0_PROJC62f8I.html",
-          "resumen": "Las infancias difíciles, las historias de superación y las vidas paralelas de dos campeones del mundo que estarán frente a frente el sábado en La Plata. Sus diferentes maneras de ejercer el liderazgo en Rosario Central y River, y el…",
+          "titulo": "River y la final que vale millones: cuánto dinero se juega ante Central por el pase a la Copa Libertadores",
+          "link": "https://www.clarin.com/deportes/river-final-vale-millones-dinero-juega-central-pase-copa-libertadores_0_nWXYppj29H.html",
+          "resumen": "El equipo de Núñez buscará consagrarse frente al Canalla en La Plata para asegurarse el último boleto al máximo torneo continental. La clasificación le garantizaría un piso de tres millones de dólares sólo por disputar la fase de grupos.…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Ángel Correa, la gran carta de River para volver a ser campeón: “Ahora disfruto y se me nota cuando juego”",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/angel-correa-la-gran-carta-de-river-para-volver-a-ser-campeon-ahora-disfruto-y-se-me-nota-cuando-nid07122026/",
-          "resumen": "Con nueve goles y tres asistencias en 20 partidos, hoy es el futbolista más determinante del equipo de Leo Ponzio, que jugará la final del Clausura ante Rosario Central",
+          "titulo": "Champions League, EN VIVO: el minuto a minuto de los partidos",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/champions-league-en-vivo-nid08122026/",
+          "resumen": "Se disputa en Europa la sexta fecha, la última del año, con siete partidos en simultáneo",
           "fuente": "La Nación"
         },
         {
-          "titulo": "La confesión del arquero de España Sub 17 tras eliminar a Argentina: \"Sufro mucho en los penales\"",
-          "link": "https://www.ole.com.ar/futbol-internacional/confesion-guille-ponce-arquero-espana-sub-17-mundial-eliminacion-argentina_0_5WWRHw5b3N.html",
-          "resumen": "Guille Ponce, héroe de la Roja luego de tapar dos disparos en la tanda por los cuartos de final, se sinceró después de meterse entre los cuatro mejores.",
+          "titulo": "Toluca vs. Palmeiras, por la Copa Intercontinental: día, hora, cómo ver y el difícil camino a la gran final ante el PSG",
+          "link": "https://www.ole.com.ar/futbol-internacional/toluca-vs-palmeiras-dia-hora-tv-ver-copa-intercontinental-dificil-camino-final-psg_0_MZPlVOIBoQ.html",
+          "resumen": "Los campeones de la Concachampions y de la Libertadores chocan este miércoles en Doha, por los cuartos de final. Conocé todos los detalles del partido.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Italia eliminó a Brasil del Mundial Sub 17 en una dramática definición por penales con un Gato como héroe",
-          "link": "https://www.clarin.com/deportes/italia-elimino-brasil-mundial-sub-17-dramatica-definicion-penales-gato-heroe_0_d462SBLw3O.html",
-          "resumen": "Carlo Galliera, un arquero de 17 años y 1,91 metro que juega en el Inter, atajó tres remates en la tanda tras el 0-0 en los 90 minutos. La Azzurra, vigente campeona europea de la categoría, enfrentará el jueves a Francia por un lugar en…",
+          "titulo": "¿Billetera mata historia?: el duelo entre los clubes de Inglaterra y España que domina la Champions League",
+          "link": "https://www.clarin.com/deportes/billetera-mata-historia-duelo-clubes-inglaterra-espana-domina-champions-league_0_KW4ppKDI9r.html",
+          "resumen": "Los cruces entre Barcelona ante Manchester City y Arsenal frente a Real Madrid pondrán a prueba la rivalidad entre las dos naciones más representadas de Europa. Mientras los británicos dominan en inversión millonaria y contratos de…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Agenda de TV y streaming del martes: Barcelona - Manchester City, Aston Villa - PSG y United - Lepizig, por la Champions",
-          "link": "https://www.lanacion.com.ar/deportes/agenda-de-tv-y-streaming-del-martes-barcelona-manchester-city-aston-villa-psg-y-united-lepizig-por-nid07122026/",
-          "resumen": "El principal torneo de clubes de Europa acapara la atención",
+          "titulo": "Yael Falcón Pérez fue elegido el árbitro para la final entre Rosario Central y River: quiénes lo acompañarán",
+          "link": "https://www.lanacion.com.ar/deportes/hockey/yael-falcon-perez-fue-elegido-el-arbitro-para-rosario-central-y-river-quienes-lo-acompanaran-nid08122026/",
+          "resumen": "La AFA confirmó el equipo arbitral para la definición del Torneo Clausura 2026, que se disputará este sábado, a las 19, en La Plata; los antecedentes del juez",
           "fuente": "La Nación"
         }
       ]
