@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "10 de diciembre de 2026",
-  "generada": "00:25",
+  "fecha": "11 de diciembre de 2026",
+  "generada": "02:56",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Polémica por la carta contra Agustín Salvia en la UCA: denuncian firmas falsas y arrepentidos tras las críticas del Gobierno al investigador",
-          "link": "https://www.clarin.com/politica/polemica-carta-agustin-salvia-uca-denuncian-firmas-falsas-arrepentidos-criticas-gobierno-investigador_0_ma5QnJ8TZc.html",
-          "resumen": "Exalumnos denunciaron que fueron incorporados al listado sin su consentimiento, mientras que economistas admitieron que firmaron sin conocer el verdadero objetivo de la carta. El reclamo contra el titular del Observatorio de la Deuda…",
+          "titulo": "Javier Milei encabezó el congreso de LLA bonaerense en Pilar y prometió: \"Vamos a pintar la provincia de violeta\"",
+          "link": "https://www.clarin.com/politica/javier-milei-encabezo-congreso-lla-bonaerense-pilar-prometio-vamos-pintar-provincia-violeta_0_IK8jYmLw9r.html",
+          "resumen": "El Presidente apuntó contra Axel Kicillof por la inseguridad y afirmó que su fuerza ganará las elecciones de 2027 en primera vuelta. El encuentro partidario incluyó la presentación de una iniciativa para eliminar la Legislatura bicameral…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la pobreza de “precaria” y “poco seria”",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-que-la-medicion-de-la-pobreza-de-la-uca-es-un-nid09122026/",
-          "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+          "titulo": "Javier Milei y sus medidas, en vivo: “Vayamos a ganar la Provincia”, dijo el Presidente en el congreso bonaerense de LLA",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-le-ponemos-un-cepo-a-la-decadencia-dijo-el-mandatario-durante-el-nid10122026/",
+          "resumen": "El minuto a minuto de las decisiones del mandatario, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Una integrante de la ONU visitó Maimará, el pueblo de Jujuy premiado como destino turístico",
-          "link": "https://www.infobae.com/politica/2026/12/09/una-integrante-de-la-onu-visito-maimara-el-pueblo-de-jujuy-premiado-como-destino-turistico/",
-          "resumen": "Shaikha Alnuwais, secretaria general de ONU Turismo, recorrió la ciudad de la quebrada, que en 2025 ganó el certamen Best Tourism Village. Lo acompañaron el secretario de Turismo de la Nación Daniel Scioli, y el gobernador Carlos Sadir",
+          "titulo": "Un homenaje a Raúl Alfonsín encabezado por Massa sirvió para mostrar un nuevo avance del armado opositor",
+          "link": "https://www.infobae.com/politica/2026/12/10/un-homenaje-a-raul-alfonsin-encabezado-por-massa-sirvio-para-mostrar-un-nuevo-avance-del-armado-opositor/",
+          "resumen": "Fue en Chascomús, a 43 años del retorno a la democracia. Hubo una fuerte presencia del Frente Renovador. Hubo representantes de otros sectores del peronismo como Gerardo Zamora, Tolosa Paz, Katopodis y Cascallares",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Milei salió a la puerta de la Rosada antes del acto en el BCRA: estandartes militantes, la fórmula de 2027 y otra fuerte crítica a Lula",
-          "link": "https://www.clarin.com/politica/milei-salio-puerta-rosada-acto-bcra-estandartes-militantes-formula-2027-fuerte-critica-lula_0_PXeg2lfHO4.html",
-          "resumen": "El Presidente saludó a la agrupación \"Las fuerzas del cielo\", que responde a Santiago Caputo. Dijo que Lula está cerca de Irán, volvió a apuntar contra Salvia por los datos de pobreza de la UCA y dejó un mensaje electoral: \"El 70 por…",
+          "titulo": "En un trámite exprés, el Gobierno avanzó en el Senado con un acuerdo clave con Estados Unidos",
+          "link": "https://www.clarin.com/politica/tramite-expres-gobierno-avanzo-senado-acuerdo-clave-estados-unidos_0_Z0qMmeU9QC.html",
+          "resumen": "Se trata de un proyecto que incluye un convenio comercial reclamado por Donald Trump. También hay ocho tratados internacionales.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Investigadores del Conicet y de universidades nacionales y privadas dieron un fuerte respaldo a Agustín Salvia",
-          "link": "https://www.lanacion.com.ar/politica/investigadores-del-conicet-y-de-universidades-nacionales-y-privadas-dieron-un-fuerte-respaldo-a-nid09122026/",
-          "resumen": "Reconocidos especialistas en el área de humanidades y ciencias sociales rechazaron las críticas del Gobierno a las mediciones del Observatorio de la Deuda Social Argentina y una carta de graduados de la UCA que circuló en las redes",
+          "titulo": "La inquietud por el traspaso de la Justicia a la Ciudad recorrió la recepción de la cena anual de los magistrados",
+          "link": "https://www.lanacion.com.ar/politica/la-inquietud-por-el-traspaso-de-la-justicia-a-la-ciudad-recorrio-la-recepcion-de-la-comida-anual-de-nid10122026/",
+          "resumen": "La reunión en La Rural congregó a jueces, fiscales y funcionarios del Gobierno; las expectativas por los discursos de Rosenkrantz, Basso y el ministro Mahiques",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "La construcción cayó fuerte en octubre, pero la industria tuvo una leve mejora",
-          "link": "https://www.clarin.com/economia/construccion-cayo-fuerte-octubre-industria-leve-mejora_0_89lHMsl1Sg.html",
-          "resumen": "Según el INDEC, la actividad del sector de la construcción bajó 4,3% con respecto a septiembre. La actividad manufacturera, por su parte tuvo una leve suba de 0,7% contra el mes previo, pero retrocedió 2,7% a nivel interanual.",
+          "titulo": "Campana, Valentín Alsina y los otros mensajes del grupo Techint para un 2027 en el que puede pasar de todo",
+          "link": "https://www.clarin.com/economia/campana-valentin-alsina-mensajes-grupo-techint-2027-puede-pasar_0_wgIZz12CYs.html",
+          "resumen": "En el seminario ProPymes del principal grupo industrial se aseguró que ambas plantas estarán produciendo a pleno. El póker de ases que vaticinó un economista, el avance de China y la receta de otros países.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivamente insuficiente”",
-          "link": "https://www.lanacion.com.ar/economia/melconian-cuestiono-como-se-mide-la-pobreza-en-la-argentina-es-un-indicador-definitivamente-nid09122026/",
-          "resumen": "El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima",
+          "titulo": "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 3",
+          "link": "https://www.lanacion.com.ar/economia/calendario-anses-cuando-cobro-la-auh-en-diciembre-2026-si-mi-dni-termina-en-3-nid10122026/",
+          "resumen": "El cronograma de pagos de la Anses para el último mes del año incluye la fecha de cobro de los beneficiarios de la Asignación Universal por Hijo con documento finalizado en 3",
           "fuente": "La Nación"
         },
         {
-          "titulo": "\"50 años de economía argentina\": Ámbito presentó su primer documental el día de su aniversario",
-          "link": "https://www.ambito.com/economia/50-anos-argentina-ambito-presenta-su-primer-documental-el-dia-su-aniversario-n6353854",
-          "resumen": "Serán tres entregas que abordarán la historia y los desafíos económicos que Ámbito informó y analizó en sus primeros cincuenta años de vida.",
+          "titulo": "¿La recuperación económica de Argentina con el gobierno de Javier Milei es real?",
+          "link": "https://www.ambito.com/economia/la-recuperacion-economica-argentina-el-gobierno-javier-milei-es-real-n6354681",
+          "resumen": "A tres años de la llegada de Javier Milei a la Casa Rosada, la inflación bajó y el Gobierno logró superávit fiscal, pero el crecimiento todavía no se traduce en una mejora generalizada de los ingresos. Cierres de empresas, pérdida de…",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "El equipo económico minimiza el impacto del riesgo país y dice que la economía \"nunca llegó tan bien a un año electoral\"",
-          "link": "https://www.clarin.com/economia/equipo-economico-minimiza-impacto-riesgo-pais-dice-economia-llego-bien-ano-electoral_0_1cvfeRrupo.html",
-          "resumen": "Federico Furiase, secretario de Finanzas, aseguró que el Tesoro tiene cubiertos los vencimientos en dólares de 2027 y que puede recurrir al swap con China por US$ 5.000 millones si no consigue ese monto en el mercado local. Atribuyó la…",
+          "titulo": "US$ 10.000 millones a la IA: Mindlin y Kaszek construirán un data center en la Patagonia con financiamiento de EE.UU.",
+          "link": "https://www.clarin.com/economia/us-10000-millones-ia-mindlin-kaszek-construiran-data-center-patagonia-financiamiento-eeuu_0_18Z9MGZ2ns.html",
+          "resumen": "Pampa Energía se asoció con uno de los mayores fondos de inversión de la región y levantarán un centro de datos en La Patagonia. El Eximbank aportará US$ 3.500 millones. El anuncio está previsto para el lunes y la sociedad pedirá un RIGI…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Bajo presión: el trigo cayó a un mínimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha",
-          "link": "https://www.lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026/",
-          "resumen": "Las buenas perspectivas de producción en la Argentina y Australia impactan sobre las cotizaciones internacionales en la Bolsa de Chicago",
+          "titulo": "Paradojas de la gestión libertaria: las victorias no calman la tensión",
+          "link": "https://www.lanacion.com.ar/economia/paradojas-de-la-gestion-libertaria-las-victorias-no-calman-la-tension-nid10122026/",
+          "resumen": "El Gobierno podría mostrar una inflación más baja en noviembre y lograría una victoria política en el Congreso; sin embargo, el letargo de la actividad económica preocupa a los inversores financieros",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "El régimen de Kim Jong-un: Corea del Norte recurre a donaciones por apps de celulares para construir buques de guerra",
-          "link": "https://www.clarin.com/mundo/regimen-kim-jong-un-corea-norte-recurre-donaciones-apps-celulares-construir-buques-guerra_0_H3dzkYNbfs.html",
-          "resumen": "La televisión estatal difundió el uso de plataformas móviles para que la población aporte dinero a proyectos de defensa, educación e infraestructura. Analistas internacionales consideran que este mecanismo busca financiar metas…",
+          "titulo": "“Es como si hubiera caído la bomba nuclear”: Asunción colapsa sin luz, agua ni internet un día después del feroz ciclón en Paraguay",
+          "link": "https://www.clarin.com/mundo/caido-bomba-nuclear-asuncion-colapsa-luz-agua-internet-dia-despues-feroz-ciclon-paraguay_0_DBnyesK63g.html",
+          "resumen": "El severo temporal dejó un saldo de doce muertos, cientos de heridos hospitalizados y casi tres millones de usuarios afectados por la falta de energía y agua potable. La interrupción de los servicios de conectividad y la pérdida de la…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio encima",
-          "link": "https://www.lanacion.com.ar/sociedad/tragica-muerte-de-un-empresario-en-el-temporal-de-paraguay-se-le-cayo-un-vidrio-encima-nid09122026/",
-          "resumen": "Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales",
+          "titulo": "Netanyahu marcó como nadie la historia reciente de Israel: ahora se enfrenta al momento más incierto de su carrera",
+          "link": "https://www.lanacion.com.ar/el-mundo/netanyahu-marco-como-nadie-la-historia-reciente-de-israel-ahora-se-enfrenta-al-momento-mas-incierto-nid10122026/",
+          "resumen": "El ataque de Hamas en 2023, la guerra de Gaza e Irán y las investigaciones de corrupción hicieron que su legado sea objeto de disputa",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Marco Rubio defendió la política exterior de Trump: tildó a Zelenski de \"desagradecido\" y le marcó la cancha a María Corina Machado",
-          "link": "https://www.clarin.com/mundo/marco-rubio-defendio-politica-exterior-trump-tildo-zelensky-desagradecido-marco-cancha-maria-corina-machado_0_8cRNKRhLKl.html",
-          "resumen": "El secretario de Estado de Estados Unidos dijo que se empezaban a ver \"semillas\" democráticas en Venezuela y confirmó los pasos para el llamado a elecciones. También dijo que espera que se pueda \"recalibrar\" la relación con España, luego…",
+          "titulo": "De demócratas a ultraortodoxos: uno por uno, qué partidos se unieron a Eisenkot para sacar a Netanyahu del poder en Israel",
+          "link": "https://www.clarin.com/mundo/partidos-unieron-eisenkot-sacar-netanyahu-poder-israel_0_bXnwwiWgkn.html",
+          "resumen": "El nuevo primer ministro israelí logró formar gobierno, con 58 votos a favor y 50 en contra en el Parlamento. Es el primero que comienza en minoría en toda de la historia del país. La entrada de los ultraortodoxos y la actitud de los…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "La Casa Blanca eleva la presión sobre la política de seguridad de Mamdani tras la muerte de un chef chino en el metro",
-          "link": "https://www.lanacion.com.ar/estados-unidos/la-casa-blanca-eleva-la-presion-sobre-la-politica-de-seguridad-de-mamdani-nid09122026/",
-          "resumen": "El fiscal general Todd Blanche llamó al alcalde a aceptar el envío de agentes federales para custodiar todas las estaciones de metro",
+          "titulo": "“Deber conyugal”: Francia avanza para eliminar la obligación de mantener relaciones sexuales dentro del matrimonio",
+          "link": "https://www.lanacion.com.ar/el-mundo/deber-conyugal-francia-avanza-para-eliminar-la-obligacion-de-mantener-relaciones-sexuales-dentro-del-nid10122026/",
+          "resumen": "La iniciativa forma parte de la estrategia gubernamental contra la violencia dentro de la pareja; busca establecer que la vida en matrimonio no implica una obligación de mantener relaciones sexuales ni usarse como motivo legal de divorcio",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Trágico temporal en Paraguay con 11 muertos, entre ellos un argentino: “La calle era un laberinto sin salida\"",
-          "link": "https://www.clarin.com/mundo/tragico-temporal-paraguay-11-muertos-argentino-calle-laberinto-salida_0_swHZJxXzqJ.html",
-          "resumen": "El temporal con ráfagas de hasta 150 km/h dejó once víctimas fatales y provocó graves destrozos en la capital paraguaya y sus alrededores. El presidente Pedro Alliana declaró la emergencia nacional por 30 días y coordinó tareas de…",
+          "titulo": "Gadi Eisenkot, el general que afronta el reto de gobernar un Israel dividido y en guerra",
+          "link": "https://www.clarin.com/mundo/gadi-eisenkot-general-afronta-reto-gobernar-israel-dividido-guerra_0_lm07ig0R68.html",
+          "resumen": "El flamante mandatario asume con una administración en minoría de 58 bancas que requerirá el respaldo externo de la coalición árabe para aprobar iniciativas en la Knéset. Su gestión deberá desenvolverse en medio de una profunda fractura…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "La Fórmula 1 ratificó la fecha para el anuncio de los nuevos diseños de sus autos: expectativa por el Alpine de Colapinto que cambiará de colores",
-          "link": "https://www.clarin.com/deportes/formula-1-ratifico-fecha-anuncio-nuevos-disenos-autos-expectativa-alpine-colapinto-cambiara-colores_0_ZLcoFFZXVB.html",
-          "resumen": "Es por el acuerdo con la marca textil Gucci, que modificará el rosa y celeste por el negro, verde y dorado. El evento será para todos los equipos de la Máxima.",
+          "titulo": "River vs. Rosario Central: de la bronca por las entradas agotadas a la reventa, con palcos de $22,5 millones y los negocios de la AFA",
+          "link": "https://www.clarin.com/deportes/river-vs-rosario-central-bronca-entradas-agotadas-reventa-palcos-225-millones-negocios-afa_0_gjQTApfLz0.html",
+          "resumen": "Mientras miles de socios sufrieron demoras y fallas en el sistema de venta, las localidades aparecieron en el mercado paralelo por hasta tres veces y media su valor original. También se ofrecen servicios exclusivos y estacionamientos más…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Sebastián Saja no sigue en Racing: un hombre clave de Diego Milito, afuera del proyecto 2027",
-          "link": "https://www.lanacion.com.ar/deportes/sebastian-saja-no-sigue-en-racing-un-hombre-clave-de-diego-milito-afuera-del-proyecto-2027-nid09122026/",
-          "resumen": "Después de cuatro mercados de pases como director deportivo, el ex arquero y amigo del presidente de la Academia se desvinculó del club",
+          "titulo": "Las Leonas golearon a Gran Bretaña y siguen con el envión ganador en la Pro League",
+          "link": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-golearon-a-gran-bretana-y-siguen-con-el-envion-ganador-en-la-pro-league-nid10122026/",
+          "resumen": "Las campeonas del mundo se impusieron 4 a 1 luego del triunfo en el debut en China; el sábado volverán a medirse ante las asiáticas en Córdoba",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Bombazo en Racing: Saja se va del club",
-          "link": "https://www.ole.com.ar/racing/racing-diego-milito-sebastian-saja-renuncia-secretaria-tecnica_0_kUZe9wKY0i.html",
-          "resumen": "La Academia publicó un comunicado en sus redes sociales en el que confirmó que el director deportivo no continuará en el cargo por un proceso de reestructuración en el área del fútbol profesional. \"Entiendo que mi salida puede darle aire…",
+          "titulo": "El argentino que trabajó en el City Group y hoy preside un club en la MLS: cómo se gestiona una franquicia en los Estados Unidos y el factor Messi",
+          "link": "https://www.ole.com.ar/futbol-internacional/diego-gigliani-mls-stlouis-city-group-messi_0_4YODbzTe8T.html",
+          "resumen": "Diego Gigliani, gerente general de St. Louis City, dialogó con Olé sobre cómo fue su carrera hasta ocupar su cargo, el trabajo que llevan a cabo en la ciudad y qué tanto influyó la llegada de la Pulga.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Ramón Sosa, el verdugo de Estudiantes, volvió a rescatar a Palmeiras: le ganó al Toluca de Mohamed el Desafío de las Américas y es semifinalista en la Copa Intercontinental",
-          "link": "https://www.clarin.com/deportes/ramon-sosa-verdugo-estudiantes-volvio-rescatar-palmeiras-gano-toluca-mohamed-desafio-americas-semifinalista-copa-intercontinental_0_SKWUQtFSgD.html",
-          "resumen": "Fue 2 a 1 para los brasileños en Doha, Qatar, en el torneo que reemplazó al viejo Mundial de Clubes, ahora extendido. Mirá el resumen.",
+          "titulo": "El fuerte reclamo del representante de Miguel Merentiel por su contrato en Boca: \"¿Qué más tiene que demostrar?\"",
+          "link": "https://www.clarin.com/deportes/fuerte-reclamo-representante-miguel-merentiel-contrato-boca-demostrar_0_AwgIdjHoLu.html",
+          "resumen": "Marcelo Tejera cuestionó con dureza a la dirigencia encabezada por Juan Román Riquelme por la falta de respuestas para actualizar el vínculo del atacante uruguayo. A pesar de sumar 67 tantos en el club, el rendimiento del goleador todavía…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El calvario de Julián Alvarez: falló un gol, luego un pase y a Atlético de Madrid se le fue un triunfo vital",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/el-calvario-de-julian-alvarez-fallo-un-gol-luego-un-pase-y-al-atletico-de-madrid-se-le-fue-un-nid09122026/",
-          "resumen": "La Araña tuvo el 2-0, pero lo anticipó un defensor y PSV llegó al empate 1-1, que complica al equipo de Diego Simeone en la Champions League",
+          "titulo": "Matías Biscay asumió como entrenador de Huracán y reveló por qué abandonó el cuerpo técnico de Marcelo Gallardo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/matias-biscay-asumio-como-entrenador-de-huracan-y-revelo-por-que-abandono-el-cuerpo-tecnico-de-nid10122026/",
+          "resumen": "El exasistente del “Muñeco” en River Plate firmó hasta diciembre de 2027 y contará con Rodrigo Mora e Ignacio Basante como ayudantes; “Es un honor y un placer estar acá”, expresó",
           "fuente": "La Nación"
         }
       ]

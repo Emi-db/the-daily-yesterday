@@ -1,41 +1,41 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "10 de diciembre de 2026",
-    "generada": "00:25",
+    "fecha": "11 de diciembre de 2026",
+    "generada": "02:56",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
-            "link": "https://www.bbc.com/mundo/articles/cjwy5202xv92o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Ocho cubanos fueron entrevistados por la BBC después de que fueran expulsados desde EE.UU. a varios países africanos. Dicen que están en un \"limbo jurídico\".",
+            "titulo": "Quién es Gadi Eisenkot, el general retirado cuyo hijo murió en Gaza y que ahora releva a Netanyahu como primer ministro de Israel",
+            "link": "https://www.bbc.com/mundo/articles/cm4gnjx0g7ypo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Apenas cuatro años después de entrar en política, el exjefe del Estado Mayor del ejército israelí fue investido este jueves por el Parlamento israelí como primer ministro.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
-            "link": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
-            "resumen": "El acuerdo da en principio al ex jefe del Estado Mayor la mayoría simple que necesita en la votación de confianza en el Parlamento israelí. La Cámara deroga una ley clave de la controvertida reforma judicial que motivó las mayores…",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "EE. UU.: fracasa una votación clave en el Senado para evitar un cierre de gobierno",
-            "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261210-ee-uu-fracasa-una-votaci%C3%B3n-clave-en-el-senado-para-evitar-un-cierre-de-gobierno",
-            "resumen": "El Senado de Estados Unidos, controlado por ahora por los republicanos, no logró una luz verde este miércoles 9 de diciembre a un megaproyecto de ley que evitaría un cierre del gobierno a finales de esta semana.",
+            "titulo": "Guerras, división y presión política: ¿qué le espera a Eisenkot tras derrotar a Netanyahu?",
+            "link": "https://www.france24.com/es/medio-oriente/20261211-guerras-divisi%C3%B3n-y-presi%C3%B3n-pol%C3%ADtica-qu%C3%A9-le-espera-a-eisenkot-tras-derrotar-a-netanyahu",
+            "resumen": "Gadi Eisenkot se apresta a gobernar en minoría, en medio de un ambiente de crispación por los varios conflictos en los que Israel está involucrado y con respecto a los cuales él no auspicia mayores cambios en la postura belicista de su…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
-            "link": "https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas.",
+            "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
+            "link": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
+            "resumen": "La investidura de Eisenkot pone fin al último mandato de Netanyahu, el primer ministro que más tiempo ha permanecido en el poder en Israel.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Conservadores y socialistas reafirman su alianza en la Eurocámara tras la llegada de los ultras al poder en Alemania",
-            "link": "https://elpais.com/internacional/2026-12-09/conservadores-y-socialistas-reafirman-su-alianza-en-la-eurocamara-tras-la-llegada-de-los-ultras-al-poder-en-alemania.html",
-            "resumen": "Roberta Metsola repite por tercera vez como presidenta del Parlamento con el apoyo de la coalición centrista",
-            "fuente": "El País"
+            "titulo": "¿Qué tan distinto será el mandato de Gadi Eisenkot al de Benjamin Netanyahu?",
+            "link": "https://www.france24.com/es/video/20261211-qu%C3%A9-tan-distinto-ser%C3%A1-el-mandato-de-gadi-eisenkot-al-de-benjamin-netanyahu",
+            "resumen": "La llegada de Gadi Eisenkot al poder abre interrogantes sobre cuánto cambiará realmente la política israelí tras la salida de Benjamin Netanyahu. El nuevo gobierno podría marcar diferencias en asuntos internos, especialmente a través del…",
+            "fuente": "France 24"
+          },
+          {
+            "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+            "link": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
+            "resumen": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país.",
+            "fuente": "BBC Mundo"
           }
         ]
       },
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
-            "link": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
-            "resumen": "Hacienda ingresa entre enero y octubre 42.500 millones, más que en el mismo periodo de 2007, que hasta ahora marcaba el tope histórico de este tributo",
+            "titulo": "Martín Tolcachir (Dia): “Hemos recuperado la capacidad de pagar dividendo al accionista”",
+            "link": "https://cincodias.elpais.com/companias/2026-12-10/martin-tolcachir-dia-hemos-recuperado-la-capacidad-de-pagar-dividendo-al-accionista.html",
+            "resumen": "La cadena de supermercados ha firmado con seis bancos una refinanciación con una reducción de los intereses que implicará un alza anual del resultado de 24 millones. El consejero delegado del grupo explica que están abiertos a compras,…",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china",
-            "link": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
-            "resumen": "La Comisión presenta sus propuestas para reducir la dependencia europea de productos críticos y agilizar la respuesta comunitaria ante guerras comerciales",
+            "titulo": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
+            "link": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
+            "resumen": "Renfe, Iryo y Ouigo reciben permiso para rodar en pruebas por Urda, mientras abren las reservas para viajar a partir del jueves 17 sin tener aún la confirmación de que podrán circular",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Renfe, Iryo y Ouigo reciben permiso para circular en pruebas en el corredor Madrid-Andalucía",
-            "link": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
-            "resumen": "Transportes prevé reiniciar la circulación antes de Navidad, una vez concluidos los test de seguridad, mientras las operadoras venden billetes para viajar a partir del día 17",
+            "titulo": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
+            "link": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
+            "resumen": "Latinoamérica se acerca al millón y medio de cotizantes y aumenta la distancia respecto a los europeos, mientras que los africanos sobrepasan por primera vez los 700.000",
             "fuente": "El País"
           }
         ]
@@ -78,9 +78,9 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "Qué tienen en común el rey Arturo, Edipo, Māui y Krishna: esta es la receta usada para fabricar a (casi) todos los héroes",
-            "link": "https://elpais.com/ciencia/2026-12-09/que-tienen-en-comun-el-rey-arturo-edipo-maui-y-krishna-esta-es-la-receta-usada-para-fabricar-a-casi-todos-los-heroes.html",
-            "resumen": "Un nuevo estudio compara las historias de 36 grandes héroes y concluye que la hazaña lo define, que la fórmula nació en el Mediterráneo oriental y que solo uno de ellos podría haber existido",
+            "titulo": "BepiColombo: Europa y Japón hacen historia al desplegar dos sondas espaciales en Mercurio",
+            "link": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html",
+            "resumen": "Éxito de la misión que explorará el planeta más desconocido del interior del sistema solar con una precisión sin precedentes",
             "fuente": "El País"
           },
           {
@@ -90,9 +90,9 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "El 90% de los cultivos del planeta dependen de los polinizadores, que están desapareciendo",
-            "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-09/el-90-de-los-cultivos-del-planeta-dependen-de-los-polinizadores-que-estan-desapareciendo.html",
-            "resumen": "Una revisión científica cuantifica la dependencia de la alimentación humana de unos insectos que están en declive",
+            "titulo": "Qué tienen en común el rey Arturo, Edipo, Māui y Krishna: esta es la receta usada para fabricar a (casi) todos los héroes",
+            "link": "https://elpais.com/ciencia/2026-12-09/que-tienen-en-comun-el-rey-arturo-edipo-maui-y-krishna-esta-es-la-receta-usada-para-fabricar-a-casi-todos-los-heroes.html",
+            "resumen": "Un nuevo estudio compara las historias de 36 grandes héroes y concluye que la hazaña lo define, que la fórmula nació en el Mediterráneo oriental y que solo uno de ellos podría haber existido",
             "fuente": "El País"
           },
           {
@@ -113,33 +113,33 @@ const EDICION_MUNDO = {
         "nombre": "Deportes",
         "notas": [
           {
-            "titulo": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
-            "link": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html",
-            "resumen": "El medio digital 'Valencia Plaza' ha señalado que este malestar tiene lugar, sobre todo, en la dirección local y autonómica del PSPV",
+            "titulo": "Un paso al frente",
+            "link": "https://www.marca.com/futbol/atletico/2026/12/10/paso-frente.html",
+            "resumen": "Simeone acabó contento con la actuación de Cardoso y Le Normand ante el PSV",
             "fuente": "Marca"
           },
           {
-            "titulo": "Dani Olmo-Rodri-Fermín: otro tridente para Flick",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261097/dani-olmo-rodri-fermin-tridente-flick.html",
-            "resumen": "Las ausencias de Lamine Yamal y Pedri obligaban a Hansi Flick a buscar alternativas para afrontar el exigente duelo ante el Manchester City. A estas dos bajas se sumaban las de De Jong, Christensen, Espart y Roony, lo que reducía las…",
+            "titulo": "Mayans, el central zurdo que puede dar en breve el gran salto",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261613/mayans-central-zurdo-dar-breve-gran-salto.html",
+            "resumen": "El FC Barcelona intentó fichar un defensa central en el pasado mercado de verano como es bien sabido. Con Josko Gvardiol y Alessandro Bastoni como los que más agradaban al área deportiva, finalmente no se pudo convencer al croata del…",
             "fuente": "Mundo Deportivo"
           },
           {
-            "titulo": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
-            "link": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html",
-            "resumen": "El Decathlon CMA CGM ha informado que el ciclista ya se ha sometido a tratamiento de quimioterapia en el servicio de hematología del Centro Hospitalario Métropole Savoie",
-            "fuente": "Marca"
-          },
-          {
-            "titulo": "2-4: El Real Madrid aleja los fantasmas ganando al Arsenal",
-            "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261206/real-madrid-aleja-fantasmas-ganando-arsenal.html",
-            "resumen": "El Real Madrid l legó a Londres para enfrentarse al Arsenal con el fantasma de la crisis y se marchó muy reforzado con un triunfo que le deja como líder en solitario de l a Champions y , de paso, aleja todos los fantasmas que revoloteaban…",
-            "fuente": "Mundo Deportivo"
-          },
-          {
-            "titulo": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
-            "link": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html",
+            "titulo": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
+            "link": "https://www.marca.com/mundo-marca/2026/12/10/gonzalez-fuertes-desvela-soportaba-futbolistas-dime-quieras-bajame-brazos-video.html",
             "resumen": "",
+            "fuente": "Marca"
+          },
+          {
+            "titulo": "Laporta promete mejorar la cifra de 1.000 millones de ingresos",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261444/laporta-promete-mejorar-cifra-1-000-millones-ingresos-llena-orgullo.html",
+            "resumen": "Joan Laporta , sin la necesidad de apoyarse en papeles, como ya es habitual, ofreció un discurso que superó los diez minutos en la tradicional comida de Navidad con la prensa. Por un lado, valoró y celebró el rendimiento deportivo tanto…",
+            "fuente": "Mundo Deportivo"
+          },
+          {
+            "titulo": "El último jaleo del Chimy Ávila: un plantón, una peineta y una justificación",
+            "link": "https://www.marca.com/futbol/2026/12/10/ultimo-jaleo-chimy-avila-planton-peineta-justificacion.html",
+            "resumen": "Publicó dos polémicos 'post' tras saltarse el entrenamiento de Independiente... pero tenía permiso del club",
             "fuente": "Marca"
           }
         ]
@@ -147,41 +147,41 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 10, 2026",
-    "generada": "00:25",
+    "fecha": "December 11, 2026",
+    "generada": "02:56",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-            "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+            "titulo": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+            "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "resumen": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-            "link": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-            "resumen": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be…",
+            "titulo": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+            "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+            "resumen": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-            "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-            "resumen": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
+            "titulo": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+            "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+            "resumen": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-            "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-            "resumen": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-            "fuente": "BBC"
+            "titulo": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+            "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+            "resumen": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister,…",
+            "fuente": "The Guardian"
           },
           {
-            "titulo": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-            "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-            "resumen": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the…",
-            "fuente": "The Guardian"
+            "titulo": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+            "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+            "resumen": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
+            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-            "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-            "resumen": "Huang's conduct has led to several investigations into Nvidia's operations.",
+            "titulo": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+            "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+            "resumen": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-            "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-            "resumen": "Reports say Harp contacted members of central bank’s board days before vote that is expected to raise rates An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the central bank was due…",
+            "titulo": "US stocks tumble amid fears over AI overspending and higher interest rates",
+            "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+            "resumen": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Agriculture Department Opens Investigation Into Two Meatpackers",
-            "link": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
-            "resumen": "Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.",
+            "titulo": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+            "link": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+            "resumen": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-            "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-            "resumen": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+            "titulo": "Should you always go to work socials?",
+            "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Advocates push to delay Snap cuts as states brace for billions in costs",
-            "link": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
-            "resumen": "Trump’s One Big Beautiful Bill Act shifted the food assistance program’s costs to the states, while new rules could further restrict eligibility for millions of recipients Advocates for the poor are lobbying to delay major federal cuts to…",
+            "titulo": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+            "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+            "resumen": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,27 +224,27 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Elephant grave offers rare glimpse into life of early humans",
-            "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+            "titulo": "Second terminal to reopen at Holyhead Port in the new year",
+            "link": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+            "resumen": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
             "fuente": "BBC"
           },
           {
-            "titulo": "100 experts wargamed climate breakdown. Here's what happened",
-            "link": "https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened",
-            "resumen": "European officials, defence experts and aid workers recently wargamed a near-term weakening or collapse of Amoc, a vital Atlantic current that brings warm tropical water to Europe. The current has already weakened because of climate…",
+            "titulo": "‘Remarkable’ map of human skin raises hope of new treatments for eczema and psoriasis",
+            "link": "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells",
+            "resumen": "Scientists find skin glands can act as secret bunkers for rogue immune cells, explaining why conditions recur in same spot after medications stopped For millions of people with eczema or psoriasis, the mystery is miserably familiar: why…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "An Explosion Rocked Its Launchpad. Blue Origin Still Expects a Busy Year Ahead.",
-            "link": "https://www.nytimes.com/2026/12/09/science/blue-origin-launchpad-rebuild.html",
-            "resumen": "The space company has been hustling to rebuild ahead of planned launches meant to play a crucial role in NASA’s Artemis program.",
+            "titulo": "Can Parkinson’s Be Stopped When It First Starts?",
+            "link": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
+            "resumen": "The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Tiny footprints lead to new nests of the elusive dormouse",
-            "link": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
-            "resumen": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
+            "titulo": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+            "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+            "resumen": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
             "fuente": "BBC"
           },
           {
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+            "titulo": "Could Fury-AJ superfight signal new era for boxing?",
+            "link": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+            "resumen": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Mbappé at the double as Real Madrid outmuscle Arsenal in all-action clash",
-            "link": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
-            "resumen": "It was an unwanted piece of history for Mikel Arteta on a night when his Arsenal team were a shadow of their ruthless and physically imposing best. They ended their five-match run of draws in all competitions – just not in the way that…",
+            "titulo": "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship",
+            "link": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+            "resumen": "Game 13 draw seals 7½–5½ victory with game to spare Uzbek, 21, is second-youngest undisputed champion Birthday queen sacrifice proved turning point in match Sindarov soars over three weeks in Geneva – in pictures Javokhir Sindarov capped…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Decade of acrimony spills out at chaotic Fury-Joshua news conference",
-            "link": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
-            "resumen": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.",
+            "titulo": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Former NBA player Malik Beasley faces jail sentence after guilty plea in bet-rigging case",
-            "link": "https://www.theguardian.com/sport/2026/dec/09/former-nba-player-malik-beasley-faces-jail-sentence-after-guilty-plea-in-bet-rigging-case",
-            "resumen": "Case is latest in series of incidents involving athletes Player altered performance to benefit gamblers Former NBA player Malik Beasley pleaded guilty on ⁠Wednesday in Brooklyn federal court in a criminal case accusing him of rigging bets…",
+            "titulo": "Trevor Lawrence: from The Prince Who Was Promised to The Guy Who Is Pretty Good",
+            "link": "https://www.theguardian.com/sport/2026/dec/10/trevor-lawrence-jacksonville-jaguars-quarterback-nfl",
+            "resumen": "The Jacksonville Jaguars quarterback was one of the most hyped college prospects in decades. We’re still waiting for him to truly break out Fans following the NFL draft are always treated to eye-roll-inducing hyperbolic cliches –…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-            "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
+            "titulo": "Will Celtic take Europa League chance after another late winner?",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
+            "resumen": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
             "fuente": "BBC"
           }
         ]
