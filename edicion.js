@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "13 de diciembre de 2026",
-  "generada": "01:38",
+  "fecha": "14 de diciembre de 2026",
+  "generada": "01:26",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Milei viaja por vigésima vez a Estados Unidos y busca otra foto con Donald Trump",
-          "link": "https://www.clarin.com/politica/milei-viaja-vigesima-vez-estados-unidos-busca-foto-donald-trump_0_R3vhkrWRcR.html",
-          "resumen": "El Presidente partirá este domingo rumbo a Miami para participar de la cumbre del G20. Volverá a encontrarse con su principal aliado internacional tras las elecciones legislativas de noviembre en Estados Unidos. También recibirá una…",
+          "titulo": "Cómo es el exclusivo resort de Trump en Miami el que se alojará Milei y será sede del G20",
+          "link": "https://www.clarin.com/politica/exclusivo-resort-trump-miami-alojara-milei-sede-g20_0_S73q3shuGt.html",
+          "resumen": "Es el Trump National Doral Miami, con más de 600 habitaciones, y donde se ven estatuas y figuras del republicano por todos los rincones. Algunos jefes de Estado decidieron hospedarse en otros lugares.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobre campañas falsas",
-          "link": "https://www.lanacion.com.ar/politica/massa-envio-al-grupo-de-puebla-un-mensaje-hecho-con-ia-para-advertir-sobre-campanas-falsas-nid12122026/",
-          "resumen": "Dijo que lo hizo para generar conciencia sobre el “riesgo al que se enfrentan los sistemas democráticos”; el verdadero contenido del video",
+          "titulo": "Días de frenesí oficialista para cerrar mejor el año",
+          "link": "https://www.lanacion.com.ar/politica/dias-de-frenesi-oficialista-para-cerrar-mejor-el-ano-nid13122026/",
+          "resumen": "El Gobierno se mueve con urgencia para mantener dividida la oferta opositora, evitar fugas de los apoyos de sus aliados y recrear expectativas en la sociedad",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Un grupo de argentinos deportados por el ICE llegó al país luego de estar horas varado en Ecuador por problemas técnicos",
-          "link": "https://www.infobae.com/politica/2026/12/12/un-grupo-de-argentinos-deportados-por-el-ice-estuvieron-varados-en-ecuador-y-luego-volaron-a-chile-cuando-llegan-al-pais/",
-          "resumen": "El avión que realizaba el viaje, que pertenece a la empresa Global X, despegó el viernes desde Luisiana. Tuvieron que aterrizar de emergencia en Guayaquil. Finalmente, llegaron pasadas las 21 de este sábado a Ezeiza, tras una escala en…",
+          "titulo": "Milei llegó a EEUU: en el escenario fragmentado del G20, apoyará a Trump en su posición sobre libre comercio, producción energética e inteligencia artificial",
+          "link": "https://www.infobae.com/politica/2026/12/13/en-el-escenario-fragmentado-del-g20-milei-apoyara-a-trump-en-su-posicion-sobre-libre-comercio-produccion-energetica-e-inteligencia-artificial/",
+          "resumen": "El Presidente aterrizó esta tarde en Miami para participar de un foro global en crisis por las posiciones divergentes de EE.UU, Europa y China. Milei extendió su gira hasta el viernes para recibir un premio del Centro Simon Wiesenthal,…",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Diputados y dirigentes latinoamericanos apoyan a Cristina Kirchner en su reclamo a la ONU: por qué no firmaron Kicillof, ni Massa",
-          "link": "https://www.clarin.com/politica/diputados-dirigentes-latinoamericanos-apoyan-cristina-kirchner-reclamo-onu-firmaron-kicillof-massa_0_a1alpnyZau.html",
-          "resumen": "La condena a seis años de prisión por corrupción en la causa Vialidad contra la expresidenta fue ratificada por la Corte Suprema de Justicia tras dieciocho años de trámites judiciales. En la sentencia le prohíben volver a ejercer cargos…",
+          "titulo": "Promesa de Milei con el amigo americano, vuelve el dedazo al PJ y Alberto otra vez de anfitrión",
+          "link": "https://www.clarin.com/politica/promesa-milei-amigo-americano-vuelve-dedazo-pj-alberto-vez-anfitrion_0_c9gnNn9W0X.html",
+          "resumen": "El Gobierno busca acelerar en el Senado el aval al nuevo tratado bilateral con Estados Unidos antes del recambio legislativo en Washington. El peronismo postergó sus definiciones partidarias hasta conocer el destino de la reforma…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Con la salida de Faurie y el recambio en la cúpula de la Fuerza Aérea, el Gobierno rediseña su vínculo con Chile",
-          "link": "https://www.lanacion.com.ar/politica/con-la-salida-de-faurie-y-el-recambio-en-la-cupula-de-la-fuerza-aerea-el-gobierno-redisena-su-nid12122026/",
-          "resumen": "El embajador recibió un llamado del canciller Quirno para comunicarle la decisión; en los círculos de Defensa y en la Casa Rosada afirman que el reemplazo de Valverde por Cappabianca fue un guiño a la gestión de Kast, pero oficialmente lo…",
+          "titulo": "Milei llegó a Miami para participar del G20 y reforzar su alineamiento con Trump",
+          "link": "https://www.lanacion.com.ar/politica/milei-llego-a-miami-para-participar-del-g20-y-reforzar-su-alineamiento-con-trump-nid13122026/",
+          "resumen": "El Presidente, acompañado por el canciller Quirno y el ministro Luis Caputo, busca nuevas señales de respaldo de la Casa Blanca; disertará en distintas sesiones y tendrá espacio para reuniones bilaterales y encuentros informales",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "El campo une a Africa y la región: ¿en qué consiste esa nueva oportunidad para los agronegocios?",
-          "link": "https://www.clarin.com/economia/campo-une-africa-region-consiste-nueva-oportunidad-agronegocios_0_g1W3CFRiFJ.html",
-          "resumen": "El Banco Mundial y otras instituciones junto al ex titular del IICA, el argentino Manuel Otero preparan la segunda cumbre de ministros africanos y de América Latina y el Caribe. Se realiza en marzo durante la Expoagro 2027. Los desafíos.",
+          "titulo": "Caputo viajó al G20 y hay expectativas de un encuentro con Bessent",
+          "link": "https://www.clarin.com/economia/caputo-viajo-g20-expectativas-encuentro-bessent_0_4vEu5ZhNPI.html",
+          "resumen": "El ministro de Economía acompaña al Presidente a la cumbre de líderes en Miami que arranca mañana. El secretario del Tesoro de EE.UU. encabezará la agenda económica del foro. El Gobierno busca despejar dudas sobre el swap con Estados…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Carlos Alberto Coelho: llegó a un país que era comunista, apostó US$1 millón y hoy produce más de 500.000 botellas de vino al año",
-          "link": "https://www.lanacion.com.ar/economia/campo/carlos-alberto-coelho-llego-a-un-pais-que-era-comunista-aposto-us1-millon-y-hoy-produce-mas-de-nid12122026/",
-          "resumen": "El empresario está en el negocio del vino en Hungría y también avanzó en la gastronomía y el real estate",
+          "titulo": "El desafío oculto en Vaca Muerta que puede afectar el boom del sector",
+          "link": "https://www.lanacion.com.ar/economia/el-desafio-oculto-en-vaca-muerta-que-puede-afectar-el-boom-del-sector-nid13122026/",
+          "resumen": "El fuerte desarrollo petrolero en el país requerirá del despliegue de logística, infraestructura y, sobre todo, de algo que ya escasea: mano de obra capacitada",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Las proyecciones de los expertos para el 2027 para blindar inversiones en el año electoral",
-          "link": "https://www.ambito.com/economia/las-proyecciones-los-expertos-el-2027-blindar-inversiones-el-ano-electoral-n6355282",
-          "resumen": "Los analistas anticipan mayores presiones cambiarias durante el segundo semestre y evalúan distintas alternativas de posicionamiento en acciones y bonos.",
+          "titulo": "¿Conviene un plazo fijo tradicional o conviene apostar al Plazo fijo UVA en diciembre?",
+          "link": "https://www.ambito.com/economia/conviene-un-plazo-fijo-tradicional-o-conviene-apostar-al-plazo-fijo-uva-diciembre-n6354975",
+          "resumen": "Exigencias de 90 días para el plazo fijo UVA contra 30 del plazo fijo tradicional condicionan la liquidez de los ahorristas durante estas fiestas.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "De gira en Estados Unidos, el Gobierno sale a ofrecer empresas públicas para privatizar y sumar dólares",
-          "link": "https://www.clarin.com/economia/gira-estados-unidos-gobierno-salio-ofrecer-empresas-publicas-privatizar-sumar-dolares_0_zm4q35oWxO.html",
-          "resumen": "Una comitiva encabezada por Cancillería y el titular de la agencia de privatizaciones, Diego Chaher, armó una viaje de 5 días. Analizaron una cartera de más de 50 empresas. Se reunieron con funcionarios, empresarios, bancos y fondos.",
+          "titulo": "Mercado Banco: Argentina será la punta de lanza para la expansión en toda América latina",
+          "link": "https://www.clarin.com/economia/mercado-banco-argentina-punta-lanza-expansion-toda-america-latina_0_mw3MPsszs1.html",
+          "resumen": "Con la autorización del BCRA para funcionar como banco, esperan replicar la experiencia en otros países. Buscan ser en la banca digital lo que son Santander o BBVA en cuanto a expansión en la banca tradicional. La historia de Galperin,…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Stella Maris Cvjetanovic es abogada y escribana y dejó todo para regresar a un oasis: “Volví por amor”",
-          "link": "https://www.lanacion.com.ar/economia/campo/stella-maris-cvjetanovic-es-abogada-y-escribana-y-dejo-todo-para-regresar-a-un-oasis-volvi-por-amor-nid12122026/",
-          "resumen": "Hasta hace dos años era una funcionaria del sistema judicial, pero decidió cambiar para mantener un legado familiar en un campo en el sur",
+          "titulo": "“Primera opción”: el presidente de Toyota habló de la nueva Hilux para el campo, el mercado y los planes para 2027",
+          "link": "https://www.lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026/",
+          "resumen": "En el lanzamiento de la novena generación de la pickup, Gustavo Salinas, titular de la empresa en la Argentina, se refirió al producto y a la realidad del mercado",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Violenta marcha en Israel: cientos de manifestantes convocados por Benjamin Netanyahu chocan con la policía y gritan “muerte a los árabes”",
-          "link": "https://www.clarin.com/mundo/violenta-marcha-israel-cientos-manifestantes-convocados-benjamin-netanyahu-chocan-policia-gritan-muerte-arabes_0_895ATyCDbm.html",
-          "resumen": "La manifestación en Tel Aviv contra el nuevo gobierno moderado de Gadi Eisenkot terminó con graves incidentes. Al mismo tiempo, una movilización a favor del nuevo primer ministro convocó a cerca de 10.000 personas.",
+          "titulo": "A un año de la captura de Nicolás Maduro, Estados Unidos consolida su control político y petrolero sobre Venezuela",
+          "link": "https://www.clarin.com/mundo/ano-captura-nicolas-maduro-estados-unidos-consolida-control-politico-petrolero-venezuela_0_2iO3IOvUfh.html",
+          "resumen": "Tras deponer al autócrata chavista el 3 de enero último, Donald Trump instaló a Delcy Rodríguez como líder interina. El canciller Marco Rubio supervisa las decisiones centrales y los ingresos por el crudo.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Un grupo de 18 argentinos deportados por EE.UU. llegó al país tras un operativo fallido, denuncias de maltrato y un viaje accidentado",
-          "link": "https://www.lanacion.com.ar/estados-unidos/un-grupo-de-18-argentinos-deportados-por-ice-quedo-varado-en-guayaquil-nid12122026/",
-          "resumen": "Debían llegar a Ezeiza esta madrugada, pero un problema en la aeronave generó retrasos; según sus familiares, en un fallido operativo previo, el mes pasado, estuvieron encadenados durante más de 30 horas en un avión",
+          "titulo": "Artemis II: la experiencia que sorprendió a Christina Koch durante el viaje espacial",
+          "link": "https://www.lanacion.com.ar/el-mundo/artemis-ii-la-experiencia-que-sorprendio-a-christina-koch-durante-el-viaje-espacial-nid13122026/",
+          "resumen": "Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Carles Puigdemont: un regreso épico que agita el escenario político en España y pone en aprietos al futuro gobierno",
-          "link": "https://www.clarin.com/mundo/carles-puigdemont-regreso-epico-agita-escenario-politico-espana-pone-aprietos-futuro-gobierno_0_yKNf7r0T6Z.html",
-          "resumen": "El ex presidente catalán preparó cada paso de su llegada a Barcelona tras nueve años de exilio en Bélgica. Ahora, liberado de cargos, sus ambiciones independentistas complican a Alberto Núñez Feijóo, quien se prepara para asumir un nuevo…",
+          "titulo": "Perú: Keiko Fujimori cierra 2026 con un 55% de rechazo y un 37% de aprobación",
+          "link": "https://www.clarin.com/mundo/peru-keiko-fujimori-cierra-2026-55-rechazo-37-aprobacion_0_upyMi8RSnC.html",
+          "resumen": "La desaprobación hacia la jefa de Estado alcanzó el 60 % entre los hombres y el 50 % entre las mujeres, en un escenario de bajo acompañamiento para ministros y legisladores. Tanto la Cámara de Diputados como el Senado cosecharon un…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Irán fustigó a Rafael Grossi y se sumó a la polémica por unas declaraciones sobre la guerra en Medio Oriente",
-          "link": "https://www.lanacion.com.ar/el-mundo/iran-fustigo-a-rafael-grossi-y-se-sumo-a-la-polemica-por-unas-declaraciones-sobre-la-guerra-en-medio-nid12122026/",
-          "resumen": "El régimen iraní condenó que el director del organismo nuclear de la ONU calificara como “un éxito” los bombardeos de EE.UU. e Israel de 2025",
+          "titulo": "Netanyahu alienta nuevas protestas contra Eisenkot y advierte que “esto es solo el comienzo”",
+          "link": "https://www.lanacion.com.ar/el-mundo/netanyahu-alienta-nuevas-protestas-contra-eisenkot-y-advierte-que-esto-es-solo-el-comienzo-nid13122026/",
+          "resumen": "Miles de manifestantes de derecha rechazaron en Tel Aviv al nuevo gobierno y su dependencia parlamentaria de los partidos árabes; hay 32 detenidos; los organizadores anunciaron más movilizaciones para los próximos días",
           "fuente": "La Nación"
         },
         {
-          "titulo": "La derecha española pone en riesgo la renovación de las sanciones europeas a Venezuela",
-          "link": "https://www.clarin.com/mundo/derecha-espanola-pone-riesgo-renovacion-sanciones-europeas-venezuela_0_Fvn5RbBcth.html",
-          "resumen": "Las exigencias del Partido Popular de Alberto Núñez Feijoo, que asumiría el próximo gobierno de España, obligarían a postergar una votación clave de la Unión Europea. Quedarían así en suspenso las medidas contra 68 personas relacionadas…",
+          "titulo": "Brasil desempolva su proyecto faraónico: el tren de alta velocidad entre San Pablo y Rio de Janeiro",
+          "link": "https://www.clarin.com/mundo/brasil-desempolva-proyecto-faraonico-tren-alta-velocidad-san-pablo-rio-janeiro_0_AXvqWwUT72.html",
+          "resumen": "El proyecto busca unir las dos ciudades en 90 minutos mediante un trazado de 417 kilómetros. Para financiar y ejecutar la obra, estimada en unos 12.000 millones de dólares, el Gobierno inició negociaciones con empresas de Europa.",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "La final del Clausura, ¿o la copa Potrero?: River y Rosario Central juegan en un campo de juego deplorable",
-          "link": "https://www.clarin.com/deportes/final-clausura-copa-potrero-river-rosario-central-juegan-campo-juego-deplorable_0_dzdOZjIV2K.html",
-          "resumen": "El césped del Único de La Plata era una preocupación en la previa. En el calentamiento previo ya saltaron algunos panes de pasto. El Torneo Clausura se define en un escenario demasiado complcado.",
+          "titulo": "Alerta máxima para Pochettino: Manchester United cayó ante Crystal Palace y la pesadilla del descenso empieza a verse real",
+          "link": "https://www.clarin.com/deportes/alerta-maxima-pochettino-manchester-united-cayo-crystal-palace-pesadilla-descenso-empieza-verse-real_0_WTfwso6Qdv.html",
+          "resumen": "El conjunto de Mauricio Pochettino cayó 2-1 frente a Crystal Palace en Londres y comparte el último lugar de la Premier League tras quince fechas. Con un doblete de Jean-Philippe Mateta y el descuento de Brian Mbeumo, los Red Devils…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "River, campeón del Torneo Clausura 2026: resumen, goles y resultado de la final ante Rosario Central",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/river-campeon-del-torneo-clausura-2026-resumen-goles-y-resultado-de-la-final-ante-rosario-central-nid12122026/",
-          "resumen": "El Millonario se impuso en penales y levantó el título 73° de su historia; con este resultado se clasificó a la Copa Libertadores 2027",
+          "titulo": "Luciano Nakis, nuevo presidente de Independiente en una elección histórica",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/independiente-elige-presidente-entre-cinco-listas-quienes-son-los-candidatos-nid13122026/",
+          "resumen": "El dirigente que se hizo conocido por secarle la nuca a Claudio “Chiqui” Tapia se impuso a Gastón Gaudio y gobernará el club hasta finales del 2030; votaron 21.522 socios, la mayor cantidad de la historia",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Se viene la revista y doble poster de River campeón",
-          "link": "https://www.ole.com.ar/river-plate/revista-river-campeon-clausura_0_VcisPK6QsW.html",
-          "resumen": "El Clausura tiene dueño y ahora el Millo puede festejar. Poster con la edición papel del martes y revista + poster a partir del miércoles",
+          "titulo": "Cuándo se juega la vuelta entre Deportivo Madryn y Colón, por la final del reducido de la Primera Nacional",
+          "link": "https://www.ole.com.ar/futbol-ascenso/juegan-colon-deportivo-madryn-vuelta-final-reducido_0_u0QgFFC5Kf.html",
+          "resumen": "Luego de empatar en el choque de ida, Aurinegros y Sabaleros definirán el segundo ascenso en Madryn. Acá, todos los detalles de la revancha.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Caos en el ingreso de los hinchas de River al estadio de La Plata: miles de personas con entrada se quedaron afuera y hay incidentes con la Policía",
-          "link": "https://www.clarin.com/deportes/caos-ingreso-hinchas-river-estadio-plata-miles-personas-entrada-quedaron-afuera-incidentes-policia_0_Fv0lkH1OcA.html",
-          "resumen": "Hubo corridas, gases lacrimógenos, balas de fogueo y botellazos. En la previa, colapsó un vallado e ingresaron muchos hinchas sin tickets. El ingreso de Rosario Central no presentó complicaciones.",
+          "titulo": "Imane Khelif apuntó contra el COI por los nuevos tests genéticos: \"Va contra los derechos humanos\"",
+          "link": "https://www.clarin.com/deportes/imane-khelif-apunto-coi-nuevos-tests-geneticos-va-derechos-humanos_0_8hqB65T40Y.html",
+          "resumen": "A partir de Los Ángeles 2028, el COI implementará un test de detección del gen SRY para establecer quiénes pueden competir entre las mujeres. La campeona olímpica de París 2024 se manifestó en total desacuerdo con la medida que busca…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Así quedó la tabla histórica de campeones del fútbol argentino, tras el título de River en el Torneo Clausura 2026",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-river-en-el-torneo-nid12122026/",
-          "resumen": "El Millonario se consagró en el estadio Diego Armando Maradona - Tricampeones del Mundo de La Plata al derrotar a Rosario Central por penales",
+          "titulo": "Quién ganó las elecciones en Independiente de este domingo 13 de diciembre de 2026",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/quien-gano-las-elecciones-en-independiente-de-este-domingo-13-de-diciembre-de-2026-nid13122026/",
+          "resumen": "Alrededor de 22 mil socios eligieron al presidente reemplazante de Néstor Grindetti para que conduzca el club por los próximos cuatro años",
           "fuente": "La Nación"
         }
       ]

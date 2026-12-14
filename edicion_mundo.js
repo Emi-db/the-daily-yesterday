@@ -1,41 +1,41 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "13 de diciembre de 2026",
-    "generada": "01:38",
+    "fecha": "14 de diciembre de 2026",
+    "generada": "01:26",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "\"Es más fácil imaginar el fin del mundo que el fin del capitalismo\": el activista medioambiental para el que la protesta pacífica ya no es suficiente",
-            "link": "https://www.bbc.com/mundo/articles/c6regpx42zd8o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Deportado por Francia y vetado por Reino Unido, el académico y activista sueco Andreas Malm aboga por la idea controversial de que los grupos ambientalistas incorporen actos de sabotaje contra instalaciones o bienes que sirvan a la…",
+            "titulo": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia",
+            "link": "https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia",
-            "link": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
-            "resumen": "El Gobierno no descarta que haya sido un sabotaje a la instalación militar",
+            "titulo": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+            "link": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+            "resumen": "El ministro de Exteriores asegura que el Ejecutivo de Sánchez dijo “mentiras” y frases “indignantes”, pero insiste en “enfrentar los conflictos” desde la diplomacia. También reabrirá la legación en Irlanda",
             "fuente": "El País"
           },
           {
-            "titulo": "Los últimos días de la tauromaquia en Colombia: ¿qué viene con el fin del 'olé'?",
-            "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261213-los-%C3%BAltimos-d%C3%ADas-de-la-tauromaquia-en-colombia-qu%C3%A9-viene-con-el-fin-del-ol%C3%A9",
-            "resumen": "Una ley aprobada por el Congreso y ratificada por la Corte Constitucional estipula la prohibición total de las corridas de toros y actividades afines en Colombia para el 22 de julio de 2027. La norma implica el epílogo de una práctica…",
+            "titulo": "Colombia de nuevo sacudida: ataques con drones dejan muertos y heridos en Catatumbo y Bolívar",
+            "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261213-colombia-de-nuevo-sacudida-ataques-con-drones-dejan-muertos-y-heridos-en-catatumbo-y-bol%C3%ADvar",
+            "resumen": "",
             "fuente": "France 24"
           },
           {
-            "titulo": "Estonia convive con la creciente amenaza rusa en dos frentes: la escalada militar y la estrategia híbrida de sabotajes y espionajes",
-            "link": "https://elpais.com/internacional/2026-12-12/estonia-convive-con-la-creciente-amenaza-rusa-en-dos-frentes-la-escalada-militar-y-la-estrategia-hibrida-de-sabotajes-y-espionajes.html",
-            "resumen": "La república báltica, convencida de que el Kremlin quiere utilizarla para “romper la OTAN”, forra de alambradas su frontera y elabora estrategias para combatir una guerra que quiere evitar",
+            "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
+            "link": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+            "resumen": "El suceso sigue bajo investigación y autoridades no han descartado que un acto de sabotaje haya provocado las múltiples explosiones que arrasaron la planta y la localidad vecina.",
+            "fuente": "BBC Mundo"
+          },
+          {
+            "titulo": "Lisnard, el Milei francés que amenaza a Le Pen",
+            "link": "https://elpais.com/internacional/2026-12-13/lisnard-el-milei-frances-que-amenaza-a-le-pen.html",
+            "resumen": "El alcalde ultraliberal de Cannes, que propone desmantelar el Estado del bienestar, está disparado en las encuestas y parece ahora mismo el único capaz de disputarle una segunda vuelta a la líder de la extrema derecha",
             "fuente": "El País"
-          },
-          {
-            "titulo": "Israel dividido en las calles: marcha de apoyo a Gadi Eisenkot y detenciones en protestas opositoras",
-            "link": "https://www.france24.com/es/medio-oriente/20261213-israel-dividido-en-las-calles-marcha-de-apoyo-a-gadi-eisenkot-y-detenciones-en-protestas-opositoras",
-            "resumen": "Miles de israelíes se movilizaron este sábado en dos manifestaciones en el centro de Tel Aviv, una en apoyo al nuevo Gobierno del primer ministro Gadi Eisenkot y otra contra la coalición que puso fin a casi dos décadas no consecutivas de…",
-            "fuente": "France 24"
           }
         ]
       },
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
-            "link": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
-            "resumen": "España notifica una baja proporción de puestos sin cubrir, pero cuatro de cada diez empresas acusan falta de empleados. Los especialistas subrayan que la actividad potencial no se puede satisfacer sin más extranjeros",
+            "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+            "link": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
+            "resumen": "Los distintos órganos fiscalizadores del poder económico han sido nombrados por el Ejecutivo de Sánchez, poniendo a prueba la resistencia de los contrapesos del sistema",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Los próximos pasos del BCE",
-            "link": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html",
-            "resumen": "Es muy probable que el próximo jueves vuelva a endurecer tipos, pero con la expectativa de alguna pausa",
+            "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
+            "link": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
+            "resumen": "Los expertos piden evaluar los riesgos, además de la rentabilidad, al diseñar la respuesta política. Las grandes empresas del sector reclaman más vigilancia",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "La industria química reclama al nuevo Gobierno aplazar el fin de las nucleares para abaratar el precio de la energía",
-            "link": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html",
-            "resumen": "La patronal Feique pide apoyo para presionar a la UE y que imponga medidas comerciales de protección frente a China como las adoptadas en acero o automóvil",
+            "titulo": "Escuchar al empleado antes de despedirle: una obligación que se queda en papel mojado",
+            "link": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html",
+            "resumen": "La audiencia previa aún genera dudas sobre cuánto tiempo dar al trabajador o cómo comunicar los hechos",
             "fuente": "El País"
           }
         ]
@@ -78,9 +78,9 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "El hombre que abrió el sepulcro de Cristóbal Colón: ni un dato publicado en 23 años y acusaciones de vender humo",
-            "link": "https://elpais.com/ciencia/2026-12-12/el-hombre-que-oculta-el-supuesto-adn-de-cristobal-colon-desde-hace-23-anos.html",
-            "resumen": "El científico José Antonio Lorente, que extrajo el supuesto ADN del navegante en 2003 y sugiere que era valenciano, sigue retrasando la publicación de sus análisis",
+            "titulo": "Colette Delawalla, la científica que lidera el juicio político contra Kennedy: “Aconsejo a los científicos en España que digan no al fascismo”",
+            "link": "https://elpais.com/ciencia/2026-12-13/colette-delawalla-la-cientifica-que-lidera-el-juicio-politico-contra-kennedy-aconsejo-a-los-cientificos-en-espana-que-digan-no-al-fascismo.html",
+            "resumen": "La psicóloga aparcó su carrera académica para organizar las protestas contra los recortes en ciencia del Gobierno de Trump",
             "fuente": "El País"
           },
           {
@@ -90,9 +90,9 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
-            "link": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
-            "resumen": "Una carta abierta, apoyada por más de 2.600 investigadores, pide al futuro presidente que no suprima el departamento, como quiere Vox",
+            "titulo": "El hombre que abrió el sepulcro de Cristóbal Colón: ni un dato publicado en 23 años y acusaciones de vender humo",
+            "link": "https://elpais.com/ciencia/2026-12-12/el-hombre-que-oculta-el-supuesto-adn-de-cristobal-colon-desde-hace-23-anos.html",
+            "resumen": "El científico José Antonio Lorente, que extrajo el supuesto ADN del navegante en 2003 y sugiere que era valenciano, sigue retrasando la publicación de sus análisis",
             "fuente": "El País"
           },
           {
@@ -102,9 +102,9 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "BepiColombo: Europa y Japón hacen historia al desplegar dos sondas espaciales en Mercurio",
-            "link": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html",
-            "resumen": "Éxito de la misión que explorará el planeta más desconocido del interior del sistema solar con una precisión sin precedentes",
+            "titulo": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
+            "link": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
+            "resumen": "Una carta abierta, apoyada por más de 2.600 investigadores, pide al futuro presidente que no suprima el departamento, como quiere Vox",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Un demoledor Barça de dos caras destroza a un Málaga en quiebra",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262238/malaga-barcelona.html",
-            "resumen": "D emoledor el Barça que destrozó a un Málaga en descomposición deportiva e institucional. Un Barcelona que fue dos en uno: el del primer tiempo, el titular, porque Flick no quiso hacer ninguna concesión, lo dejó todo visto para sentencia…",
+            "titulo": "Muere Pasqual Maragall",
+            "link": "https://www.mundodeportivo.com/actualidad/20261213/1004262229/muere-pasqual-maragall-expresident-generalitat-catalunya-exalcalde-barcelona-85-anos-dct.html",
+            "resumen": "El expresident de la Generalitat de Catalunya y exalcalde de Barcelona, Pasqual Maragall , ha fallecido este domingo 13 de diciembre a los 85 años, según ha informado la Fundación Pasqual Maragall y la Fundación Catalunya Europa a través…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Así queda la clasificación tras el triunfo del Barça en Málaga",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262307/asi-queda-clasificacion-laliga-triunfo-barca-malaga.html",
-            "resumen": "El FC Barcelona demostró su condición de líder de LaLiga EA Sports con una convincente victoria en La Rosaleda contra el Málaga (0-6), colista y que todavía no ha podido ganar en lo que llevamos de campeonato. El conjunto de Hansi Flick…",
+            "titulo": "Pasqual Maragall, una vida dedicada a Barcelona, Catalunya y al deporte",
+            "link": "https://www.mundodeportivo.com/juegos-olimpicos/20261213/1004262269/pasqual-maragall-vida-dedicada-barcelona-catalunya-deporte.html",
+            "resumen": "Pasqual Maragall fue una de las autoridades destacadas en la elección de Barcelona como sede de los JJOO de 1992.",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,16 +147,16 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 13, 2026",
-    "generada": "01:38",
+    "fecha": "December 14, 2026",
+    "generada": "01:26",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-            "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+            "titulo": "Serbia explosion death toll rises to 14 as thousands still displaced",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+            "resumen": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
             "fuente": "BBC"
           },
           {
@@ -166,22 +166,22 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-            "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-            "resumen": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+            "titulo": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+            "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+            "resumen": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
             "fuente": "N.Y. Times"
+          },
+          {
+            "titulo": "Smoke rises from site of Serbia blast as cause remains unclear",
+            "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+            "resumen": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+            "fuente": "BBC"
           },
           {
             "titulo": "Home Office bans all Eritreans from visiting UK in unprecedented move",
             "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
             "resumen": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented…",
             "fuente": "The Guardian"
-          },
-          {
-            "titulo": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-            "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-            "resumen": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
-            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -189,9 +189,9 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-            "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+            "titulo": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+            "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+            "resumen": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
             "fuente": "BBC"
           },
           {
@@ -201,15 +201,15 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-            "link": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-            "resumen": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
+            "titulo": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+            "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+            "resumen": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-            "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+            "titulo": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+            "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
             "fuente": "BBC"
           },
           {
@@ -224,9 +224,9 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Rare bats get £260,000 home renovation to protect species",
-            "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-            "resumen": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+            "titulo": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+            "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
             "fuente": "BBC"
           },
           {
@@ -236,13 +236,13 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-            "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
-            "resumen": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+            "titulo": "Moon Joy: What Captivated the Artemis II Astronauts",
+            "link": "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html",
+            "resumen": "Like explorers of centuries past, the crew members used basic tools to record the remarkable sights they witnessed during the historic lunar flyby.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Will there be clear skies for the peak of the Geminid meteor shower?",
+            "titulo": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
             "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
             "resumen": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
             "fuente": "BBC"
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-            "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
+            "titulo": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
-            "link": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
-            "resumen": "Enzo Maresca spent the first Christmas after his “divorce” from Chelsea by inviting his former family to a pantomime with his Manchester City stepkids. It was a ludicrous production full of comedy, drama and bizarre use of technology to…",
+            "titulo": "NFL roundup: Bengals overcome sloppy Chiefs; furious Clark restrained by Lions teammates",
+            "link": "https://www.theguardian.com/sport/2026/dec/13/nfl-roundup-sunday-football-scores",
+            "resumen": "49ers clinch NFC West with win over Rams Chargers look transformed with new OC Eagles shutout for first time since 2017 Browns continue to shine under Sanders Cincinnati’s Bryan Cook intercepted Patrick Mahomes in the end zone with less…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "More glory for Greaves with dominant win over Wade",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut.",
+            "titulo": "Kane wins BBC Sports Personality of the Year 2026",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+            "resumen": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Wembanyama denied in latest trophy bid as Celtics top Spurs for NBA Cup",
-            "link": "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum",
-            "resumen": "Boston beat Spurs 94-84 at Hinkle Fieldhouse Wemby scores 30 in second straight Cup final loss Tatum grabs 18 rebounds and is named MVP Even in a game that doesn’t really count, the Boston Celtics can still play airtight defense. And…",
+            "titulo": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+            "link": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+            "resumen": "Mauricio Pochettino insisted there had been good signs, including on the training pitch. The improvement from his Manchester United players had been “massive”. The idea was that it would come together in this relegation six-pointer at…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Liverpool's goalscoring problems prove costly for Iraola",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
-            "resumen": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+            "titulo": "Aston Martin ditch sponsor that supplies Israeli army",
+            "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+            "resumen": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
             "fuente": "BBC"
           }
         ]
