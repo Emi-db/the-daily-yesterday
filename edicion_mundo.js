@@ -2,39 +2,39 @@
 const EDICION_MUNDO = {
   "es": {
     "fecha": "16 de diciembre de 2026",
-    "generada": "04:34",
+    "generada": "19:42",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
-            "link": "https://www.bbc.com/mundo/articles/cmlye0d48d78o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Los homicidios, el reclutamiento, la violencia sexual, el desplazamiento y el miedo se han intensificado en Latinoamérica con devastadoras consecuencias para la infancia.",
+            "titulo": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
+            "link": "https://www.bbc.com/mundo/articles/cm3rg50pq8pno?at_medium=RSS&at_campaign=rss",
+            "resumen": "De la Espriella adelantó que rompería relaciones con Nicaragua y Cuba, pero el momento en el que se concreta su promesa no ha pasado inadvertido en Colombia.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "La extrema derecha alemana creará una oficina para la remigración en Sajonia-Anhalt",
-            "link": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
-            "resumen": "La oposición avisa que la pérdida de población extranjera lastrará la economía y los ingresos del ‘land’",
+            "titulo": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial",
+            "link": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html",
+            "resumen": "El presidente de EE UU asegura estar dispuesto a imponer reglamentos si China también los acepta",
             "fuente": "El País"
           },
           {
-            "titulo": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
-            "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina",
-            "resumen": "No tiene que dispararse una sola bala. O tal vez sí, como las que acabaron con las vidas de Miguel Uribe Turbay en Colombia y Fernando Villavicencio en Ecuador. El concepto de hostilidad ha evolucionado en los últimos años en América…",
+            "titulo": "India y la UE sellan \"la madre de todos los acuerdos\", un pacto que conecta el 25 % del PIB mundial",
+            "link": "https://www.france24.com/es/europa/20261216-india-y-la-ue-sellan-la-madre-de-todos-los-acuerdos-un-pacto-que-conecta-el-25-del-pib-mundial",
+            "resumen": "El primer ministro indio, Narendra Modi, firma este miércoles en Bruselas un acuerdo de libre comercio alcanzado con la UE en enero de 2026, tras casi dos décadas de negociaciones. La Unión Europea se afianza así como el principal socio…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
-            "link": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
-            "resumen": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.",
+            "titulo": "\"Mi mayor miedo es salir de casa y al volver no encontrar a mi familia\": Samer Alwazir González, el joven palestino-nicaragüense que busca salir de Gaza",
+            "link": "https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Este joven de 29 años viajó a la Franja cinco años atrás para asistir a una boda, y desde ese momento no ha podido regresar al lugar que considera su hogar.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
-            "link": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
-            "resumen": "La presidenta encargada ha definido la medida de gracia como la “más grande de la historia” del país sudamericano",
+            "titulo": "La explosión de la fábrica de municiones en Serbia abre una grieta en el rearme de Europa",
+            "link": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html",
+            "resumen": "Solo hay otra instalación en el continente que produce TNT, la carga de proyectiles de artillería, granadas de mano o minas antipersona",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "El cibercrimen se convierte en la principal amenaza de la banca: “Estamos viviendo unos meses frenéticos”",
-            "link": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html",
-            "resumen": "Los reguladores incitan a las entidades a tomar medidas para evitar un gran crac por el lado tecnológico",
+            "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
+            "link": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
+            "resumen": "La compañía pública denuncia el caso, en el que se ha visto comprometida al menos la plataforma de reservas de los aparcamientos",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Impecable pero conservador: los diseñadores españoles evalúan los nuevos billetes del euro",
-            "link": "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html",
-            "resumen": "Los estudios finalistas creen que se ha perdido la oportunidad de apostar por algo más innovador que pusiera en valor la cultura europea, aunque entienden la decisión",
+            "titulo": "La compraventa de viviendas se desploma un 22,4% en octubre",
+            "link": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+            "resumen": "Las 52.172 operaciones registradas dejan el balance de los diez primeros meses del año un 5,7% por debajo del que se dio en 2025, según el INE",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "En abril de 2028 acaba mi contrato de alquiler, por lo que he pedido la prórroga extraordinaria de dos años. ¿Puedo solicitar después la de tres años?",
-            "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-16/en-abril-de-2028-acaba-mi-contrato-de-alquiler-por-lo-que-he-pedido-la-prorroga-extraordinaria-de-dos-anos-puedo-solicitar-despues-la-de-tres-anos.html",
-            "resumen": "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas",
+            "titulo": "El cibercrimen se convierte en la principal amenaza de la banca: “Estamos viviendo unos meses frenéticos”",
+            "link": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html",
+            "resumen": "Los reguladores incitan a las entidades a tomar medidas para evitar un gran crac por el lado tecnológico",
             "fuente": "El País"
           }
         ]
@@ -78,33 +78,33 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "Europa da el primer paso para tener su propia nave espacial tripulada",
-            "link": "https://elpais.com/ciencia/2026-12-15/europa-da-el-primer-paso-para-tener-su-propia-nave-espacial-tripulada.html",
-            "resumen": "Los 23 países de la Agencia Espacial Europea acuerdan un proyecto para ganar independencia frente a Estados Unidos",
+            "titulo": "¿Caníbales o algo más? El misterio de los cazadores neandertales que arrancaban la carne y el cerebro de sus semejantes",
+            "link": "https://elpais.com/ciencia/2026-12-16/canibales-o-algo-mas-el-misterio-de-los-cazadores-neandertales-que-arrancaban-la-carne-y-el-cerebro-de-sus-semejantes.html",
+            "resumen": "Hallan en el sur de Francia una ‘carnicería’ prehistórica con decenas de huesos humanos procesados, pero los científicos dudan de que se los comieran",
             "fuente": "El País"
           },
           {
-            "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
-            "link": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
-            "resumen": "Los agentes de IA pueden navegar por Internet, organizar documentos, rellenar formularios y manejar aplicaciones. He probado dos alternativas, una gratuita y otra de pago, para descubrir hasta dónde pueden llegar y qué tareas merece la…",
+            "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+            "link": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+            "resumen": "La demanda judicial contra OpenAI, Anthropic, Google, Meta o SpaceX busca bloquear los modelos de inteligencia artificial de “alto riesgo”",
             "fuente": "El País"
           },
           {
-            "titulo": "El Colegio de Médicos de Madrid desobedece la orden de la ministra de Ciencia de dejar sitio en su sede para el futuro Museo Cajal",
-            "link": "https://elpais.com/ciencia/2026-12-15/el-colegio-de-medicos-de-madrid-desobedece-la-orden-de-la-ministra-de-ciencia-de-dejar-sitio-en-su-sede-para-el-futuro-museo-cajal.html",
-            "resumen": "La familia del ganador del Nobel de Medicina urge a las autoridades a que desatasquen la situación: “¡Ni pleitos, ni bloqueos, ni más demoras!”",
+            "titulo": "El mapa más detallado del cerebro del ratón revela reglas geométricas ocultas en el órgano del pensamiento",
+            "link": "https://elpais.com/ciencia/2026-12-16/el-mapa-mas-detallado-del-cerebro-del-raton-revela-reglas-geometricas-ocultas-en-el-organo-del-pensamiento.html",
+            "resumen": "Una iniciativa milmillonaria ilumina los circuitos neuronales de un ser vivo con una profundidad sin precedentes",
             "fuente": "El País"
           },
           {
-            "titulo": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
-            "link": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
-            "resumen": "Una investigación desvela cómo funcionaba una herramienta que seleccionaba de forma autónoma a las víctimas y las atacaba sin que el usuario tuviera que hacer casi nada",
+            "titulo": "Las brechas de datos en las empresas se triplican en un año: “Los ciberataques constantes ya son la normalidad”",
+            "link": "https://elpais.com/tecnologia/2026-12-16/las-brechas-de-datos-en-las-empresas-se-triplican-en-un-ano-los-ciberataques-constantes-ya-son-la-normalidad.html",
+            "resumen": "Dos incidentes sacuden los sistemas de pago en España, ¿por qué se dispara la ciberdelincuencia en los pagos digitales? ¿Están en peligro nuestros pagos con tarjeta?",
             "fuente": "El País"
           },
           {
-            "titulo": "Las nubes tropicales salen cada vez más de noche y eso no es bueno para el planeta",
-            "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/las-nubes-tropicales-salen-cada-vez-mas-de-noche-y-eso-no-es-bueno-para-el-planeta.html",
-            "resumen": "La radiación solar aumenta durante el día y la superficie no puede disipar el calor por la nubosidad nocturna",
+            "titulo": "‘Nature’ retira el estudio que vendió como un éxito la terapia génica que mató a una niña en China",
+            "link": "https://elpais.com/ciencia/2026-12-16/nature-retira-el-estudio-que-vendio-como-un-exito-la-terapia-genica-que-mato-a-una-nina-en-china.html",
+            "resumen": "El máximo responsable del ensayo, que recibió dinero de la familia para realizar el tratamiento experimental, ha sido despedido e inhabilitado durante cinco años",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "El Barça noquea a cabezazos a un orgulloso Zaragoza",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263541/zaragoza-barca.html",
-            "resumen": "Tres goles de cabeza de Gabriel Jesus (2) y Karim Adeyemi después de tres asistencias maravillosas de Joao Cancelo le bastaron al Barça en Zaragoza (0-3) para clasificarse para los octavos de final de la Copa del Rey. Pese al entusiasmo…",
+            "titulo": "Bayern - Barça, Champions League, en directo",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263395/bayern-barca-directo-champions-league-futbol-femenino-jornada-6.html",
+            "resumen": "",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "La niebla, protagonista en la previa del Zaragoza - Barça",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263516/niebla-protagonista-previa-zaragoza-barca.html",
-            "resumen": "Zaragoza se prepara para vivir una noche especial con la visita del FC Barcelona . El Ibercaja Estadio será escenario de uno de los encuentros más atractivos de los dieciseisavos de final de la Copa del Rey , aunque la meteorología…",
+            "titulo": "Once de gala azulgrana para sellar el liderato ante el Bayern",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263937/once-gala-azulgrana-sellar-liderato-bayern.html",
+            "resumen": "El FC Barcelona afronta la última jornada de la fase liga de la Champions League femenina ante el Bayern Múnich con el objetivo de conservar el primer puesto, motivo por el que el técnico Pere Romeu sale con su once de gala para luchar…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -148,39 +148,39 @@ const EDICION_MUNDO = {
   },
   "en": {
     "fecha": "December 16, 2026",
-    "generada": "04:34",
+    "generada": "19:42",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-            "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-            "resumen": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+            "titulo": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+            "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+            "resumen": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+            "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+            "resumen": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+            "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+            "resumen": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
+            "fuente": "N.Y. Times"
+          },
+          {
+            "titulo": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+            "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
             "fuente": "BBC"
           },
           {
             "titulo": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
             "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
             "resumen": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
-            "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-            "resumen": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "G20 exposes rifts between Trump and allies on Russia",
-            "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-            "resumen": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "Morocco appoints first ambassador to Israel to deepen ties",
-            "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-            "resumen": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said,…",
             "fuente": "The Guardian"
           }
         ]
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Tesco plans grocery deliveries by drone",
-            "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-            "resumen": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+            "titulo": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+            "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-            "link": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-            "resumen": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction Away from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence by Xi Jinping that…",
+            "titulo": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+            "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+            "resumen": "Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses. In January, Hendrickson,…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-            "link": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
-            "resumen": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
+            "titulo": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+            "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+            "resumen": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-            "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+            "titulo": "What is happening to UK prices?",
+            "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+            "resumen": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-            "link": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-            "resumen": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next month After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates –…",
+            "titulo": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+            "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+            "resumen": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,33 +224,33 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Europe votes to develop independent astronaut programme",
-            "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-            "resumen": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+            "titulo": "Charting a comeback for one of Scotland's rarest birds",
+            "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
             "fuente": "BBC"
           },
           {
-            "titulo": "World’s tiniest Christmas tree created at 1/50,000th the width of a human hair",
-            "link": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
-            "resumen": "Scientists used 39 carbon and 17 hydrogen atoms to make fir-shaped molecule visible only with specialist microscopes While capital cities around the world compete to display the largest Christmas tree, scientists have created the world’s…",
+            "titulo": "Europe takes €260m step towards becoming independent space power",
+            "link": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+            "resumen": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
-            "link": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
-            "resumen": "A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.",
+            "titulo": "Why Are Nvidia’s Chips So Important to the A.I. Race?",
+            "link": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html",
+            "resumen": "In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Ursid meteor shower to light up the night sky this week",
-            "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-            "resumen": "How, when and where can I best view the Ursid meteor shower?",
+            "titulo": "'Deepfake' among 100 new AI terms developed for BSL users",
+            "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+            "resumen": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
             "fuente": "BBC"
           },
           {
-            "titulo": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
-            "link": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
-            "resumen": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been…",
+            "titulo": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
+            "link": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
+            "resumen": "Exclusive: five museums secure collection of 81 specimens, some of which may have been discovered by pioneering fossil hunter Mary Anning In a cramped museum storeroom in Lyme Regis, Paul Davis, a palaeontologist and geology curator, is…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Cherki's perfect response serves as reminder of magical talent",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
-            "resumen": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+            "titulo": "Welsh teams 'not a serious option' to join Prem",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
             "fuente": "BBC"
           },
           {
-            "titulo": "US House passes college sports bill capping international athletes at 20%",
-            "link": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports",
-            "resumen": "Revised bill clears House by 218-205 vote on Tuesday Roster limits could have major impact on college hockey Senate faces tight deadline to approve amended bill The US House ⁠of Representatives passed a revised version of a college sports…",
+            "titulo": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
+            "link": "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community",
+            "resumen": "USL team is no more due to not having a stadium, which reflects the failings of a sports model solely focused on revenue The Oakland Roots seemed to have everything going for them, all of the things aligned that help a minor league sports…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Teenager Self becomes second-youngest main-draw winner",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+            "titulo": "After slow revolution, England run the Bullring",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
+            "resumen": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
-            "link": "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
-            "resumen": "The organization overseeing the US lower divisions has lost five clubs this offseason, prompting deep internal concerns Tommy McCabe knows what it’s like to live the life of a journeyman in American soccer. Over the course of an…",
+            "titulo": "Unrivaled heads west as Santa Monica OKs 15-year deal for women’s 3x3 league",
+            "link": "https://www.theguardian.com/sport/2026/dec/16/unrivaled-womens-basketball-santa-monica-miami-move",
+            "resumen": "Women’s 3x3 basketball league signs 15-year lease Historic Barker Hangar to become league’s new home Unrivaled recently valued at $650m after two years Unrivaled is heading west as the 3x3 basketball league is moving its headquarters to…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "West Ham co-owner Sullivan faces new sexual misconduct claims",
-            "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+            "titulo": "Fifa to revamp Peace Prize after Trump controversy",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+            "resumen": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
             "fuente": "BBC"
           }
         ]

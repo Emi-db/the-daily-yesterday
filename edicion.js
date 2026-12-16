@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
   "fecha": "16 de diciembre de 2026",
-  "generada": "04:34",
+  "generada": "19:42",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Caputo confirmó que el swap con EE.UU. se utilizará ante una posible \"turbulencia cambiaria\" durante el año electoral",
-          "link": "https://www.clarin.com/politica/caputo-confirmo-swap-eeuu-utilizara-posible-turbulencia-cambiaria-ano-electoral_0_trO0e7qDzq.html",
-          "resumen": "El ministro de Economía confirmó que los 20 mil millones de dólares estarán a disposición del Banco Central para afrontar eventuales presiones sobre el dólar. Caputo se reunió este martes con su par de Estados Unidos, Scott Bessent.",
+          "titulo": "Corrupción en el PAMI: fracasó en Diputados el intento por crear una comisión investigadora",
+          "link": "https://www.clarin.com/politica/diputados-fracaso-intento-crear-comision-investigadora-corrupcion-pami_0_MmawRyQtrT.html",
+          "resumen": "Fue a partir de un pedido del diputado Esteban Paulón. Acusó al gobierno de Javier Milei de \"hacer caja\" con la obra social de los jubilados.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tomar deuda”",
+          "titulo": "Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas de Milei",
           "link": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
           "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Ante empresarios de EEUU, Milei vaticinó su reelección, minimizó sus \"puteadas\" y dijo que \"destruirá\" el riesgo país",
-          "link": "https://www.infobae.com/politica/2026/12/16/ante-empresarios-de-eeuu-milei-vaticino-su-reeleccion-minimizo-sus-puteadas-y-dijo-que-destruira-el-riesgo-pais/",
-          "resumen": "El presidente habló en el cierre del CEO Forum of the Americas tras su participación en la cumbre del G20. Destacó el dato de la inflación de noviembre, dio un mensaje en tono electoral y afirmó: \"Algunos candidatos hasta tienen color…",
+          "titulo": "Diputados, en vivo: con cruces por Ficha Limpia y la Boleta Única, avanza el debate para suspender las PASO",
+          "link": "https://www.infobae.com/politica/2026/12/16/diputados-en-vivo-ultimas-noticias-sobre-la-suspension-de-las-paso-la-ley-malvinas-y-la-de-biocombustibles/",
+          "resumen": "Se espera una sesión de 18 horas. En la previa, Cristian Ritondo advirtió que los votos para aprobar la reforma política “están finitos”",
           "fuente": "Infobae"
         },
         {
-          "titulo": "\"Este chico está más preocupado por su campaña que por su gente\": Bullrich cruzó a Kicillof por la fuga de menores en Pablo Nogués",
-          "link": "https://www.clarin.com/politica/chico-preocupado-campana-gente-bullrich-cruzo-kicillof-fuga-menores-pablo-nogues_0_MJrC879PlC.html",
-          "resumen": "La senadora volvió a criticar a la gobernación bonaerense por la situación en los institutos de menores. Señaló que las autoridades de la Provincia son condescendientes con los adolescentes.",
+          "titulo": "Otro giro del Gobierno: Sandra Pettovello recibe por primera vez en tres años a la conducción de la CGT",
+          "link": "https://www.clarin.com/politica/giro-gobierno-sandra-pettovello-recibe-primera-vez-anos-conduccion-cgt_0_IY6iIFRQ6P.html",
+          "resumen": "La ministra convocó a los sindicalistas a una reunión el 29 de diciembre. \"Es un gesto de pragmatismo\", dicen los gremios. Será ocho días después del paro de cuatro horas anunciado por la central obrera, que suma avales y rechazos.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El Gobierno promulgó la nueva ley de Discapacidad",
-          "link": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-nueva-ley-de-discapacidad-nid16122026/",
-          "resumen": "El Poder Ejecutivo puso en marcha la Ley 27829, que establece nuevos requisitos para acceder a las pensiones no contributivas y garantiza su compatibilidad con el empleo formal bajo determinadas condiciones",
+          "titulo": "Causa Andis: la Cámara de Casación confirmó los procesamientos de Calvete y su hija, la funcionaria que hallaron con US$700.000",
+          "link": "https://www.lanacion.com.ar/politica/causa-andis-la-camara-de-casacion-confirmo-los-procesamientos-de-calvete-y-su-hija-la-funcionaria-nid16122026/",
+          "resumen": "El fallo se dio en la causa que investiga una supuesta asociación ilícita en la disuelta Agencia Nacional de Discapacidad a través de un esquema de cartelización, sobreprecios y sobornos",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "Estados Unidos confirmó que en 2027 también habrá ayuda financiera para la Argentina",
-          "link": "https://www.clarin.com/economia/estados-unidos-confirmo-2027-ayuda-financiera-argentina_0_6yDfekiY8C.html",
-          "resumen": "Scott Bessent, secretario del Tesoro, dijo que se renovó el swap con el Banco Central, firmado en 2025 por US$ 20 mil millones. Se reunió con Luis Caputo y anunció un viaje a Buenos Aires para inicios del año próximo.",
+          "titulo": "\"Resultado negativo\": se cayeron las negociaciones para reactivar dos plantas de Lácteos Verónica que están paralizadas hace casi un año",
+          "link": "https://www.clarin.com/rural/resultado-negativo-cayeron-negociaciones-reactivar-plantas-lacteos-veronica-paralizadas-hace-ano_0_XrmYaI7Oaj.html",
+          "resumen": "Molfino Hnos, que había presentado una propuesta para celebrar contratos a fasón en las plantas de Lehmann y Clason, ambas en Santa Fe, y una eventual compra de ambas, comunicó al juzgado que lleva a cabo el concurso que las negociaciones…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos",
-          "link": "https://www.lanacion.com.ar/economia/luis-caputo-destaco-la-relacion-fluida-con-eeuu-y-dijo-que-el-riesgo-pais-sube-por-y-el-lio-nid15122026/",
-          "resumen": "El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 16 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid16122026/",
+          "resumen": "La divisa operó a $1645 para la venta en el Banco Nación; en tanto; el dólar blue se ubicó en los $1700 para la misma operación; qué pasó con las reservas del Banco Central",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Luis Caputo celebró la renovación del swap con EEUU y abrió la puerta a una recompra de deuda",
-          "link": "https://www.ambito.com/economia/luis-caputo-celebro-la-renovacion-del-swap-y-analiza-recomprar-deuda-n6356315",
-          "resumen": "El acuerdo por u$s20.000 millones se extendió por un año, hasta las elecciones de 2027. El ministro de Economía destacó el vínculo con Scott Bessent y explicó que los fondos estarán disponibles ante eventuales turbulencias cambiarias.",
+          "titulo": "Recesión confirmada: el PBI cayó 1,6% en el tercer trimestre, con un nuevo desplome en la inversión",
+          "link": "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636",
+          "resumen": "La economía acumuló dos trimestres consecutivos en baja, tal como había adelantado el EMAE. De este modo, en los primeros nueve meses del año apenas creció 1% contra el mismo período de 2025.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "El FMI aprobó un nuevo desembolso para la Argentina: elogió la marcha \"sólida\" del plan e insistió con acumular más reservas",
-          "link": "https://www.clarin.com/economia/fmi-aprobo-nuevo-desembolso-argentina-elogio-marcha-solida-plan_0_iv6r17jygl.html",
-          "resumen": "El organismo dio luz verde para girar US$ 900 millones. El giro irá a reforzar las reservas del Banco Central. Calificó de \"sólido\" el desempeño del programa. Sin embargo pidió que Argentina vuelva a los mercados, acumule más reservas y…",
+          "titulo": "La CEPAL volvió a reducir el pronóstico de crecimiento de Argentina, que estaría entre los países de peor desempeño de la región",
+          "link": "https://www.clarin.com/economia/cepal-volvio-reducir-pronostico-crecimiento-argentina-paises-peor-desempeno-region_0_1Fho6Fy3Vf.html",
+          "resumen": "El organismo prevé una expansión del 1,2% en 2026, muy por debajo del 4,5% registrado en 2025. Ocuparía el puesto 25 de 33 países. En contraste con la región, subió la desocupación y cayó el salario.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El FMI advirtió que la debilidad económica podría presionar al dólar en 2027 y detalló el plan de intervención oficial",
-          "link": "https://www.lanacion.com.ar/economia/el-fmi-advirtio-que-la-debilidad-economica-podria-presionar-al-dolar-en-2027-y-detallo-el-plan-de-nid15122026/",
-          "resumen": "El organismo detalló el programa de contingencia acordado con el Gobierno; los representantes argentinos pidieron no “correr el arco” ante un eventual cambio de foco de la acumulación de reservas al crecimiento económico",
+          "titulo": "“Tienen un agro envidiable”: el elogio a la Argentina de Ignacio Vago de Haedo, máximo ejecutivo de Vylor para el Cono Sur, que hará una fuerte apuesta",
+          "link": "https://www.lanacion.com.ar/economia/campo/ignacio-vago-de-haedo-presidente-de-vylor-cono-sur-es-un-tema-importante-el-respeto-a-la-propiedad-nid16122026/",
+          "resumen": "En una entrevista con LA NACION, el ejecutivo adelantó los planes de la compañía que heredó el negocio de semillas de Corteva, con nuevos desarrollos en maíz, soja y girasol; además, destacó el potencial productivo de la Argentina y…",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Zelenski, dispuesto a renunciar si Putin termina la guerra en Ucrania: \"Si el precio soy yo, estoy listo\"",
-          "link": "https://www.clarin.com/mundo/zelenski-dispuesto-renunciar-putin-termina-guerra-ucrania-precio-listo_0_yrLyURdsOz.html",
-          "resumen": "El presidente ucraniano sostuvo que tampoco se presentaría a elecciones si el líder ruso frena la guerra. Vladimir Putin sostiene que el gobierno de Ucrania actual es ilegítimo.",
+          "titulo": "Tras más de 220 liberaciones, aseguran que quedan menos de 100 presos políticos en las cárceles de Venezuela",
+          "link": "https://www.clarin.com/mundo/220-liberaciones-aseguran-quedan-100-presos-politicos-carceles-venezuela_0_ckix35KGuS.html",
+          "resumen": "Así lo comunicó el Foro Penal, tras el indulto de la presidenta Delcy Rodríguez.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Encontraron el cuerpo sin vida de Mathias Hoffman, un turista francés que llevaba 9 días desaparecido en los Andes de Perú",
-          "link": "https://www.lanacion.com.ar/el-mundo/encontraron-el-cuerpo-sin-vida-de-mathias-hoffman-un-turista-frances-que-llevaba-9-dias-desaparecido-nid16122026/",
-          "resumen": "El joven de 22 años había desaparecido durante una excursión en la Cordillera Blanca; sus restos fueron hallados en las inmediaciones de la laguna 513",
+          "titulo": "Violento asalto a un empresario y su pareja influencer en Milán: los ataron y robaron más de un millón de euros",
+          "link": "https://www.lanacion.com.ar/el-mundo/violento-asalto-a-un-empresario-y-su-pareja-influencer-en-milan-los-ataron-y-robaron-mas-de-un-nid16122026/",
+          "resumen": "Una de las víctimas, la creadora de contenido María Sole Barbieri, contó que fueron cinco los hombres que se aparecieron en su casa; “Lo sabían todo”, aseguró",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Donald Trump afirmó que Estados Unidos puede apoyar medidas de control de la IA si China lo hace",
-          "link": "https://www.clarin.com/mundo/donald-trump-afirmo-estados-unidos-puede-apoyar-medidas-control-ia-china-hace_0_o2uCD57dO4.html",
-          "resumen": "El mandatario condicionó el respaldo a límites sobre la inteligencia artificial al accionar de Beijing. Las declaraciones ocurrieron al finalizar la cumbre del G20, previo a su reunión con Xi Jinping.",
+          "titulo": "Guerra antipandillas: revelan que El Salvador admitió ante EE.UU. que encarceló a decenas de miles de personas sin pruebas",
+          "link": "https://www.clarin.com/mundo/guerra-antipandillas-revelan-salvador-admitio-eeuu-encarcelo-decenas-miles-personas-pruebas_0_nXE7LYocp7.html",
+          "resumen": "Un cable diplomático de Estados Unidos reveló que la Fiscalía salvadoreña admitió su incapacidad para probar la vinculación de decenas de miles de arrestados con las maras. Según los documentos, la Policía Nacional Civil calculó que cerca…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El tenso cruce entre Alemania y Rusia por la guerra en Ucrania que sacudió al G20",
-          "link": "https://www.lanacion.com.ar/el-mundo/el-tenso-cruce-entre-alemania-y-rusia-por-la-guerra-en-ucrania-que-sacudio-al-g20-nid15122026/",
-          "resumen": "Lavrov prometió enviarle a Merz pruebas del supuesto nazismo del gobierno de Zelensky, mientras Moscú ironizó sobre su aislamiento internacional con fotos del canciller junto a la cúpula de Trump",
+          "titulo": "Cuatro estados de EE.UU. demandan a los gigantes de la IA por su actividad “ultrapeligrosa” y exigen una supervisión independiente",
+          "link": "https://www.lanacion.com.ar/estados-unidos/cuatro-estados-eeuu-demandan-a-los-gigantes-de-la-ia-por-su-actividad-ultrapeligrosa-y-exigen-una-nid16122026/",
+          "resumen": "En medio de la ola de escepticismo, na ⁠coalición bipartidista de fiscales ⁠generales apuntaron a las principales compañías norteamericanas y chinas",
           "fuente": "La Nación"
         },
         {
-          "titulo": "En fosas comunes y con signos de violencia: los muertos en las cárceles de Nayib Bukele en El Salvador",
-          "link": "https://www.clarin.com/mundo/fosas-comunes-signos-violencia-muertos-carceles-nayib-bukele-salvador_0_W74srwvAnA.html",
-          "resumen": "Organizaciones de derechos humanos han denunciado crímenes de lesa humanidad en la furiosa guerra contra las pandillas lanzada por el presidente. Desaparecidos, presos sin condena y familiares que encuentran una verdad aterradora.",
+          "titulo": "Condenas al PP y sospechas de corrupción sobre Vox enturbian las negociaciones para formar gobierno en España",
+          "link": "https://www.clarin.com/mundo/condenas-pp-sospechas-corrupcion-vox-enturbian-negociaciones-formar-gobierno-espana_0_ZjGAFax1bq.html",
+          "resumen": "En medio de herméticas reuniones entre el Partido Popular y la formación de extrema derecha, una serie de acusaciones complican la transición. El titular del PP, Alberto Núñez Feijoo, trata de despegarse de las sentencias mientras se…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Riquelme le respondió a River por el debate de los títulos y apuntó a la Copa Libertadores 2027: \"Es un sueño volver a ganarla\"",
-          "link": "https://www.clarin.com/deportes/riquelme-respondio-river-debate-titulos-apunto-copa-libertadores-2027-sueno-volver-ganarla_0_Alo0egKwtg.html",
-          "resumen": "El presidente bostero valoró las tres coronas conseguidas a lo largo de la temporada y destacó la entrega del plantel tras disputar 33 partidos en el semestre. Además, evitó polemizar con las declaraciones de Stefano Di Carlo y agradeció…",
+          "titulo": "PSG vs Mamelodi Sundowns, EN VIVO: cómo va, resultado y minuto a minuto de la final de la Copa Intercontinental",
+          "link": "https://www.clarin.com/deportes/psg-vs-mamelodi-sundowns-vivo-va-resultado-minuto-minuto-final-copa-intercontinental_0_Zt9TGNg8Ne.html",
+          "resumen": "El encuentro decisivo se disputa en el estadio Áhmad bin Ali, de Qatar. Seguí la cobertura completa en Clarín.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "“¿Acaso se volvieron locos?”. Una misión imposible: nueve periodistas extranjeros quisieron entender el fútbol argentino",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/acaso-se-volvieron-locos-una-mision-imposible-nueve-periodistas-extranjeros-quisieron-entender-el-nid16122026/",
-          "resumen": "LA NACION se dio una vuelta por el mundo para conocer qué opinaban periodistas de distintos puntos cardinales sobre formatos y procedimientos del torneo argentino.",
+          "titulo": "Los nuevos handicaps de polo: Tomás Panelo alcanzó los 10 goles y Facundo Pieres bajó del máximo escalón",
+          "link": "https://www.lanacion.com.ar/deportes/polo/los-nuevos-handicaps-de-polo-tomas-panelo-alcanzo-los-10-goles-y-facundo-pieres-bajo-del-maximo-nid16122026/",
+          "resumen": "La dirigencia valorizó a los polistas para la temporada 2027",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Mundial 2030: España pierde terreno, suma dudas con sus estadios y Marruecos gana margen",
-          "link": "https://www.ole.com.ar/mundial/mundial2030-dudas-espana-estadios-marruecos-final_0_uUpkvq7rtg.html",
-          "resumen": "La candidatura española atraviesa un momento de incertidumbre por las bajas de varias sedes y los problemas de financiación. Del otro lado, Marruecos amplía sus alternativas y busca fortalecer su posición de cara a la organización del…",
+          "titulo": "Arosa vs. Atlético de Madrid, EN VIVO, por la Copa del Rey: ¡Cuti Romero titular!",
+          "link": "https://www.ole.com.ar/futbol-internacional/espana/arosa-vs-atletico-madrid-vivo-copa-rey-cuti-romero-titular_0_0WDYfk7zaM.html",
+          "resumen": "Musso y Giuliano Simeone también irán desde el arranque en el debut del Atlético de Madrid ante el Arosa. Seguilo en Olé.",
           "fuente": "Olé"
         },
         {
-          "titulo": "AFA confirmó la lista de árbitros internacionales para 2027: dos cambios por edad y la lupa sobre el sistema de premios y castigos",
-          "link": "https://www.clarin.com/deportes/afa-confirmo-lista-arbitros-internacionales-2027-cambios-edad-lupa-sistema-premios-castigos_0_GSRWwdNy5u.html",
-          "resumen": "La Dirección Nacional de Arbitraje está a cargo de Federico Beligoy, en la mira por las designaciones y causas judiciales por enriquecimiento ilícito. Mirá todas las designaciones, tanto de aquellos que actúan en cancha como en el VAR.",
+          "titulo": "River prende velas por Gonzalo Montiel y Ponzio piensa ratificar a los campeones del Clausura para la final contra Belgrano",
+          "link": "https://www.clarin.com/deportes/river-prende-velas-gonzalo-montiel-ponzio-piensa-ratificar-campeones-clausura-final-belgrano_0_Wo789xrnW0.html",
+          "resumen": "El lateral derecho padece una lesión muscular en el isquiotibial y trabaja de manera diferenciada de cara al duelo del sábado en Córdoba. El DT aguardará su evolución física hasta último momento, mientras Giovanni González se alista para…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Ferrari: el detrás de escena y el papel de Lewis Hamilton en la renuncia del jefe Fred Vasseur",
-          "link": "https://www.lanacion.com.ar/deportes/polo/ferrari-el-detras-de-escena-y-el-papel-de-lewis-hamilton-en-la-renuncia-del-jefe-fred-vasseur-nid15122026/",
-          "resumen": "Los sucesivos roces entre el inglés y Charles Leclerc y el manejo de la situación por el francés enfrentaron al heptacampeón con su mentor",
+          "titulo": "Trofeo de Campeones 2026: cuándo es el partido entre River y Belgrano",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/trofeo-de-campeones-2026-cuando-es-el-partido-entre-river-y-belgrano-nid16122026/",
+          "resumen": "La final entre el Millonario y el Pirata se disputa en el estadio Mario Alberto Kempes de Córdoba, con arbitraje de Sebastián Zunino y televisación de ESPN Premium y TNT Sports",
           "fuente": "La Nación"
         }
       ]
