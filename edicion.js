@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "15 de diciembre de 2026",
-  "generada": "07:09",
+  "fecha": "16 de diciembre de 2026",
+  "generada": "04:34",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Milei participó de la cena de gala de Trump por el G20: noche de smoking, otra foto cerca de Trump y un tango en Mar-a-Lago",
-          "link": "https://www.clarin.com/politica/milei-participo-cena-gala-trump-g20-noche-smoking-foto-cerca-trump-tango-mar-lago_0_CzTPv8jwf3.html",
-          "resumen": "El Presidente llegó con el canciller Pablo Quirno a la mansión de verano del republicano. Repitió ubicación central en una foto grupal con jefes de Estado y de Gobierno. A quiénes recibió Trump en persona y el cierre con uno de los…",
+          "titulo": "Caputo confirmó que el swap con EE.UU. se utilizará ante una posible \"turbulencia cambiaria\" durante el año electoral",
+          "link": "https://www.clarin.com/politica/caputo-confirmo-swap-eeuu-utilizara-posible-turbulencia-cambiaria-ano-electoral_0_trO0e7qDzq.html",
+          "resumen": "El ministro de Economía confirmó que los 20 mil millones de dólares estarán a disposición del Banco Central para afrontar eventuales presiones sobre el dólar. Caputo se reunió este martes con su par de Estados Unidos, Scott Bessent.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Las grandes incógnitas para 2027",
-          "link": "https://www.lanacion.com.ar/politica/las-grandes-incognitas-para-2027-nid15122026/",
-          "resumen": "El fin de las PASO: el juego de Milei, Kicillof y Massa; ¿Santilli candidato en CABA?; la gran incógnita: Cristina Kirchner; riesgos para la libertad en un gobierno libertario; la alianza Mahiques-Lijo",
+          "titulo": "Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tomar deuda”",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
+          "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Río Negro: María Emilia Soria se bajó de la carrera por la gobernación y se reconfigura el mapa electoral para 2027",
-          "link": "https://www.infobae.com/politica/2026/12/15/rio-negro-maria-emilia-soria-se-bajo-de-la-carrera-por-la-gobernacion-y-se-reconfigura-el-mapa-electoral-para-2027/",
-          "resumen": "La intendenta de General Roca había sido la primera dirigente del peronismo en oficializar sus aspiraciones. Su decisión de declinar la candidatura abrió la disputa por el liderazgo opositor. El vicegobernador Pedro Pesatti, distanciado…",
+          "titulo": "Ante empresarios de EEUU, Milei vaticinó su reelección, minimizó sus \"puteadas\" y dijo que \"destruirá\" el riesgo país",
+          "link": "https://www.infobae.com/politica/2026/12/16/ante-empresarios-de-eeuu-milei-vaticino-su-reeleccion-minimizo-sus-puteadas-y-dijo-que-destruira-el-riesgo-pais/",
+          "resumen": "El presidente habló en el cierre del CEO Forum of the Americas tras su participación en la cumbre del G20. Destacó el dato de la inflación de noviembre, dio un mensaje en tono electoral y afirmó: \"Algunos candidatos hasta tienen color…",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Paro en aeropuertos: sobre la hora, el Gobierno intimó a ATE y el gremio dice que posterga dos días el inicio de las medidas de fuerza",
-          "link": "https://www.clarin.com/politica/paro-aeropuertos-hora-gobierno-intimo-ate-gremio-dice-posterga-dias-inicio-medidas-fuerza_0_IsiwyOubzU.html",
-          "resumen": "ATE tenía previsto comenzar este martes 15 de diciembre con las protestas en al menos 24 terminales aéreas hasta el 31. Pero ANAC mandó una dura carta, porque dice que no están garantizados los servicios mínimos.",
+          "titulo": "\"Este chico está más preocupado por su campaña que por su gente\": Bullrich cruzó a Kicillof por la fuga de menores en Pablo Nogués",
+          "link": "https://www.clarin.com/politica/chico-preocupado-campana-gente-bullrich-cruzo-kicillof-fuga-menores-pablo-nogues_0_MJrC879PlC.html",
+          "resumen": "La senadora volvió a criticar a la gobernación bonaerense por la situación en los institutos de menores. Señaló que las autoridades de la Provincia son condescendientes con los adolescentes.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Milei reivindicó su gestión en el G20: “Hay que correr al Estado del medio”",
-          "link": "https://www.lanacion.com.ar/politica/milei-reivindico-su-gestion-en-el-g20-hay-que-correr-al-estadio-del-medio-nid14122026/",
-          "resumen": "El Presidente elogió el proceso de “desregulación” de su gobierno y sostuvo que la Argentina “es un ejemplo”; “El empresario es un benefactor social”, agregó",
+          "titulo": "El Gobierno promulgó la nueva ley de Discapacidad",
+          "link": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-nueva-ley-de-discapacidad-nid16122026/",
+          "resumen": "El Poder Ejecutivo puso en marcha la Ley 27829, que establece nuevos requisitos para acceder a las pensiones no contributivas y garantiza su compatibilidad con el empleo formal bajo determinadas condiciones",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "El Gobierno puso en marcha la venta de material rodante del Belgrano Cargas: cuándo serán las subastas",
-          "link": "https://www.clarin.com/economia/gobierno-puso-marcha-venta-material-rodante-belgrano-cargas-subastas_0_OG3ALCCCbP.html",
-          "resumen": "La medida fue oficializada mediante tres resoluciones del Ministerio de Economía, publicadas este martes en el Boletín Oficial. Los remates corresponden a las líneas Belgrano, San Martín y Urquiza, y forman parte del proceso de…",
+          "titulo": "Estados Unidos confirmó que en 2027 también habrá ayuda financiera para la Argentina",
+          "link": "https://www.clarin.com/economia/estados-unidos-confirmo-2027-ayuda-financiera-argentina_0_6yDfekiY8C.html",
+          "resumen": "Scott Bessent, secretario del Tesoro, dijo que se renovó el swap con el Banco Central, firmado en 2025 por US$ 20 mil millones. Se reunió con Luis Caputo y anunció un viaje a Buenos Aires para inicios del año próximo.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Luis Perez Companc: uno de los principales inversores de la Argentina, con una estrategia enfocada en energía, agro y alimentos",
-          "link": "https://www.lanacion.com.ar/economia/luis-perez-companc-uno-de-los-principales-inversores-de-la-argentina-con-una-estrategia-enfocada-en-nid14122026/",
-          "resumen": "",
+          "titulo": "Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos",
+          "link": "https://www.lanacion.com.ar/economia/luis-caputo-destaco-la-relacion-fluida-con-eeuu-y-dijo-que-el-riesgo-pais-sube-por-y-el-lio-nid15122026/",
+          "resumen": "El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent",
           "fuente": "La Nación"
         },
         {
-          "titulo": "India busca aliados para disputarle el dominio de tierras raras a China",
-          "link": "https://www.ambito.com/economia/india-busca-aliados-disputarle-el-dominio-tierras-raras-china-n6355850",
-          "resumen": "Nueva Delhi busca socios en el extranjero mientras desarrolla el sector de las tierras raras en su propio país.",
+          "titulo": "Luis Caputo celebró la renovación del swap con EEUU y abrió la puerta a una recompra de deuda",
+          "link": "https://www.ambito.com/economia/luis-caputo-celebro-la-renovacion-del-swap-y-analiza-recomprar-deuda-n6356315",
+          "resumen": "El acuerdo por u$s20.000 millones se extendió por un año, hasta las elecciones de 2027. El ministro de Economía destacó el vínculo con Scott Bessent y explicó que los fondos estarán disponibles ante eventuales turbulencias cambiarias.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "Con el riesgo país otra vez en alza, el dólar volvió a recalentarse y el blue llegó a $1.700",
-          "link": "https://www.clarin.com/economia/riesgo-pais-vez-alza-dolar-volvio-recalentarse-blue-llego-1700_0_ctAjW4aBw4.html",
-          "resumen": "La divisa informal trepó en una jornada donde el Banco Central evitó intervenir. El indicador de JP Morgan avanzó a 973 puntos tras otra caída de los bonos. Las acciones locales en Wall Street rebotaron hasta 4,6%.",
+          "titulo": "El FMI aprobó un nuevo desembolso para la Argentina: elogió la marcha \"sólida\" del plan e insistió con acumular más reservas",
+          "link": "https://www.clarin.com/economia/fmi-aprobo-nuevo-desembolso-argentina-elogio-marcha-solida-plan_0_iv6r17jygl.html",
+          "resumen": "El organismo dio luz verde para girar US$ 900 millones. El giro irá a reforzar las reservas del Banco Central. Calificó de \"sólido\" el desempeño del programa. Sin embargo pidió que Argentina vuelva a los mercados, acumule más reservas y…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Advierten que en un municipio bonaerense hay un solo patrullero operativo para vigilar 475.000 hectáreas",
-          "link": "https://www.lanacion.com.ar/economia/campo/advierten-que-en-un-municipio-bonaerense-hay-un-solo-patrullero-operativo-para-vigilar-475000-nid14122026/",
-          "resumen": "Productores del partido bonaerense de Lincoln preparan una carta que presentarán al Ministerio de Seguridad provincial ante reiterados hechos delictivos; pedirán seis móviles adicionales, 50 efectivos policiales y cámaras de vigilancia en…",
+          "titulo": "El FMI advirtió que la debilidad económica podría presionar al dólar en 2027 y detalló el plan de intervención oficial",
+          "link": "https://www.lanacion.com.ar/economia/el-fmi-advirtio-que-la-debilidad-economica-podria-presionar-al-dolar-en-2027-y-detallo-el-plan-de-nid15122026/",
+          "resumen": "El organismo detalló el programa de contingencia acordado con el Gobierno; los representantes argentinos pidieron no “correr el arco” ante un eventual cambio de foco de la acumulación de reservas al crecimiento económico",
           "fuente": "La Nación"
         }
       ]
@@ -77,34 +77,34 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Delcy Rodríguez anunció \"el indulto más grande de la historia\" de Venezuela y liberará 1.000 presos políticos",
-          "link": "https://www.clarin.com/mundo/delcy-rodriguez-anuncio-indulto-grande-historia-venezuela-liberara-1000-presos-politicos_0_DwBUrCphU8.html",
-          "resumen": "La presidenta encargada de Venezuela firmó un decreto para dejar en libertad personas procesadas por su \"vinculación con conflictos políticos\". Organizaciones de derechos humanos informaron que ya se registraron las primeras liberaciones.…",
+          "titulo": "Zelenski, dispuesto a renunciar si Putin termina la guerra en Ucrania: \"Si el precio soy yo, estoy listo\"",
+          "link": "https://www.clarin.com/mundo/zelenski-dispuesto-renunciar-putin-termina-guerra-ucrania-precio-listo_0_yrLyURdsOz.html",
+          "resumen": "El presidente ucraniano sostuvo que tampoco se presentaría a elecciones si el líder ruso frena la guerra. Vladimir Putin sostiene que el gobierno de Ucrania actual es ilegítimo.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Donald Trump y Xi Jinping escucharon “Por una cabeza” de Carlos Gardel en la cena del G20 en Mar-a-Lago",
-          "link": "https://www.lanacion.com.ar/el-mundo/donald-trump-y-xi-jinping-escucharon-por-una-cabeza-de-carlos-gardel-en-la-cena-del-g20-en-mar-a-nid15122026/",
-          "resumen": "Los presidentes de Estados Unidos y China ingresaron a la recepción y se detuvieron a escuchar uno de los tangos más emblemáticos del país durante su ingreso al ágape con Milei como testigo",
+          "titulo": "Encontraron el cuerpo sin vida de Mathias Hoffman, un turista francés que llevaba 9 días desaparecido en los Andes de Perú",
+          "link": "https://www.lanacion.com.ar/el-mundo/encontraron-el-cuerpo-sin-vida-de-mathias-hoffman-un-turista-frances-que-llevaba-9-dias-desaparecido-nid16122026/",
+          "resumen": "El joven de 22 años había desaparecido durante una excursión en la Cordillera Blanca; sus restos fueron hallados en las inmediaciones de la laguna 513",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Cumbre del G20 en Miami: Vladimir Putin negó haber invadido Ucrania y los líderes europeos le exigieron frenar la guerra",
-          "link": "https://www.clarin.com/mundo/cumbre-g20-miami-vladimir-putin-nego-invadido-ucrania-lideres-europeos-exigieron-frenar-guerra_0_TRUy9Gafxc.html",
-          "resumen": "El Reino Unido reclamó el fin de las hostilidades y anunció sanciones contra una unidad de inteligencia rusa acusada de atacar su red energética. En paralelo, Volodimir Zelenski advirtió que Moscú es el único responsable de la guerra y…",
+          "titulo": "Donald Trump afirmó que Estados Unidos puede apoyar medidas de control de la IA si China lo hace",
+          "link": "https://www.clarin.com/mundo/donald-trump-afirmo-estados-unidos-puede-apoyar-medidas-control-ia-china-hace_0_o2uCD57dO4.html",
+          "resumen": "El mandatario condicionó el respaldo a límites sobre la inteligencia artificial al accionar de Beijing. Las declaraciones ocurrieron al finalizar la cumbre del G20, previo a su reunión con Xi Jinping.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Uno por uno, los 35 presidentes y primeros ministros que se sacaron la foto de familia del G20 y qué lugares ocuparon",
-          "link": "https://www.clarin.com/mundo/35-presidentes-primeros-ministros-sacaron-foto-familia-lugares-ocuparon_0_kOYhEfleLV.html",
-          "resumen": "El argentino quedó en un lugar privilegiado: segunda fila, en el centro, justo detrás de Donald Trump. Los líderes que rodearon al libertario y el presidente que no fue invitado.",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "Delcy Rodríguez firmó un decreto para indultar a más de 1000 presos políticos: “Reconciliación nacional”",
-          "link": "https://www.lanacion.com.ar/el-mundo/delcy-rodriguez-firmo-un-decreto-para-indultar-a-mas-de-1000-presos-politicos-reconciliacion-nid14122026/",
-          "resumen": "La presidenta interina de Venezuela anunció la medida este lunes; muchos de los amnistiados participaron en protestas lideradas por la oposición durante las últimas décadas y fueron detenidos por el régimen chavista",
+          "titulo": "El tenso cruce entre Alemania y Rusia por la guerra en Ucrania que sacudió al G20",
+          "link": "https://www.lanacion.com.ar/el-mundo/el-tenso-cruce-entre-alemania-y-rusia-por-la-guerra-en-ucrania-que-sacudio-al-g20-nid15122026/",
+          "resumen": "Lavrov prometió enviarle a Merz pruebas del supuesto nazismo del gobierno de Zelensky, mientras Moscú ironizó sobre su aislamiento internacional con fotos del canciller junto a la cúpula de Trump",
           "fuente": "La Nación"
+        },
+        {
+          "titulo": "En fosas comunes y con signos de violencia: los muertos en las cárceles de Nayib Bukele en El Salvador",
+          "link": "https://www.clarin.com/mundo/fosas-comunes-signos-violencia-muertos-carceles-nayib-bukele-salvador_0_W74srwvAnA.html",
+          "resumen": "Organizaciones de derechos humanos han denunciado crímenes de lesa humanidad en la furiosa guerra contra las pandillas lanzada por el presidente. Desaparecidos, presos sin condena y familiares que encuentran una verdad aterradora.",
+          "fuente": "Clarín"
         }
       ]
     },
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "El brutal accidente de Tiziano Gravier, el hijo de Valeria Mazza, mientras entrenaba en los Estados Unidos para Copa del Mundo de esquí",
-          "link": "https://www.clarin.com/deportes/brutal-accidente-tiziano-gravier-hijo-valeria-mazza-entrenaba-estados-unidos-copa-mundo-esqui_0_r06Jlle5kV.html",
-          "resumen": "El esquiador argentino sufrió dos lesiones en la pierna izquierda y deberá interrumpir su participación en el circuito internacional. Compartió el video de la caída y contó cómo se encuentra.",
+          "titulo": "Riquelme le respondió a River por el debate de los títulos y apuntó a la Copa Libertadores 2027: \"Es un sueño volver a ganarla\"",
+          "link": "https://www.clarin.com/deportes/riquelme-respondio-river-debate-titulos-apunto-copa-libertadores-2027-sueno-volver-ganarla_0_Alo0egKwtg.html",
+          "resumen": "El presidente bostero valoró las tres coronas conseguidas a lo largo de la temporada y destacó la entrega del plantel tras disputar 33 partidos en el semestre. Además, evitó polemizar con las declaraciones de Stefano Di Carlo y agradeció…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Stefano Di Carlo, presidente de River: “El torneo argentino es el más importante después de la Copa Libertadores”",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/stefano-di-carlo-presidente-de-river-el-torneo-argentino-es-el-mas-importante-despues-de-la-copa-nid15122026/",
-          "resumen": "El dirigente del Millonario hizo un balance de la temporada tras la consagración ante Rosario Central; defendió la continuidad de Leonardo Ponzio y explicó qué pasó con Ángel Di María, que le negó el saludo",
+          "titulo": "“¿Acaso se volvieron locos?”. Una misión imposible: nueve periodistas extranjeros quisieron entender el fútbol argentino",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/acaso-se-volvieron-locos-una-mision-imposible-nueve-periodistas-extranjeros-quisieron-entender-el-nid16122026/",
+          "resumen": "LA NACION se dio una vuelta por el mundo para conocer qué opinaban periodistas de distintos puntos cardinales sobre formatos y procedimientos del torneo argentino.",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Campaz les ofreció disculpas a los hinchas de Rosario Central",
-          "link": "https://www.ole.com.ar/rosario-central/campaz-penal-disculpas-rosariocentral-river_0_8gZ2LQHk2w.html",
-          "resumen": "El Cafetero pidió perdón por el penal que le atajó Santiago Beltrán en la definición en la final del torneo Clausura.",
+          "titulo": "Mundial 2030: España pierde terreno, suma dudas con sus estadios y Marruecos gana margen",
+          "link": "https://www.ole.com.ar/mundial/mundial2030-dudas-espana-estadios-marruecos-final_0_uUpkvq7rtg.html",
+          "resumen": "La candidatura española atraviesa un momento de incertidumbre por las bajas de varias sedes y los problemas de financiación. Del otro lado, Marruecos amplía sus alternativas y busca fortalecer su posición de cara a la organización del…",
           "fuente": "Olé"
         },
         {
-          "titulo": "Se rompe un mito: Thiago Almada compartió una vieja foto con una camiseta que demuestra de qué club era hincha de niño",
-          "link": "https://www.clarin.com/deportes/rompe-viejo-mito-thiago-almada-compartio-vieja-foto-camiseta-demuestra-hincha-nino_0_5Zyh0hLvnt.html",
-          "resumen": "El campeón del mundo en Qatar pateó el penal clave en la consagración del Torneo Clausura en el Estadio Único. Y, si bien hace un tiempo se habló de una supuesta simpatía con Boca, ahora publicó una foto donde revela de qué cuadro era en…",
+          "titulo": "AFA confirmó la lista de árbitros internacionales para 2027: dos cambios por edad y la lupa sobre el sistema de premios y castigos",
+          "link": "https://www.clarin.com/deportes/afa-confirmo-lista-arbitros-internacionales-2027-cambios-edad-lupa-sistema-premios-castigos_0_GSRWwdNy5u.html",
+          "resumen": "La Dirección Nacional de Arbitraje está a cargo de Federico Beligoy, en la mira por las designaciones y causas judiciales por enriquecimiento ilícito. Mirá todas las designaciones, tanto de aquellos que actúan en cancha como en el VAR.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "La Conmebol publicó el ranking con los mejores 30 equipos de la Libertadores: en qué lugar quedaron Boca y River",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/la-conmebol-publico-el-ranking-con-los-mejores-30-equipos-de-la-libertadores-en-que-lugar-quedaron-nid15122026/",
-          "resumen": "El ente que regula el fútbol sudamericano dio a conocer la lista actualizada con los clubes mejor posicionados a nivel continental",
+          "titulo": "Ferrari: el detrás de escena y el papel de Lewis Hamilton en la renuncia del jefe Fred Vasseur",
+          "link": "https://www.lanacion.com.ar/deportes/polo/ferrari-el-detras-de-escena-y-el-papel-de-lewis-hamilton-en-la-renuncia-del-jefe-fred-vasseur-nid15122026/",
+          "resumen": "Los sucesivos roces entre el inglés y Charles Leclerc y el manejo de la situación por el francés enfrentaron al heptacampeón con su mentor",
           "fuente": "La Nación"
         }
       ]

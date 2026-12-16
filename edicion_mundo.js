@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "15 de diciembre de 2026",
-    "generada": "07:09",
+    "fecha": "16 de diciembre de 2026",
+    "generada": "04:34",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
-            "link": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
-            "resumen": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave.",
+            "titulo": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
+            "link": "https://www.bbc.com/mundo/articles/cmlye0d48d78o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Los homicidios, el reclutamiento, la violencia sexual, el desplazamiento y el miedo se han intensificado en Latinoamérica con devastadoras consecuencias para la infancia.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "El director de la fábrica que explotó en Serbia denunció la falta de espacio para almacenar explosivos",
-            "link": "https://elpais.com/internacional/2026-12-15/el-director-de-la-fabrica-que-exploto-en-serbia-denuncio-la-falta-de-espacio-para-almacenar-explosivos.html",
-            "resumen": "Expertos militares aseguran que la producción de sustancias bélicas continuó a pesar de que la exportación estaba paralizada por presiones de Rusia. La instalación era estratégica para el suministro de munición a Ucrania",
+            "titulo": "La extrema derecha alemana creará una oficina para la remigración en Sajonia-Anhalt",
+            "link": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
+            "resumen": "La oposición avisa que la pérdida de población extranjera lastrará la economía y los ingresos del ‘land’",
             "fuente": "El País"
           },
           {
-            "titulo": "ONU alerta: ataques rusos contra civiles en Ucrania alcanzan su nivel más letal desde 2022",
-            "link": "https://www.france24.com/es/video/20261215-onu-alerta-ataques-rusos-contra-civiles-en-ucrania-alcanzan-su-nivel-m%C3%A1s-letal-desde-2022",
-            "resumen": "La ONU alerta sobre el creciente impacto de los ataques rusos contra la población civil en Ucrania. Entre junio y noviembre, más de 2.000 civiles murieron y miles resultaron heridos, según el organismo. Los bombardeos contra viviendas,…",
+            "titulo": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
+            "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina",
+            "resumen": "No tiene que dispararse una sola bala. O tal vez sí, como las que acabaron con las vidas de Miguel Uribe Turbay en Colombia y Fernando Villavicencio en Ecuador. El concepto de hostilidad ha evolucionado en los últimos años en América…",
             "fuente": "France 24"
           },
           {
-            "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-            "link": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-            "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
+            "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
+            "link": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+            "resumen": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Marruecos desplegará militares en Gaza en respuesta al apoyo de EE UU e Israel",
-            "link": "https://elpais.com/internacional/2026-12-15/marruecos-desplegara-militares-en-gaza-en-respuesta-al-apoyo-de-ee-uu-e-israel.html",
-            "resumen": "Rabat se ha comprometido a enviar a partir de enero un contingente y un hospital de campaña a la fuerza multinacional lanzada por Trump con el fin de desarmar la Franja",
+            "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
+            "link": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
+            "resumen": "La presidenta encargada ha definido la medida de gracia como la “más grande de la historia” del país sudamericano",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "El sindicato de Vox reúne solo el 0,09% de la representación sindical seis años después de su fundación",
-            "link": "https://elpais.com/economia/2026-12-15/el-sindicato-de-vox-reune-solo-el-009-de-la-representacion-sindical-seis-anos-despues-de-su-fundacion.html",
-            "resumen": "El partido de ultraderecha refuerza sus mensajes obreristas y logra respaldo electoral en amplias capas de la clase trabajadora, pero su brazo sindical no prospera en las empresas",
+            "titulo": "El cibercrimen se convierte en la principal amenaza de la banca: “Estamos viviendo unos meses frenéticos”",
+            "link": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html",
+            "resumen": "Los reguladores incitan a las entidades a tomar medidas para evitar un gran crac por el lado tecnológico",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Indra prepara la batalla del espacio europeo frente a Elon Musk para dar telefonía por satélite",
-            "link": "https://cincodias.elpais.com/companias/2026-12-15/indra-prepara-la-batalla-del-espacio-europeo-frente-a-elon-musk-para-dar-telefonia-por-satelite.html",
-            "resumen": "Hispasat negocia con la Comisión Europea y teje alianzas industriales para disputar a Starlink el mercado de la telefonía satelital directa al móvil, en un proyecto estratégico que movilizará una inversión de varios miles de millones de…",
+            "titulo": "Impecable pero conservador: los diseñadores españoles evalúan los nuevos billetes del euro",
+            "link": "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html",
+            "resumen": "Los estudios finalistas creen que se ha perdido la oportunidad de apostar por algo más innovador que pusiera en valor la cultura europea, aunque entienden la decisión",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Polarbox, la empresa de Lepe que hizo de una nevera ‘vintage’ un éxito mundial",
-            "link": "https://elpais.com/economia/negocios/2026-12-15/polarbox-la-empresa-de-lepe-que-hizo-de-una-nevera-vintage-un-exito-mundial.html",
-            "resumen": "La firma fabrica en Huelva refrigeradores coloridos que vende en más de 70 países y con los que prevé alcanzar una facturación de nueve millones de euros",
+            "titulo": "En abril de 2028 acaba mi contrato de alquiler, por lo que he pedido la prórroga extraordinaria de dos años. ¿Puedo solicitar después la de tres años?",
+            "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-16/en-abril-de-2028-acaba-mi-contrato-de-alquiler-por-lo-que-he-pedido-la-prorroga-extraordinaria-de-dos-anos-puedo-solicitar-despues-la-de-tres-anos.html",
+            "resumen": "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas",
             "fuente": "El País"
           }
         ]
@@ -78,9 +78,21 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "El desarrollo de embriones de ratón fuera del útero hasta la mitad de la gestación abre la posibilidad de hacerlo en humanos",
-            "link": "https://elpais.com/ciencia/2026-12-14/el-desarrollo-de-embriones-de-raton-fuera-del-utero-hasta-la-mitad-de-la-gestacion-abre-la-posibilidad-de-hacerlo-en-humanos.html",
-            "resumen": "Los métodos reproducen en el laboratorio hasta nueve días y medio de desarrollo embrionario, cuando el corazón ya late y la sangre circula",
+            "titulo": "Europa da el primer paso para tener su propia nave espacial tripulada",
+            "link": "https://elpais.com/ciencia/2026-12-15/europa-da-el-primer-paso-para-tener-su-propia-nave-espacial-tripulada.html",
+            "resumen": "Los 23 países de la Agencia Espacial Europea acuerdan un proyecto para ganar independencia frente a Estados Unidos",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
+            "link": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
+            "resumen": "Los agentes de IA pueden navegar por Internet, organizar documentos, rellenar formularios y manejar aplicaciones. He probado dos alternativas, una gratuita y otra de pago, para descubrir hasta dónde pueden llegar y qué tareas merece la…",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "El Colegio de Médicos de Madrid desobedece la orden de la ministra de Ciencia de dejar sitio en su sede para el futuro Museo Cajal",
+            "link": "https://elpais.com/ciencia/2026-12-15/el-colegio-de-medicos-de-madrid-desobedece-la-orden-de-la-ministra-de-ciencia-de-dejar-sitio-en-su-sede-para-el-futuro-museo-cajal.html",
+            "resumen": "La familia del ganador del Nobel de Medicina urge a las autoridades a que desatasquen la situación: “¡Ni pleitos, ni bloqueos, ni más demoras!”",
             "fuente": "El País"
           },
           {
@@ -90,21 +102,9 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "Colette Delawalla, la científica que lidera el juicio político contra Kennedy: “Aconsejo a los científicos en España que digan no al fascismo”",
-            "link": "https://elpais.com/ciencia/2026-12-13/colette-delawalla-la-cientifica-que-lidera-el-juicio-politico-contra-kennedy-aconsejo-a-los-cientificos-en-espana-que-digan-no-al-fascismo.html",
-            "resumen": "La psicóloga aparcó su carrera académica para organizar las protestas contra los recortes en ciencia del Gobierno de Trump",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
-            "link": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
-            "resumen": "Una investigación en la que ha participado EL PAÍS revela las repercusiones climáticas de los planes de la UE para acelerar la construcción de estas infraestructuras clave para la IA",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "El hombre que abrió el sepulcro de Cristóbal Colón: ni un dato publicado en 23 años y acusaciones de vender humo",
-            "link": "https://elpais.com/ciencia/2026-12-12/el-hombre-que-oculta-el-supuesto-adn-de-cristobal-colon-desde-hace-23-anos.html",
-            "resumen": "El científico José Antonio Lorente, que extrajo el supuesto ADN del navegante en 2003 y sugiere que era valenciano, sigue retrasando la publicación de sus análisis",
+            "titulo": "Las nubes tropicales salen cada vez más de noche y eso no es bueno para el planeta",
+            "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/las-nubes-tropicales-salen-cada-vez-mas-de-noche-y-eso-no-es-bueno-para-el-planeta.html",
+            "resumen": "La radiación solar aumenta durante el día y la superficie no puede disipar el calor por la nubosidad nocturna",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Otro pelotazo comercial del FC Barcelona",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004263164/pelotazo-comercial-fc-barcelona.html",
-            "resumen": "El FC Barcelona y Gatorade , que pertenece a la multinacional PepsiCo , han llegado a un acuerdo para que la marca de bebidas isotónicas vuelva a ser ‘partner’ oficial del club azulgrana hasta el 30 de junio de 2030. El acuerdo entrará en…",
+            "titulo": "El Barça noquea a cabezazos a un orgulloso Zaragoza",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263541/zaragoza-barca.html",
+            "resumen": "Tres goles de cabeza de Gabriel Jesus (2) y Karim Adeyemi después de tres asistencias maravillosas de Joao Cancelo le bastaron al Barça en Zaragoza (0-3) para clasificarse para los octavos de final de la Copa del Rey. Pese al entusiasmo…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "El Barça cambia de torneo pero no de exigencia",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263089/barca-cambia-torneo-no-exigencia.html",
-            "resumen": "La grandeza de este Barça de Hansi Flick se explica a partir de su irrompible consistencia. Puede cambiar el torneo, sufrir la súbita baja de sus esenciales figuras, caso de Lamine 0.o Pedri, verse alterado por un inquietante alud de…",
+            "titulo": "La niebla, protagonista en la previa del Zaragoza - Barça",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263516/niebla-protagonista-previa-zaragoza-barca.html",
+            "resumen": "Zaragoza se prepara para vivir una noche especial con la visita del FC Barcelona . El Ibercaja Estadio será escenario de uno de los encuentros más atractivos de los dieciseisavos de final de la Copa del Rey , aunque la meteorología…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,16 +147,16 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 15, 2026",
-    "generada": "07:09",
+    "fecha": "December 16, 2026",
+    "generada": "04:34",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-            "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-            "resumen": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+            "titulo": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+            "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+            "resumen": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
             "fuente": "BBC"
           },
           {
@@ -166,21 +166,21 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
-            "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-            "resumen": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+            "titulo": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
+            "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+            "resumen": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "US signs trade deals with Vietnam and India at G20",
-            "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+            "titulo": "G20 exposes rifts between Trump and allies on Russia",
+            "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+            "resumen": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
             "fuente": "BBC"
           },
           {
             "titulo": "Morocco appoints first ambassador to Israel to deepen ties",
             "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-            "resumen": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday,…",
+            "resumen": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said,…",
             "fuente": "The Guardian"
           }
         ]
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "UK electric vehicle sales target to be cut by government",
-            "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-            "resumen": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+            "titulo": "Tesco plans grocery deliveries by drone",
+            "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+            "resumen": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
             "fuente": "BBC"
           },
           {
-            "titulo": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-            "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-            "resumen": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House…",
+            "titulo": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
+            "link": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+            "resumen": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction Away from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence by Xi Jinping that…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
-            "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
-            "resumen": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+            "titulo": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
+            "link": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+            "resumen": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Billionaire Warren Buffett leaves millions for longtime employees",
-            "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+            "titulo": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+            "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
-            "link": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
-            "resumen": "‘Common Ground’ series, pairing Democrats and Republicans, has become important franchise for NBC After more than three years as moderator of television’s longest-running show, NBC’s Meet the Press, Kristen Welker has developed a…",
+            "titulo": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+            "link": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+            "resumen": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next month After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates –…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,9 +224,9 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-            "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+            "titulo": "Europe votes to develop independent astronaut programme",
+            "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+            "resumen": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
             "fuente": "BBC"
           },
           {
@@ -236,21 +236,21 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "New Species of Shrew Discovered in Colorado",
-            "link": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
-            "resumen": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+            "titulo": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
+            "link": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+            "resumen": "A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "New environment minister appointed to tackle climate change challenge",
-            "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+            "titulo": "Ursid meteor shower to light up the night sky this week",
+            "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+            "resumen": "How, when and where can I best view the Ursid meteor shower?",
             "fuente": "BBC"
           },
           {
-            "titulo": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
-            "link": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
-            "resumen": "The brilliance of the ‘morning star’ means it will soon be visible even from the middle of a town Up before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The…",
+            "titulo": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
+            "link": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+            "resumen": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
+            "titulo": "Cherki's perfect response serves as reminder of magical talent",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+            "resumen": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Lions’ Clark suspended after punching opponent and returning to field following ejection",
-            "link": "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection",
-            "resumen": "Safety got into brawl with Titans’ JC Latham 31-year-old will miss NFC North clash with Vikings Detroit Lions safety Chuck Clark has been suspended for one game without pay after being ejected against Tennessee on Sunday for punching…",
+            "titulo": "US House passes college sports bill capping international athletes at 20%",
+            "link": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports",
+            "resumen": "Revised bill clears House by 218-205 vote on Tuesday Roster limits could have major impact on college hockey Senate faces tight deadline to approve amended bill The US House ⁠of Representatives passed a revised version of a college sports…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "The teen sprinter whose unusual style went viral",
-            "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.",
+            "titulo": "Teenager Self becomes second-youngest main-draw winner",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Indiana Fever fire Stephanie White as team overhaul after tumultuous season",
-            "link": "https://www.theguardian.com/sport/2026/dec/14/indiana-fever-fire-stephanie-white-after-tumultuous-season",
-            "resumen": "Team lost in first-round of playoffs Fever were also subject of off-court drama The Indiana Fever have fired coach Stephanie White, wiping the slate clean after failing to advance in this year’s WNBA playoffs. New general manager Becky…",
+            "titulo": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
+            "link": "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
+            "resumen": "The organization overseeing the US lower divisions has lost five clubs this offseason, prompting deep internal concerns Tommy McCabe knows what it’s like to live the life of a journeyman in American soccer. Over the course of an…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+            "titulo": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+            "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+            "resumen": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
             "fuente": "BBC"
           }
         ]
