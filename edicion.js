@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "16 de diciembre de 2026",
-  "generada": "19:42",
+  "fecha": "17 de diciembre de 2026",
+  "generada": "16:08",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Corrupción en el PAMI: fracasó en Diputados el intento por crear una comisión investigadora",
-          "link": "https://www.clarin.com/politica/diputados-fracaso-intento-crear-comision-investigadora-corrupcion-pami_0_MmawRyQtrT.html",
-          "resumen": "Fue a partir de un pedido del diputado Esteban Paulón. Acusó al gobierno de Javier Milei de \"hacer caja\" con la obra social de los jubilados.",
+          "titulo": "Con las PASO caídas, qué opciones tienen el peronismo y el resto de los partidos para elegir a sus candidatos",
+          "link": "https://www.clarin.com/politica/paso-caidas-opciones-peronismo-resto-partidos-elegir-candidatos_0_M0zycl8L1U.html",
+          "resumen": "Cada agrupación debe recurrir a su estatuto o carta orgánica. Cuáles son los principales problemas.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas de Milei",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
+          "titulo": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
           "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Diputados, en vivo: con cruces por Ficha Limpia y la Boleta Única, avanza el debate para suspender las PASO",
-          "link": "https://www.infobae.com/politica/2026/12/16/diputados-en-vivo-ultimas-noticias-sobre-la-suspension-de-las-paso-la-ley-malvinas-y-la-de-biocombustibles/",
-          "resumen": "Se espera una sesión de 18 horas. En la previa, Cristian Ritondo advirtió que los votos para aprobar la reforma política “están finitos”",
-          "fuente": "Infobae"
-        },
-        {
-          "titulo": "Otro giro del Gobierno: Sandra Pettovello recibe por primera vez en tres años a la conducción de la CGT",
-          "link": "https://www.clarin.com/politica/giro-gobierno-sandra-pettovello-recibe-primera-vez-anos-conduccion-cgt_0_IY6iIFRQ6P.html",
-          "resumen": "La ministra convocó a los sindicalistas a una reunión el 29 de diciembre. \"Es un gesto de pragmatismo\", dicen los gremios. Será ocho días después del paro de cuatro horas anunciado por la central obrera, que suma avales y rechazos.",
+          "titulo": "El Gobierno busca reemplazar a varios embajadores con empresarios y dirigentes de confianza",
+          "link": "https://www.clarin.com/politica/gobierno-busca-reemplazar-varios-embajadores-empresarios-dirigentes-confianza_0_iDfs9yLT4O.html",
+          "resumen": "Desde hace tiempo quieren cambiar por propios las jefaturas de varias embajadas. El caso de la embajada en Chile.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Causa Andis: la Cámara de Casación confirmó los procesamientos de Calvete y su hija, la funcionaria que hallaron con US$700.000",
-          "link": "https://www.lanacion.com.ar/politica/causa-andis-la-camara-de-casacion-confirmo-los-procesamientos-de-calvete-y-su-hija-la-funcionaria-nid16122026/",
-          "resumen": "El fallo se dio en la causa que investiga una supuesta asociación ilícita en la disuelta Agencia Nacional de Discapacidad a través de un esquema de cartelización, sobreprecios y sobornos",
+          "titulo": "Victoria Villarruel viajó a Córdoba y se mostró con la vicegobernadora",
+          "link": "https://www.lanacion.com.ar/politica/victoria-villarruel-viajo-a-cordoba-y-se-mostro-con-la-vicegobernadora-nid17122026/",
+          "resumen": "Habló de “federalismo”, visitó una empresa y participó de un encuentro sobre desarrollo",
           "fuente": "La Nación"
+        },
+        {
+          "titulo": "El intendente de Gualeguaychú multó a las Madres de Plaza de Mayo por repintar los pañuelos blancos",
+          "link": "https://www.infobae.com/politica/2026/12/17/el-intendente-de-gualeguaychu-multo-a-las-madres-de-plaza-de-mayo-por-repintar-los-panuelos-blancos/",
+          "resumen": "La sanción se impuso pese a que la actividad había sido declarada de interés por el Concejo Deliberante y es algo que se realiza todos los años. La organización de derechos humanos alertó por el clima de violencia que estas acciones incitan",
+          "fuente": "Infobae"
         }
       ]
     },
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "\"Resultado negativo\": se cayeron las negociaciones para reactivar dos plantas de Lácteos Verónica que están paralizadas hace casi un año",
-          "link": "https://www.clarin.com/rural/resultado-negativo-cayeron-negociaciones-reactivar-plantas-lacteos-veronica-paralizadas-hace-ano_0_XrmYaI7Oaj.html",
-          "resumen": "Molfino Hnos, que había presentado una propuesta para celebrar contratos a fasón en las plantas de Lehmann y Clason, ambas en Santa Fe, y una eventual compra de ambas, comunicó al juzgado que lleva a cabo el concurso que las negociaciones…",
+          "titulo": "Un fallo judicial en Mar del Plata ordenó actualizarle casi 50% los haberes a un jubilado",
+          "link": "https://www.clarin.com/economia/fallo-judicial-mar-plata-ordeno-actualizarle-50-haberes-jubilado_0_6gv99Gh6QH.html",
+          "resumen": "Es por actualizaciones insuficientes por movilidad jubilatoria desde el 2020. Fue un fallo de segunda instancia. En casos anteriores la Anses apeló ante la Corte Suprema.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 16 de diciembre",
-          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid16122026/",
-          "resumen": "La divisa operó a $1645 para la venta en el Banco Nación; en tanto; el dólar blue se ubicó en los $1700 para la misma operación; qué pasó con las reservas del Banco Central",
+          "titulo": "Biocombustibles: los cambios en los cortes, los cupos y el negocio que divide a la industria",
+          "link": "https://www.lanacion.com.ar/economia/campo/biocombustibles-los-cambios-en-los-cortes-los-cupos-y-el-negocio-que-divide-a-la-industria-nid17122026/",
+          "resumen": "El nuevo régimen tendrá una vigencia de 15 años, modificará el sistema de comercialización y habilitará el ingreso gradual de las grandes aceiteras al mercado interno del biodiésel; las diferencias entre las cámaras empresariales",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Recesión confirmada: el PBI cayó 1,6% en el tercer trimestre, con un nuevo desplome en la inversión",
-          "link": "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636",
-          "resumen": "La economía acumuló dos trimestres consecutivos en baja, tal como había adelantado el EMAE. De este modo, en los primeros nueve meses del año apenas creció 1% contra el mismo período de 2025.",
+          "titulo": "El precio del asado rompe una tendencia de casi 10 años: por qué no se esperan fuertes subas durante las fiestas",
+          "link": "https://www.ambito.com/economia/el-precio-del-asado-rompe-una-tendencia-casi-10-anos-que-no-se-esperan-fuertes-subas-las-fiestas-n6356881",
+          "resumen": "Un relevamiento de Ámbito sobre datos del INDEC muestra que el corte aumentó más que la inflación en todos los diciembres desde 2018. Sin embargo, este año se configura un escenario atípico.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "La CEPAL volvió a reducir el pronóstico de crecimiento de Argentina, que estaría entre los países de peor desempeño de la región",
-          "link": "https://www.clarin.com/economia/cepal-volvio-reducir-pronostico-crecimiento-argentina-paises-peor-desempeno-region_0_1Fho6Fy3Vf.html",
-          "resumen": "El organismo prevé una expansión del 1,2% en 2026, muy por debajo del 4,5% registrado en 2025. Ocuparía el puesto 25 de 33 países. En contraste con la región, subió la desocupación y cayó el salario.",
+          "titulo": "AySA cambia de manos y de nombre: pasará a llamarse Compañía Aguas del Plata",
+          "link": "https://www.clarin.com/economia/aysa-cambia-manos-nombre-hoy-llamara-compania-aguas-plata_0_OsOMSNtOQo.html",
+          "resumen": "Después de 20 años, el servicio público vuelve a manos privadas. El Estado exigirá inversiones por casi US$ 2.000 millones en 5 años y se espera un aumento de tarifas para financiar a los usuarios más vulnerables.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "“Tienen un agro envidiable”: el elogio a la Argentina de Ignacio Vago de Haedo, máximo ejecutivo de Vylor para el Cono Sur, que hará una fuerte apuesta",
-          "link": "https://www.lanacion.com.ar/economia/campo/ignacio-vago-de-haedo-presidente-de-vylor-cono-sur-es-un-tema-importante-el-respeto-a-la-propiedad-nid16122026/",
-          "resumen": "En una entrevista con LA NACION, el ejecutivo adelantó los planes de la compañía que heredó el negocio de semillas de Corteva, con nuevos desarrollos en maíz, soja y girasol; además, destacó el potencial productivo de la Argentina y…",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 17 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid17122026/",
+          "resumen": "La divisa cotiza a $1645 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1695 para la misma operación",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Tras más de 220 liberaciones, aseguran que quedan menos de 100 presos políticos en las cárceles de Venezuela",
-          "link": "https://www.clarin.com/mundo/220-liberaciones-aseguran-quedan-100-presos-politicos-carceles-venezuela_0_ckix35KGuS.html",
-          "resumen": "Así lo comunicó el Foro Penal, tras el indulto de la presidenta Delcy Rodríguez.",
+          "titulo": "La Corte Penal Internacional ordenó la detención de dos altos mandos de Venezuela por crímenes de lesa humanidad",
+          "link": "https://www.clarin.com/mundo/corte-penal-internacional-ordeno-detencion-altos-mandos-venezuela-crimenes-lesa-humanidad_0_9MIEJI2Kkv.html",
+          "resumen": "La resolución es contra Alexander Enrique Granko Arteaga e Iván Rafael Hernández Dala. Son acusados de encarcelamiento, tortura, otros actos inhumanos, violación, otras formas de violencia sexual y persecución. \"Ahora comienza el proceso…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Violento asalto a un empresario y su pareja influencer en Milán: los ataron y robaron más de un millón de euros",
-          "link": "https://www.lanacion.com.ar/el-mundo/violento-asalto-a-un-empresario-y-su-pareja-influencer-en-milan-los-ataron-y-robaron-mas-de-un-nid16122026/",
-          "resumen": "Una de las víctimas, la creadora de contenido María Sole Barbieri, contó que fueron cinco los hombres que se aparecieron en su casa; “Lo sabían todo”, aseguró",
+          "titulo": "Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará por un Senado",
+          "link": "https://www.lanacion.com.ar/el-mundo/burnham-anuncio-que-gran-bretana-eliminara-su-historica-camara-de-los-lores-y-la-reemplazara-por-un-nid17122026/",
+          "resumen": "El primer ministro laborista incluyó la medida en su plan a diez años, que busca que país sea “más justo, más seguro y más esperanzador”, según anunció",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Guerra antipandillas: revelan que El Salvador admitió ante EE.UU. que encarceló a decenas de miles de personas sin pruebas",
-          "link": "https://www.clarin.com/mundo/guerra-antipandillas-revelan-salvador-admitio-eeuu-encarcelo-decenas-miles-personas-pruebas_0_nXE7LYocp7.html",
-          "resumen": "Un cable diplomático de Estados Unidos reveló que la Fiscalía salvadoreña admitió su incapacidad para probar la vinculación de decenas de miles de arrestados con las maras. Según los documentos, la Policía Nacional Civil calculó que cerca…",
+          "titulo": "Palmeras junto al Palacio: Jardineros Reales transforman los parques de Londres para hacer frente al cambio climático",
+          "link": "https://www.clarin.com/new-york-times-international-weekly/palmeras-junto-palacio-jardineros-reales-transforman-parques-londres-hacer-frente-cambio-climatico_0_fKX2Smo8Jr.html",
+          "resumen": "Los veranos en la ciudad son ahora demasiado calurosos para que muchos macizos de flores tradicionales puedan sobrevivir. Para hacer frente a esta situación, los jardineros están introduciendo especies exóticas más resistentes.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Cuatro estados de EE.UU. demandan a los gigantes de la IA por su actividad “ultrapeligrosa” y exigen una supervisión independiente",
-          "link": "https://www.lanacion.com.ar/estados-unidos/cuatro-estados-eeuu-demandan-a-los-gigantes-de-la-ia-por-su-actividad-ultrapeligrosa-y-exigen-una-nid16122026/",
-          "resumen": "En medio de la ola de escepticismo, na ⁠coalición bipartidista de fiscales ⁠generales apuntaron a las principales compañías norteamericanas y chinas",
+          "titulo": "La Fiscalía Europea envió a la Policía a la sede de Vox en Madrid por un posible fraude con fondos de la UE",
+          "link": "https://www.lanacion.com.ar/el-mundo/la-fiscalia-europea-envio-a-la-policia-a-la-sede-de-vox-en-madrid-por-un-posible-fraude-con-fondos-nid17122026/",
+          "resumen": "Los agentes de la Unidad de Delincuencia Económica y Fiscal acudieron a las oficinas madrileñas; el organismo también pidió levantar la inmunidad parlamentaria del eurodiputado Jorge Buxadé",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Condenas al PP y sospechas de corrupción sobre Vox enturbian las negociaciones para formar gobierno en España",
-          "link": "https://www.clarin.com/mundo/condenas-pp-sospechas-corrupcion-vox-enturbian-negociaciones-formar-gobierno-espana_0_ZjGAFax1bq.html",
-          "resumen": "En medio de herméticas reuniones entre el Partido Popular y la formación de extrema derecha, una serie de acusaciones complican la transición. El titular del PP, Alberto Núñez Feijoo, trata de despegarse de las sentencias mientras se…",
+          "titulo": "Allanan las oficinas de Vox por sospechas de corrupción, en plenas negociaciones para formar gobierno en España",
+          "link": "https://www.clarin.com/mundo/allanan-oficinas-vox-sospechas-corrupcion-plenas-negociaciones-formar-gobierno-espana_0_iXLavb8hyV.html",
+          "resumen": "La Fiscalía europea registró el local en Madrid, en el marco de una investigación por supuesto fraude vinculado al presupuesto de la Unión Europea. El partido de extrema derecha español está negociando con el PP una posible alianza para…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "PSG vs Mamelodi Sundowns, EN VIVO: cómo va, resultado y minuto a minuto de la final de la Copa Intercontinental",
-          "link": "https://www.clarin.com/deportes/psg-vs-mamelodi-sundowns-vivo-va-resultado-minuto-minuto-final-copa-intercontinental_0_Zt9TGNg8Ne.html",
-          "resumen": "El encuentro decisivo se disputa en el estadio Áhmad bin Ali, de Qatar. Seguí la cobertura completa en Clarín.",
+          "titulo": "La despedida de Carlos Tevez transformó un hotel en Casa Apache: el epicentro de un festejo que terminará con el partido en la Bombonera",
+          "link": "https://www.clarin.com/deportes/despedida-carlos-tevez-transformo-hotel-casa-apache-epicentro-festejo-terminara-partido-bombonera_0_V1MwUrQBGb.html",
+          "resumen": "En la entrada hay dos mangas y cuelga un telón azul y oro; en el patio, un chaperío típico de la Boca con bodegón. El fin de semana los huéspedes serán exclusivamente familiares, invitados y quienes paguen la experiencia completa. En una…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Los nuevos handicaps de polo: Tomás Panelo alcanzó los 10 goles y Facundo Pieres bajó del máximo escalón",
-          "link": "https://www.lanacion.com.ar/deportes/polo/los-nuevos-handicaps-de-polo-tomas-panelo-alcanzo-los-10-goles-y-facundo-pieres-bajo-del-maximo-nid16122026/",
-          "resumen": "La dirigencia valorizó a los polistas para la temporada 2027",
+          "titulo": "River vs. Belgrano, por el Trofeo de Campeones 2026: día, horario, TV y cómo ver online",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/river-vs-belgrano-por-el-trofeo-de-campeones-2026-dia-horario-tv-y-como-ver-online-nid17122026/",
+          "resumen": "La definición está programada para este sábado a las 19.30 en el estadio Mario Alberto Kempes de Córdoba, con arbitraje de Nazareno Arasa",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Arosa vs. Atlético de Madrid, EN VIVO, por la Copa del Rey: ¡Cuti Romero titular!",
-          "link": "https://www.ole.com.ar/futbol-internacional/espana/arosa-vs-atletico-madrid-vivo-copa-rey-cuti-romero-titular_0_0WDYfk7zaM.html",
-          "resumen": "Musso y Giuliano Simeone también irán desde el arranque en el debut del Atlético de Madrid ante el Arosa. Seguilo en Olé.",
+          "titulo": "Benedetto y su sueño de retirarse en Boca: \"Me muero de ganas, no me importa la plata\"",
+          "link": "https://www.ole.com.ar/boca-juniors/boca-declaracion-dario-pipa-benedetto-delantero-sueno-retiro-carrera_0_UOI5Upbp5A.html",
+          "resumen": "Tras festejar en Barcelona de Guayaquil y dejar atrás una racha sin tantos, el ex 9 Xeneize busca colgar los botines en Brandsen 805 con seis títulos ganados en el club.",
           "fuente": "Olé"
         },
         {
-          "titulo": "River prende velas por Gonzalo Montiel y Ponzio piensa ratificar a los campeones del Clausura para la final contra Belgrano",
-          "link": "https://www.clarin.com/deportes/river-prende-velas-gonzalo-montiel-ponzio-piensa-ratificar-campeones-clausura-final-belgrano_0_Wo789xrnW0.html",
-          "resumen": "El lateral derecho padece una lesión muscular en el isquiotibial y trabaja de manera diferenciada de cara al duelo del sábado en Córdoba. El DT aguardará su evolución física hasta último momento, mientras Giovanni González se alista para…",
+          "titulo": "Riquelme defendió a su \"amigo\" Tapia con una ironía: “Si la AFA fuese bostera hubiésemos ganado 74 títulos”",
+          "link": "https://www.clarin.com/deportes/riquelme-defendio-amigo-tapia-ironia-afa-bostera-ganado-74-titulos_0_vfCMti0aBW.html",
+          "resumen": "El presidente de Boca reconoció su amistad con el titular de la AFA: \"Es mi amigo\". Cuestionó a quienes responsabilizan a los árbitros y a la dirigencia por los resultados deportivos y defendió al fútbol argentino. También se refirió a su…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Trofeo de Campeones 2026: cuándo es el partido entre River y Belgrano",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/trofeo-de-campeones-2026-cuando-es-el-partido-entre-river-y-belgrano-nid16122026/",
-          "resumen": "La final entre el Millonario y el Pirata se disputa en el estadio Mario Alberto Kempes de Córdoba, con arbitraje de Sebastián Zunino y televisación de ESPN Premium y TNT Sports",
+          "titulo": "Polémica por la burla de Cristiano Ronaldo a un empleado de seguridad por su físico: “Nunca esperé algo así de él”",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/polemica-por-la-burla-de-cristiano-ronaldo-a-un-empleado-de-seguridad-nunca-espere-algo-asi-de-el-nid17122026/",
+          "resumen": "El delantero del Al-Nassr fue captado por las cámaras del estadio haciendo comentarios sobre el físico de un trabajador",
           "fuente": "La Nación"
         }
       ]
