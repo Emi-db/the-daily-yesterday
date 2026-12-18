@@ -1,34 +1,34 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "17 de diciembre de 2026",
-    "generada": "16:08",
+    "fecha": "18 de diciembre de 2026",
+    "generada": "15:58",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "Cuánto se parece la estrategia de máxima presión de Trump sobre Cuba con la que aplicó en Venezuela (y qué puede ser diferente)",
-            "link": "https://www.bbc.com/mundo/articles/cqdr18rvx8veo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Washington repite ante La Habana varios pasos que dio antes de capturar al presidente venezolano Nicolás Maduro. ¿Lanzará también una operación militar en la isla?",
+            "titulo": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
+            "link": "https://www.bbc.com/mundo/articles/cve87rkp2yg6o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
-            "link": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
-            "resumen": "La Corte afirma que Alexander Granko Arteaga e Iván Hernández Dala formaron parte del plan del régimen chavista para “erradicar a la oposición”",
+            "titulo": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
+            "link": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+            "resumen": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
             "fuente": "El País"
           },
           {
-            "titulo": "Irlanda del Norte: la tensión entre católicos y protestantes vuelve a crecer",
-            "link": "https://www.france24.com/es/programas/en-foco/20261217-irlanda-del-norte-la-tensi%C3%B3n-entre-cat%C3%B3licos-y-protestantes-vuelve-a-crecer",
-            "resumen": "Pese al Acuerdo de Viernes Santo, firmado en 1998 entre nacionalistas irlandeses y unionistas, las tensiones persisten entre las comunidades católica y protestante en Belfast, capital de Irlanda del Norte. En los últimos meses se han…",
+            "titulo": "Informe desde Roma: al menos 15 migrantes mueren en naufragio frente a Lampedusa",
+            "link": "https://www.france24.com/es/video/20261218-informe-desde-roma-al-menos-15-migrantes-mueren-en-naufragio-frente-a-lampedusa",
+            "resumen": "Al menos 15 migrantes murieron este viernes tras el naufragio de una lancha neumática que se dirigía a las costas de la isla italiana de Lampedusa y chocó contra un acantilado, según informaron las autoridades italianas. La mayoría de las…",
             "fuente": "France 24"
           },
           {
-            "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
-            "link": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años.",
+            "titulo": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
+            "link": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
+            "resumen": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego.",
             "fuente": "BBC Mundo"
           },
           {
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
-            "link": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
-            "resumen": "Los equipos de transición de PSOE y PP se reunirán sin una decisión cerrada sobre la conveniencia de extender las ayudas fiscales para los transportistas",
+            "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría de las redes y más rigor en el mantenimiento",
+            "link": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
+            "resumen": "El Comité de Asesoramiento Técnico traslada 26 medidas prioritarias en la infraestructura, sistemas y procedimientos de circulación tras los siniestros de Adamuz, Gelida y Urda",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
-            "link": "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
-            "resumen": "La decisión se conoce después de que el presidente Xi Jinping advirtiera a Bruselas en contra de ir demasiado lejos para reducir dependencias en materiales críticos",
+            "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+            "link": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+            "resumen": "La entidad rebaja medio punto sus expectativas sobre subidas de precios pero mantiene el pronóstico para el PIB en un incremento del 2,2% el año próximo",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
-            "link": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
-            "resumen": "Lagarde, en su penúltima reunión, eleva los tipos de interés por tercera vez este año y deja en el aire posibles alzas en 2027 al aumentar las previsiones de inflación",
+            "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
+            "link": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
+            "resumen": "El Ejecutivo se inclina por extender este blindaje, que protege a las compañías estratégicas españolas de inversiones extranjeras, pero siguen en el aire las medidas para empresas que entraron en pérdidas durante la pandemia",
             "fuente": "El País"
           }
         ]
@@ -78,9 +78,15 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "Por qué queremos crear embriones humanos de 30 días en el laboratorio",
-            "link": "https://elpais.com/ciencia/2026-12-17/por-que-queremos-crear-embriones-humanos-de-30-dias-en-el-laboratorio.html",
-            "resumen": "El autor valora la extensión de los límites legales para investigar cuestiones fundamentales de la fertilidad",
+            "titulo": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+            "link": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+            "resumen": "La revista ‘Science’ elige como avance del año la irrupción de la inteligencia artificial en las matemáticas y destaca además un fármaco contra el cáncer de páncreas, implantes cerebrales que devuelven la voz o los primeros relojes…",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
+            "link": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
+            "resumen": "Un nuevo estudio invalida todas las explicaciones sobre cometas, supernovas o conjunciones planetarias vinculadas al relato bíblico de una señal en el cielo que guió a los Reyes Magos",
             "fuente": "El País"
           },
           {
@@ -90,21 +96,15 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
-            "titulo": "¿Caníbales o algo más? El misterio de los cazadores neandertales que arrancaban la carne y el cerebro de sus semejantes",
-            "link": "https://elpais.com/ciencia/2026-12-16/canibales-o-algo-mas-el-misterio-de-los-cazadores-neandertales-que-arrancaban-la-carne-y-el-cerebro-de-sus-semejantes.html",
-            "resumen": "Hallan en el sur de Francia una ‘carnicería’ prehistórica con decenas de huesos humanos procesados, pero los científicos dudan de que se los comieran",
+            "titulo": "Por qué queremos crear embriones humanos de 30 días en el laboratorio",
+            "link": "https://elpais.com/ciencia/2026-12-17/por-que-queremos-crear-embriones-humanos-de-30-dias-en-el-laboratorio.html",
+            "resumen": "El autor valora la extensión de los límites legales para investigar cuestiones fundamentales de la fertilidad",
             "fuente": "El País"
           },
           {
             "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
             "link": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
             "resumen": "La demanda judicial contra OpenAI, Anthropic, Google, Meta o SpaceX busca bloquear los modelos de inteligencia artificial de “alto riesgo”",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "El mapa más detallado del cerebro del ratón revela reglas geométricas ocultas en el órgano del pensamiento",
-            "link": "https://elpais.com/ciencia/2026-12-16/el-mapa-mas-detallado-del-cerebro-del-raton-revela-reglas-geometricas-ocultas-en-el-organo-del-pensamiento.html",
-            "resumen": "Una iniciativa milmillonaria ilumina los circuitos neuronales de un ser vivo con una profundidad sin precedentes",
             "fuente": "El País"
           }
         ]
@@ -113,33 +113,33 @@ const EDICION_MUNDO = {
         "nombre": "Deportes",
         "notas": [
           {
-            "titulo": "Un paso al frente",
-            "link": "https://www.marca.com/futbol/atletico/2026/12/10/paso-frente.html",
-            "resumen": "Simeone acabó contento con la actuación de Cardoso y Le Normand ante el PSV",
+            "titulo": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
+            "link": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html",
+            "resumen": "Joey Mawson, que fue absuelto de la acusación de violar a la enfermera de Michael Schumacher, en la apelación ha sido declarado culpable de agredirla sexualmente",
             "fuente": "Marca"
           },
           {
-            "titulo": "Buenas noticias para Flick con Pedri y Espart",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264167/buenas-noticias-flick-pedri-espart.html",
-            "resumen": "Buenas noticias para Hansi Flick antes del último partido del año, el de la Real Sociedad del próximo sábado . Y es que el entrenador azulgrana recuperará para ese encuentro a dos jugadores muy importantes para sus planes: Pedri y Xavi…",
+            "titulo": "Así quedan los octavos de la Copa, con un Sporting-Barça y un Europa-Real Madrid",
+            "link": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264546/asi-quedan-octavos-final-copa-rey-europa-barca-albacete-real-madrid.html",
+            "resumen": "Después de que ayer quedaran definidos ya los 16 equipos que se han clasificado para los octavos de final de la Copa del Rey , el sorteo de este viernes por la mañana en Las Rozas, sede de la RFEF en Madrid, ha dejado ya los…",
             "fuente": "Mundo Deportivo"
           },
           {
-            "titulo": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
-            "link": "https://www.marca.com/mundo-marca/2026/12/10/gonzalez-fuertes-desvela-soportaba-futbolistas-dime-quieras-bajame-brazos-video.html",
-            "resumen": "",
+            "titulo": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
+            "link": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html",
+            "resumen": "\"Entre las máquinas de cardio y las mancuernas, es Henry contra Henry. Su imponente físico es la mejor prueba de cuánto disfruta de este desafío\"",
             "fuente": "Marca"
           },
           {
-            "titulo": "Marc Márquez hará el saque de honor en el Barça-Real Sociedad",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264283/marc-marquez-hara-saque-honor-barca-real-sociedad.html",
-            "resumen": "La junta directiva presidida por Joan Laporta trató en su reunión ordinaria de este jueves, la última del año natural, los actos previstos con motivo del Barça-Real Sociedad de este sábado (21 h./Movistar LaLiga) con la novedad del saque…",
+            "titulo": "Flick avanza el alta de Pedri y Espart, no ve justa la roja a Cancelo y espera a Lamine en el derbi",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264610/flick-avanza-alta-pedri-espart-no-vio-justa-roja-cancelo-espera-lamine-derbi.html",
+            "resumen": "Hansi Flick avanzó en la previa del Barça-Real Sociedad (21.00 horas) el regreso de Pedri González y Xavi Espart . Aunque no recibirán el alta médica hasta este sábado al mediodía tras participar en los últimos entrenamientos, el técnico…",
             "fuente": "Mundo Deportivo"
           },
           {
-            "titulo": "El último jaleo del Chimy Ávila: un plantón, una peineta y una justificación",
-            "link": "https://www.marca.com/futbol/2026/12/10/ultimo-jaleo-chimy-avila-planton-peineta-justificacion.html",
-            "resumen": "Publicó dos polémicos 'post' tras saltarse el entrenamiento de Independiente... pero tenía permiso del club",
+            "titulo": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
+            "link": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html",
+            "resumen": "Así lo anuncia la Sociedad Histórica de Naufragios de los Grandes Lagos",
             "fuente": "Marca"
           }
         ]
@@ -147,40 +147,40 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 17, 2026",
-    "generada": "16:08",
+    "fecha": "December 18, 2026",
+    "generada": "15:58",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-            "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+            "titulo": "Ukraine strikes Russian bridge to Crimea, Russia says",
+            "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+            "resumen": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+            "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+            "resumen": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+            "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+            "resumen": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
+            "fuente": "N.Y. Times"
+          },
+          {
+            "titulo": "Justin Timberlake tells documentary he was abused as a toddler",
+            "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+            "resumen": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
             "fuente": "BBC"
           },
           {
             "titulo": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
             "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
             "resumen": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-            "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-            "resumen": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-            "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-            "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-            "resumen": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts…",
             "fuente": "The Guardian"
           }
         ]
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Interest rates held at 4% in knife-edge vote but February rise possible",
-            "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+            "titulo": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+            "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+            "resumen": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
             "fuente": "BBC"
           },
           {
-            "titulo": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-            "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-            "resumen": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users Business live – latest updates The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and…",
+            "titulo": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+            "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+            "resumen": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US Ever since the midterm elections, Lina Khan has been fielding calls from newly elected…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "European Central Bank Raises Rates for Third Time This Year",
-            "link": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-            "resumen": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+            "titulo": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
+            "link": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+            "resumen": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-            "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+            "titulo": "Huge demand for Grand Theft Auto VI drives up shop sales",
+            "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
-            "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-            "resumen": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius…",
+            "titulo": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+            "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+            "resumen": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,34 +224,34 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Why it matters that 2026 will become UK's warmest year on record",
-            "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-            "resumen": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
+            "titulo": "Eight people die as floods hit Tanzania's main city",
+            "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
             "fuente": "BBC"
           },
           {
-            "titulo": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
-            "link": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
-            "resumen": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these…",
+            "titulo": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years",
+            "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+            "resumen": "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals In winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-            "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-            "resumen": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
+            "titulo": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+            "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+            "resumen": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-            "link": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-            "resumen": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by…",
+            "titulo": "Ursid meteor shower to light up the night sky this week",
+            "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+            "resumen": "How, when and where can I best view the Ursid meteor shower?",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "Natural look or a trick for treats? Canine scientists scrutinise ‘puppy-dog eyes’",
+            "link": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
+            "resumen": "Researchers to investigate when the doleful expression first emerges and want to enlist pets and their owners to help It is a doleful, imploring look that can make dog owners melt. Now researchers are exploring just when canine companions…",
             "fuente": "The Guardian"
-          },
-          {
-            "titulo": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
-            "link": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
-            "resumen": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.",
-            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Nortje derails England's solid start to Fleming era",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-            "resumen": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+            "titulo": "Pochettino happy with Rashford talks over nightclub appearance",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
             "fuente": "BBC"
           },
           {
-            "titulo": "My son’s tennis recruitment showed me why US college sports need a cap on international players | Tim Joyce",
-            "link": "https://www.theguardian.com/sport/2026/dec/17/college-sports-international-athletes-roster-cap-tennis",
-            "resumen": "As the parent of a highly rated college tennis recruit, I’ve seen firsthand how broken the system is. Now Congress is finally doing something about it Late Tuesday night the US House of Representatives passed its version of the Protect…",
+            "titulo": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
+            "link": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins",
+            "resumen": "Buffalo and Chicago are among the seven teams who can secure their postseason berths if results go their way Several contenders can clinch their place in the playoffs this week. Buffalo, Jacksonville and Denver can secure their place in…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "McIlroy goes close to hole-in-one with putter",
-            "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+            "titulo": "The vulnerability of Liverpool's new cult hero",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+            "resumen": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
             "fuente": "BBC"
           },
           {
-            "titulo": "‘It was only a matter of time’: Seattle can finally believe in the SuperSonics again",
-            "link": "https://www.theguardian.com/sport/2026/dec/17/seattle-supersonics-nba-expansion-return-xavier-mcdaniel",
-            "resumen": "Nearly two decades after the SuperSonics were ripped away, Wednesday’s reports of NBA expansion brought Seattle a step closer to a future in green and gold For former NBA All-Star and Seattle SuperSonics legend Xavier McDaniel,…",
+            "titulo": "Brock Purdy and 49ers overpower Chargers in seventh straight win",
+            "link": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
+            "resumen": "San Francisco 49ers 31-21 Los Angeles Chargers MVP-favorite QB throws for three touchdowns Star wideout Evans exits with achilles injury Even two turnovers by MVP favorite Brock Purdy couldn’t derail the NFC West champion San Francisco…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Talksport apologises for Nicholas' suicide remark",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+            "titulo": "Ferrari fire head of track engineering Togninalli",
+            "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
             "fuente": "BBC"
           }
         ]
