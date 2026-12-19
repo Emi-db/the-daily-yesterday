@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "18 de diciembre de 2026",
-    "generada": "15:58",
+    "fecha": "19 de diciembre de 2026",
+    "generada": "15:14",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
-            "link": "https://www.bbc.com/mundo/articles/cve87rkp2yg6o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández.",
+            "titulo": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)",
+            "link": "https://www.bbc.com/mundo/articles/c6d0199jpnldo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Hema'ny Molina descubrió que el abuelo que hablaba con los árboles era un niño shelknam arrancado de su tierra, y dedicó décadas a demostrarle a Chile que su pueblo seguía vivo.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
-            "link": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
-            "resumen": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
+            "titulo": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+            "link": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+            "resumen": "La debacle para los conservadores en las elecciones de medio mandato pasa factura al presidente y pone fin a la sumisión del Congreso",
             "fuente": "El País"
           },
           {
-            "titulo": "Informe desde Roma: al menos 15 migrantes mueren en naufragio frente a Lampedusa",
-            "link": "https://www.france24.com/es/video/20261218-informe-desde-roma-al-menos-15-migrantes-mueren-en-naufragio-frente-a-lampedusa",
-            "resumen": "Al menos 15 migrantes murieron este viernes tras el naufragio de una lancha neumática que se dirigía a las costas de la isla italiana de Lampedusa y chocó contra un acantilado, según informaron las autoridades italianas. La mayoría de las…",
+            "titulo": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
+            "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-argentina-a-25-a%C3%B1os-del-corralito-la-desconfianza-bancaria-sigue-siendo-una-de-las-secuelas-de-la-crisis-de-2001",
+            "resumen": "La restricción de las extracciones bancarias impuesta el 1 de diciembre de 2001 dejó a miles de argentinos sin acceso a sus ahorros y marcó uno de los episodios más traumáticos de la historia económica reciente del país. Un cuarto de…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
-            "link": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
-            "resumen": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego.",
+            "titulo": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
+            "link": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
+            "resumen": "La posibilidad de que las máquinas desarrollen por sí solas otras cada vez más inteligentes plantea grandes oportunidades y riesgos para el futuro de la humanidad.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
-            "link": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
-            "resumen": "La Cámara de Representantes votará este jueves para intentar anular la decisión",
+            "titulo": "Se busca banco europeo para salvar a tribunal internacional en riesgo",
+            "link": "https://elpais.com/internacional/2026-12-19/se-busca-banco-europeo-para-salvar-a-tribunal-internacional-en-riesgo.html",
+            "resumen": "El TPI negocia contra el reloj en Europa para encontrar una entidad que le permita sortear la aplicación total de las sanciones de EE UU en abril",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría de las redes y más rigor en el mantenimiento",
-            "link": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
-            "resumen": "El Comité de Asesoramiento Técnico traslada 26 medidas prioritarias en la infraestructura, sistemas y procedimientos de circulación tras los siniestros de Adamuz, Gelida y Urda",
+            "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+            "link": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+            "resumen": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
-            "link": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-            "resumen": "La entidad rebaja medio punto sus expectativas sobre subidas de precios pero mantiene el pronóstico para el PIB en un incremento del 2,2% el año próximo",
+            "titulo": "La nueva congelación de la cuota de los autónomos aleja las mejoras en su pensión",
+            "link": "https://elpais.com/economia/2026-12-19/la-nueva-congelacion-de-la-cuota-de-los-autonomos-aleja-las-mejoras-en-su-pension.html",
+            "resumen": "El Gobierno renuncia a subir las tarifas ante la falta de apoyos para hacerlo, pese a que patronales, sindicatos y casi todas las fuerzas parlamentarias acordaron llegar a la cotización por ingresos reales en 2032",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
-            "link": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
-            "resumen": "El Ejecutivo se inclina por extender este blindaje, que protege a las compañías estratégicas españolas de inversiones extranjeras, pero siguen en el aire las medidas para empresas que entraron en pérdidas durante la pandemia",
+            "titulo": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
+            "link": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
+            "resumen": "La escalada de los precios obliga a retrasar divorcios y dificulta que el dinero obtenido con la venta de la casa familiar sea suficiente para vivir separados",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Así quedan los octavos de la Copa, con un Sporting-Barça y un Europa-Real Madrid",
-            "link": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264546/asi-quedan-octavos-final-copa-rey-europa-barca-albacete-real-madrid.html",
-            "resumen": "Después de que ayer quedaran definidos ya los 16 equipos que se han clasificado para los octavos de final de la Copa del Rey , el sorteo de este viernes por la mañana en Las Rozas, sede de la RFEF en Madrid, ha dejado ya los…",
+            "titulo": "Dos refuerzos para Flick para despedir el año",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264855/dos-refuerzos-flick-despedir-ano.html",
+            "resumen": "Hansi Flick no quiere sorpresas y, tras la victoria en Copa del Rey, el entrenador apunta a salir con todo para afrontar el último partido del año, ante la Real Sociedad (21 horas / Movistar La Liga). El club publicó esta mañana la la…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Flick avanza el alta de Pedri y Espart, no ve justa la roja a Cancelo y espera a Lamine en el derbi",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264610/flick-avanza-alta-pedri-espart-no-vio-justa-roja-cancelo-espera-lamine-derbi.html",
-            "resumen": "Hansi Flick avanzó en la previa del Barça-Real Sociedad (21.00 horas) el regreso de Pedri González y Xavi Espart . Aunque no recibirán el alta médica hasta este sábado al mediodía tras participar en los últimos entrenamientos, el técnico…",
+            "titulo": "\"¿Endrick? Si la puerta estaba cerrada, ahora está más cerrada todavía\"",
+            "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264864/mourinho-puerta-cerrada-cerrada-todavia.html",
+            "resumen": "En la previa del duelo ante el Deportivo de la Coruña , José Mourinho acudió a la sala de prensa de Valdebebas para analizar la situación del equipo y, sobre todo, sobre las palabras de Endrick el pasado jueves en Ávila.",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,40 +147,40 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 18, 2026",
-    "generada": "15:58",
+    "fecha": "December 19, 2026",
+    "generada": "15:14",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Ukraine strikes Russian bridge to Crimea, Russia says",
-            "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-            "resumen": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+            "titulo": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+            "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+            "resumen": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+            "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+            "resumen": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+            "fuente": "N.Y. Times"
+          },
+          {
+            "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
             "fuente": "BBC"
           },
           {
             "titulo": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
             "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
             "resumen": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
-            "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
-            "resumen": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "Justin Timberlake tells documentary he was abused as a toddler",
-            "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-            "resumen": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-            "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-            "resumen": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the…",
             "fuente": "The Guardian"
           }
         ]
@@ -201,9 +201,9 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
-            "link": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
-            "resumen": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
+            "titulo": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+            "link": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+            "resumen": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
             "fuente": "N.Y. Times"
           },
           {
@@ -224,15 +224,15 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Eight people die as floods hit Tanzania's main city",
-            "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+            "titulo": "At least 21 killed by mudslide in Peruvian Andes",
+            "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years",
-            "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-            "resumen": "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals In winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This…",
+            "titulo": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
+            "link": "https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
+            "resumen": "The 2026 solar eclipse was a rare moment of unity and perspective, as friends and families gathered to watch the sky darken. For some, their lives afterwards will never be the same Jerry Bone, 30, Essex Continue reading...",
             "fuente": "The Guardian"
           },
           {
@@ -242,15 +242,15 @@ const EDICION_MUNDO = {
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Ursid meteor shower to light up the night sky this week",
-            "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-            "resumen": "How, when and where can I best view the Ursid meteor shower?",
+            "titulo": "Eight people die as floods hit Tanzania's main city",
+            "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Natural look or a trick for treats? Canine scientists scrutinise ‘puppy-dog eyes’",
-            "link": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
-            "resumen": "Researchers to investigate when the doleful expression first emerges and want to enlist pets and their owners to help It is a doleful, imploring look that can make dog owners melt. Now researchers are exploring just when canine companions…",
+            "titulo": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+            "link": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+            "resumen": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Pochettino happy with Rashford talks over nightclub appearance",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+            "titulo": "Funeral home worker Sevada aiming to shock Littler",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss",
+            "resumen": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
             "fuente": "BBC"
           },
           {
-            "titulo": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
-            "link": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins",
-            "resumen": "Buffalo and Chicago are among the seven teams who can secure their postseason berths if results go their way Several contenders can clinch their place in the playoffs this week. Buffalo, Jacksonville and Denver can secure their place in…",
+            "titulo": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+            "link": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+            "resumen": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night –…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "The vulnerability of Liverpool's new cult hero",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-            "resumen": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+            "titulo": "New Zealand lead despite another Head century",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
+            "resumen": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Brock Purdy and 49ers overpower Chargers in seventh straight win",
-            "link": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
-            "resumen": "San Francisco 49ers 31-21 Los Angeles Chargers MVP-favorite QB throws for three touchdowns Star wideout Evans exits with achilles injury Even two turnovers by MVP favorite Brock Purdy couldn’t derail the NFC West champion San Francisco…",
+            "titulo": "Brentford 1-4 Newcastle United: Premier League – as it happened",
+            "link": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+            "resumen": "Caoimhín Kelleher’s red card proved pivotal as Newcastle delivered a counterattacking clinic with Harvey Barnes on target twice Newcastle kick off and spring upfield quickly … Na, na na, na na na naaaaa … “Hey Jude” rings out over the…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Ferrari fire head of track engineering Togninalli",
-            "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+            "titulo": "Door 'even more closed' on Endrick exit - Mourinho",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+            "resumen": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
             "fuente": "BBC"
           }
         ]
