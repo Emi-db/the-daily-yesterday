@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "20 de diciembre de 2026",
-  "generada": "15:27",
+  "fecha": "21 de diciembre de 2026",
+  "generada": "19:35",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Javier Milei, EN VIVO: con entrevistas y una cadena nacional, el Presidente encara una semana de alta exposición",
-          "link": "https://www.clarin.com/politica/javier-milei-vivo-entrevistas-cadena-nacional-presidente-encara-semana-alta-exposicion-mediatica_0_XfghTgxMCA.html",
-          "resumen": "El mandatario se dirigirá al país el próximo martes a las 20.30, el mismo día que se espera una doble sesión en el Congreso. Además, mañana será entrevistado en televisión y el miércoles en el streaming opositor Gelatina.",
+          "titulo": "El número de serie que prueba cómo se direccionó la compra de un avión de la Fuerza Aérea por casi el doble de su valor",
+          "link": "https://www.clarin.com/politica/numero-serie-prueba-direcciono-compra-avion-fuerza-aerea-doble-valor_0_HhsAGs3wXF.html",
+          "resumen": "En 2023, la fuerza iba a comprar dos aviones de transporte mediano, pero dudas con el trámite y el cambio de gobierno paralizaron la licitación, que se anuló en 2024. Pero el año pasado, en tiempo récord, se hizo un nuevo pliego por una…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Ritondo dijo que si Pro llega a un acuerdo electoral con LLA, Lacunza no podrá ser candidato",
-          "link": "https://www.lanacion.com.ar/politica/ritondo-dijo-que-si-pro-llega-a-un-acuerdo-electoral-con-lla-lacunza-no-podra-ser-candidato-nid20122026/",
-          "resumen": "El jefe del bloque del partido en Diputados aseguró que el ex ministro de Economía no cuenta con el acompañamiento de la conducción partidaria",
+          "titulo": "Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer las cosas que corresponden”, dijo el Presidente",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/",
+          "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Paro de la CGT: la Ciudad de Buenos Aires intimó a los gremios a garantizar servicios mínimos de colectivos, subtes y recolección de residuos",
-          "link": "https://www.infobae.com/politica/2026/12/20/paro-de-la-cgt-la-ciudad-de-buenos-aires-intimo-a-los-gremios-a-garantizar-servicios-minimos-de-colectivos-subtes-y-recoleccion-de-residuos/",
-          "resumen": "La disposición establece que durante la jornada de protesta de este lunes deberá funcionar al menos el 50% de cada línea de colectivos de jurisdicción porteña, Subte y Premetro. La recolección de residuos, en cambio, tendrá que mantener…",
+          "titulo": "Kicillof dilata un encuentro con CFK tras la flexibilización del régimen de visitas de la ex presidenta",
+          "link": "https://www.infobae.com/politica/2026/12/21/kicillof-dilata-un-encuentro-con-cfk-tras-la-flexibilizacion-del-regimen-de-visitas-de-la-ex-presidenta/",
+          "resumen": "En la Gobernación plantean que el encuentro se dará cuando haya un temario político y que, de darse, será entre febrero y marzo. En el kirchnerismo se preparan para que San José 1111 sea punto neurálgico del peronismo",
           "fuente": "Infobae"
         },
         {
-          "titulo": "La nueva encuesta que llegó al Gobierno: mejores números para Karina y pronóstico muy optimista para 2027",
-          "link": "https://www.clarin.com/politica/nueva-encuesta-llego-gobierno-mejores-numeros-karina-pronostico-optimista-2027_0_jLmwGkVbzj.html",
-          "resumen": "Es el último estudio nacional de Isasi - Burdman, una consultora que suele darle cifras altas a los Milei. Evaluó la imagen de la secretaria general y midió distintos escenarios para la presidencial.",
+          "titulo": "Presiones y maniobras en la Fuerza Aérea para deslindar responsabilidades por la compra de un avión con sobreprecio",
+          "link": "https://www.clarin.com/politica/presiones-maniobras-fuerza-aerea-deslindar-responsabilidades-compra-avion-sobreprecio_0_CPKixeoWVn.html",
+          "resumen": "En mayo, Clarín reveló que la fuerza había pagado un avión Embraer 1,8 millones de dólares más de lo que valía en el mercado. Para cerrar la investigación por el negociado, autoridades militares habrían coaccionado al otro oferente en la…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Calendario electoral: cuándo se vota para gobernador en Neuquén 2027",
-          "link": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-neuquen-2027-nid15122026/",
-          "resumen": "La provincia desdobla sus comicios de los nacionales; qué autoridades se eligen en la votación y todos los detalles, a continuación",
+          "titulo": "El impacto del miniparo fue casi nulo, pero la CGT promete más conflictividad",
+          "link": "https://www.lanacion.com.ar/politica/el-impacto-del-miniparo-fue-casi-nulo-pero-la-cgt-promete-mas-conflictividad-nid21122026/",
+          "resumen": "El cese de tareas que se desarrolló entre las 10 y las 14 no tuvo la adhesión de los principales gremios; se sintió solo en los aeropuertos, donde hubo demoras y cancelación de vuelos",
           "fuente": "La Nación"
         }
       ]
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este domingo 20 de diciembre de 2026",
-          "link": "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-domingo-20-de-diciembre-de-2026_0_vFaPdmfjB6.html",
-          "resumen": "Mirá la cotización del euro en Uruguay, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
+          "titulo": "Cumbre con UIA: Caputo reconoció que fue un año \"muy difícil\", pero dijo que la economía empezó a recuperarse",
+          "link": "https://www.clarin.com/economia/cumbre-uia-caputo-reconocio-ano-duro-dijo-economia-empezo-recuperarse_0_vlnJZBI0oG.html",
+          "resumen": "Fue durante la reunión que mantuvo con los industriales en el Ministerio de Economía. La central fabril advirtió sobre la caída de la actividad y la pérdida de empleo. El ministro prometió medidas contra el contrabando y baja de impuestos.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027",
-          "link": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
-          "resumen": "En el primer mes del año la ayuda económica se incrementa en un 1,52%, cuáles son los nuevos valores, según el caso",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 21 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid21122026/",
+          "resumen": "La divisa oficial se comercializa a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Paro de bancos: qué servicios estarán afectados, por cuánto tiempo y qué trámites se podrán realizar",
-          "link": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508",
-          "resumen": "La Asociación Bancaria confirmó su adhesión a la medida de fuerza de la CGT con interrupciones en la atención presencial.",
+          "titulo": "La economía encadenó su cuarta caída anual al hilo en octubre y el crecimiento de 2026 ya es menor a 1%",
+          "link": "https://www.ambito.com/economia/la-acumulo-su-cuarta-caida-anual-consecutiva-octubre-y-el-crecimiento-2026-ya-es-menor-1-n6358280",
+          "resumen": "En términos mensuales el EMAE no tuvo cambio alguno. De este modo, no pudo sostener el tibio rebote que había mostrado en los dos meses previos.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "Plazo fijo: cuánto podés ganar si invertís $1.500.000 en 30, 60 o 90 días",
-          "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-podes-ganar-si-invertis-1500000-30-60-o-90-dias-n6357333",
-          "resumen": "Los bancos ofrecen distintas tasas según el canal elegido. Qué diferencia hay entre invertir a 30 o 60 días por internet o por ventanilla.",
-          "fuente": "Ámbito"
+          "titulo": "Después de las señales del Gobierno, los bonos arrancan la semana en alza y el riesgo país perfora los 800 puntos",
+          "link": "https://www.clarin.com/economia/despues-senales-gobierno-bonos-arrancan-semana-alza-riesgo-pais-perfora-800-puntos_0_lbDpdGnJ4C.html",
+          "resumen": "El indicador de JP Morgan vuelve a los 793 puntos, nivel que no veía desde finales de octubre. Las acciones argentinas abrieron en alza en Wall Street. El dólar cotiza a $1.655 en el Banco Nación.",
+          "fuente": "Clarín"
         },
         {
-          "titulo": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
-          "link": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
-          "resumen": "Los haberes previsionales aumentan un 1,52%, de acuerdo al último índice de inflación que publicó el Indec; cuáles son las cifras para el primer mes del año",
+          "titulo": "La economía no mejoró en octubre y acumula cuatro meses consecutivos de caída interanual",
+          "link": "https://www.lanacion.com.ar/economia/la-economia-no-mejoro-en-octubre-y-acumula-cuatro-meses-consecutivos-de-caida-interanual-nid21122026/",
+          "resumen": "El EMAE registró una baja de 1,8% frente a octubre del año pasado y no mostró variaciones respecto de septiembre",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "El patriarca latino de Jerusalén celebró una misa navideña en la única iglesia católica de la Franja de Gaza",
-          "link": "https://www.clarin.com/mundo/patriarca-latino-jerusalen-celebro-misa-navidena-unica-iglesia-catolica-franja-gaza_0_Tz5vDhHeXx.html",
-          "resumen": "El cardenal Pierbattista Pizzaballa realizó una misa anticipada en la iglesia de la Sagrada Familia de Gaza este domingo. \"No es normal que no podamos celebrar en paz\", dijo el sacerdote argentino a cargo de la parroquia.",
+          "titulo": "Caso Pelicot británico: cadena perpetua para un exconcejal que drogaba a su esposa y la \"ofrecía\" en Internet para que desconocidos la violaran",
+          "link": "https://www.clarin.com/mundo/caso-pelicot-britanico-cadena-perpetua-exconcejal-drogaba-esposa-ofrecia-internet-desconocidos-violaran_0_q0tjrG9or8.html",
+          "resumen": "Philip Young fue condenado este lunes y se espera sentencia para al menos cinco cómplices. La víctima reveló hoy que sufrió un aborto espontáneo tras los abusos que sufrió durante años.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Así construyó Elizabeth Holmes el colosal fraude que captó a millonarios y poderosos",
-          "link": "https://www.lanacion.com.ar/el-mundo/asi-construyo-elizabeth-holmes-el-colosal-fraude-que-capto-a-millonarios-y-poderosos-nid20122026/",
-          "resumen": "El documental que muestra la intimidad de la exempresaria antes de ingresar en prisión ya es un fenómeno; las fallas que facilitaron la estafa de la que habló el mundo",
+          "titulo": "El PP y Vox sellan un primer pacto en España y se acercan a un histórico acuerdo para gobernar juntos",
+          "link": "https://www.lanacion.com.ar/el-mundo/el-pp-y-vox-sellan-un-primer-pacto-en-espana-y-se-acercan-a-un-historico-acuerdo-para-gobernar-nid21122026/",
+          "resumen": "Los populares se aseguraron la presidencia de ambas cámaras del Parlamento; la ultraderecha aspira a quedarse con la vicepresidencia del Ejecutivo y cuatro ministerios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Entró en funcionamiento Waico, la Organización Mundial de Cooperación de IA impulsada por China",
-          "link": "https://www.clarin.com/mundo/entro-funcionamiento-waico-organizacion-mundial-cooperacion-ia-impulsada-china_0_QV3XzBQHBg.html",
-          "resumen": "El nuevo ente Inició formalmente sus operaciones este sábado, en su sede de Shanghái. En la primera reunión asistieron unos 300 representantes de países fundadores y organismos internacionales. El acuerdo de este nuevo ente gubernamental…",
+          "titulo": "El mensaje de Navidad de León XIV a la Curia incluyó el difícil tema de los abusos sexuales: “Continuemos trabajando en la lucha del triste fenómeno\"",
+          "link": "https://www.clarin.com/mundo/mensaje-navidad-leon-xiv-curia-incluyo-dificil-tema-abusos-sexuales-continuemos-trabajando-lucha-triste-fenomeno_0_bLM8HmyU9n.html",
+          "resumen": "Ante los cardenales en el Palacio Apostólico, el Papa instó a no escatimar esfuerzos en la prevención y lucha contra los abusos eclesiales. Además, reivindicó la reforma de Francisco y agradeció el apoyo recibido tras la operación a la…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "JD Vance se desmarca de Trump y empieza a perfilarse como candidato republicano para 2028",
-          "link": "https://www.lanacion.com.ar/estados-unidos/jd-vance-se-desmarca-de-trump-y-empieza-a-perfilarse-como-candidato-republicano-para-2028-nid19122026/",
-          "resumen": "El vicepresidente norteamericano aprovechó un evento de jóvenes conservadores para exponer su propia filosofía política; el apoyo y los abucheos expusieron las divisiones que atraviesa su partido",
+          "titulo": "El enfático pedido de Sheinbaum a Trump ante las versiones de una ofensiva militar en Cuba",
+          "link": "https://www.lanacion.com.ar/el-mundo/el-enfatico-pedido-de-sheinbaum-a-trump-ante-las-versiones-de-una-ofensiva-militar-en-cuba-nid21122026/",
+          "resumen": "La mandataria mexicana afirmó que los cubanos son los que tienen que definir el futuro de su país en medio de las especulaciones de una intervención estadounidense",
           "fuente": "La Nación"
         },
         {
-          "titulo": "¿Por qué importa Nvidia? El gigante de la IA es un Wall Street y de la economía de Estados Unidos",
-          "link": "https://www.clarin.com/mundo/importa-nvidia-gigante-ia-wall-street-economia-estados-unidos_0_QtAgE7w4Y2.html",
-          "resumen": "La tecnológica estadounidense, ahora envuelta en un escándalo por supuesto espionaje, es una de las principales empresas que cotizan en la Bolsa de Nueva York. Algunas claves de su crecimiento y su rol crucial como motor económico.",
+          "titulo": "Israel cancela el plan de rodear con cocodrilos del Nilo una cárcel con presos palestinos",
+          "link": "https://www.clarin.com/mundo/israel-cancela-plan-rodear-cocodrilos-nilo-carcel-presos-palestinos_0_geqx9OqsHv.html",
+          "resumen": "La cartera de Protección Medioambiental canceló el foso carcelario luego de confirmarse que no existen antecedentes técnicos internacionales para ese esquema de custodia. La iniciativa pretendía desplegar ejemplares en el complejo…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Netflix, Hyrox, Trump y Marruecos: escenas de un mundo incierto",
-          "link": "https://www.clarin.com/deportes/netflix-hyrox-trump-marruecos-escenas-mundo-incierto_0_BSUjx1Rnqh.html",
-          "resumen": "La disputa entre España y Marruecos por la final del Mundial 2030 y los desafíos que plantea Donald Trump al movimiento olímpico. Señales de un deporte cada vez más condicionado por la política y el dinero.",
+          "titulo": "Chelsea vs Aston Villa, EN VIVO: a qué hora es, probables formaciones y cómo ver el partido de la Premier League",
+          "link": "https://www.clarin.com/deportes/chelsea-vs-aston-villa-vivo-hora-probables-formaciones-ver-partido-premier-league_0_vvWwJwppzq.html",
+          "resumen": "Dibu Martínez enfrenta a su ex equipo, por la fecha 16 de la Liga de Inglaterra, en el estadio Stamford Bridge. Seguí la cobertura completa de Clarín.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Tras la derrota con River, la feroz crítica de Uvita Fernández para el DT de Belgrano",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/belgrano/tras-la-derrota-con-river-la-feroz-critica-de-uvita-fernandez-para-el-dt-de-belgrano-nid20122026/",
-          "resumen": "El delantero cuestionó el planteo del entrenador Zielinski después del 0-4 en Córdoba",
+          "titulo": "Tenis: cuándo empieza el primer Grand Slam del año y qué argentinos jugarán el cuadro principal",
+          "link": "https://www.lanacion.com.ar/deportes/tenis/tenis-cuando-empieza-el-primer-grand-slam-del-ano-y-que-argentinos-jugaran-el-cuadro-principal-nid21122026/",
+          "resumen": "El Australian Open se desarrollará en la segunda quincena de enero con los mejores tenistas del mundo; hay 10 albicelestes inscriptos en el main draw",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Con Mastantuono otra vez como suplente, y con gol de Mateo Pellegrino, Fiorentina cayó 3-1 ante Bologna",
-          "link": "https://www.ole.com.ar/futbol-internacional/italia/fiorentina-bologna-mateopellegrino-seriea_0_A0MhfKviKq.html",
-          "resumen": "El gol del ex Vélez no alcanzó para evitar la derrota de la Viola, que quedó a un paso de los puestos de descenso. Mastantuono ingresó en la segunda parte, con el partido 2-1, pero tampoco pudo cambiar la historia.",
+          "titulo": "El delantero top que pidió Ruggeri para River",
+          "link": "https://www.ole.com.ar/river-plate/river-refuerzo-flaco-lopez-oscar-ruggeri_0_1CkgEQ1zjW.html",
+          "resumen": "El Cabezón marcó que el Millonario debe reforzar la ofensiva y señaló a un atacante de la Selección Argentina como el gran objetivo. ¿Se dará?",
           "fuente": "Olé"
         },
         {
-          "titulo": "La Despedida de Tevez, del Faena a Fuerte Apache: invitados de lujo, paquetes VIP y el magnetismo intacto del \"jugador del pueblo\"",
-          "link": "https://www.clarin.com/deportes/despedida-tevez-faena-fuerte-apache-invitados-lujo-paquetes-vip-magnetismo-intacto-jugador-pueblo_0_wNwmN0ZuFK.html",
-          "resumen": "Caniggia, Sorín, Abila y Cagna jugarán el domingo y repasan su vínculo con el Apache. El partido es la culminación de una serie de eventos que lo tienen como protagonista.",
+          "titulo": "La bronca de De Felippe tras su despido de Talleres y una crítica a Kudelka: \"Si me llaman de un club con DT, no voy\"",
+          "link": "https://www.clarin.com/deportes/bronca-felippe-despido-talleres-critica-kudelka-llaman-club-dt-voy_0_mJjVp1OdcV.html",
+          "resumen": "A cuatro meses de haber asumido en reemplazo de Jorge Sampaoli, el entrenador lamentó la interrupción abrupta de su ciclo. Pese a su malestar por la salida, agradeció el respaldo brindado por los hinchas durante su estadía en el club.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Se consagró con River en Córdoba y viajó directo al casamiento de Tini y Rodrigo De Paul: el campeón del mundo que no se perdió la boda del año",
-          "link": "https://www.lanacion.com.ar/deportes/se-consagro-con-river-en-cordoba-y-viajo-directo-al-casamiento-de-tini-y-rodrigo-de-paul-el-campeon-nid20122026/",
-          "resumen": "Nicolás Otamendi cumplió con su compromiso deportivo ante Belgrano y, tras alzar el Trofeo de Campeones como capitán, el defensor arribó a Exaltación de la Cruz para celebrar junto a sus amigos",
+          "titulo": "Estados Unidos eligió al español Roberto Martínez como relevo de Mauricio Pochettino para la selección",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/estados-unidos-eligio-al-espanol-roberto-martinez-como-relevo-de-mauricio-pochettino-para-la-nid21122026/",
+          "resumen": "El flamante conductor venía de dirigir a Portugal",
           "fuente": "La Nación"
         }
       ]

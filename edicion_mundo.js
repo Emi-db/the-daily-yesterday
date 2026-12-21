@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "20 de diciembre de 2026",
-    "generada": "15:27",
+    "fecha": "21 de diciembre de 2026",
+    "generada": "19:35",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "\"El secreto de los sobrevivientes\": el periodista que investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron",
-            "link": "https://www.bbc.com/mundo/articles/crlyej0v1w8lo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Un periodista argentino pasó diez años investigando la caída del avión que transportaba al Chapecoense y las circunstancias que hicieron posible que seis personas sobrevivieran.",
+            "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
+            "link": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
+            "resumen": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Los palestinos cristianos viven su Navidad más amarga",
-            "link": "https://elpais.com/internacional/2026-12-20/los-palestinos-cristianos-viven-su-navidad-mas-amarga.html",
-            "resumen": "El ataque de colonos israelíes radicales contra dos iglesias y un monasterio de Cisjordania genera inquietud entre la minoría, después de tres años difíciles en los que decenas de familias han migrado a otros países",
+            "titulo": "La ONU busca una salida a su crisis con la guyanesa Catherine Pollard como líder interina durante dos meses",
+            "link": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
+            "resumen": "El Consejo de Seguridad se reúne este lunes de urgencia a 10 días de que venza el mandato de Guterres. Luego tendrá que votar la Asamblea General",
             "fuente": "El País"
           },
           {
-            "titulo": "25 años después del 'Argentinazo': movilizaciones contra las políticas económicas de Milei",
-            "link": "https://www.france24.com/es/video/20261220-25-a%C3%B1os-despu%C3%A9s-del-argentinazo-movilizaciones-contra-las-pol%C3%ADticas-econ%C3%B3micas-de-milei",
-            "resumen": "El 1 de diciembre de 2001, el Gobierno de Argentina ordenó restringir la extracción del dinero de los bancos en un evento conocido posteriormente como 'corralito'. El 19 y 20 de diciembre ocurrió el ' Argentinazo', una movilización masiva…",
+            "titulo": "El Gobierno de Sánchez indulta al ex fiscal general y tensa el traspaso de poder en España",
+            "link": "https://www.france24.com/es/europa/20261221-el-gobierno-de-s%C3%A1nchez-indulta-al-ex-fiscal-general-y-tensa-el-traspaso-de-poder-en-espa%C3%B1a",
+            "resumen": "El Ejecutivo saliente de España concedió este lunes un indulto parcial al ex fiscal general Álvaro García Ortiz, pese a que la oposición de derechas y pronta a asumir el poder le había exigido que no lo hiciera. El Gobierno del socialista…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania",
-            "link": "https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Unos 60 soldados ucranianos han sido víctimas de esta táctica y varias de las sospechosas eran menores de edad, según la policía.",
+            "titulo": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
+            "link": "https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto",
-            "link": "https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html",
-            "resumen": "La incapacidad de las grandes potencias para ponerse de acuerdo en el nombre del próximo líder empuja a Naciones Unidas a territorio desconocido",
+            "titulo": "Polonia revela un intento frustrado de sabotaje de los servicios secretos rusos en Gdansk",
+            "link": "https://elpais.com/internacional/2026-12-21/polonia-revela-un-intento-frustrado-de-sabotaje-de-los-servicios-secretos-rusos-en-gdansk.html",
+            "resumen": "Los servicios de seguridad detienen a cuatro ciudadanos polacos acusados de planear un incendio en un almacén de suministros destinados a Ucrania a las órdenes del GRU",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
-            "link": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
-            "resumen": "La información sustraída en los ciberataques a Redsys, Renfe, Agencia Tributaria o LaLiga abre la puerta a futuros intentos de fraude. El usuario, obligado a extremar la precaución ante el riesgo de suplantaciones: “Lo mejor es no hacer…",
+            "titulo": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+            "link": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
+            "resumen": "El Ejecutivo en funciones extiende un mes la ayuda fiscal a carburantes para particulares y profesionales. El gasóleo se rebajará en 20 céntimos por litro y la gasolina en 15 céntimos",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Cómo prevenir estafas bancarias y qué hacer si ya le han robado dinero de la cuenta",
-            "link": "https://elpais.com/economia/2026-12-20/como-prevenir-estafas-bancarias-y-que-hacer-si-ya-le-han-robado-dinero-de-la-cuenta.html",
-            "resumen": "Los expertos recomiendan desconfiar de las llamadas que alertan de un supuesto robo y recuerdan la obligación de la banca de devolver el dinero de operaciones no autorizadas",
+            "titulo": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
+            "link": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
+            "resumen": "El organismo supervisor busca mejorar el efecto disuasorio de su régimen de penalizaciones",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-            "link": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-            "resumen": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox",
+            "titulo": "El País Vasco saca adelante los presupuestos autonómicos y EH Bildu se abstiene",
+            "link": "https://elpais.com/espana/2026-12-21/el-pais-vasco-saca-adelante-los-presupuestos-autonomicos-con-la-abstencion-de-eh-bildu.html",
+            "resumen": "El PNV y el PSE-EE, socios de Gobierno, gestionarán unas cuentas de 17.629 millones de euros en 2027 que ponen el acento en la política de vivienda",
             "fuente": "El País"
           }
         ]
@@ -78,33 +78,33 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
+            "titulo": "La UE llama a adelantar la prevención cardiovascular: chequeos a partir de los 18 años y pruebas más completas y continuas a partir de los 35",
+            "link": "https://elpais.com/salud-y-bienestar/2026-12-21/la-ue-llama-a-adelantar-la-prevencion-cardiovascular-chequeos-a-partir-de-los-18-anos-y-pruebas-mas-completas-y-continuas-a-partir-de-los-35.html",
+            "resumen": "Un estudio ha demostrado que la aterosclerosis puede detectarse en personas adultas jóvenes aparentemente sanas y que su presencia es mucho más frecuente de lo que se pensaba",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
+            "link": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
+            "resumen": "Los trabajadores sanitarios quieren que haya límites en las responsabilidades que asumen cuando la tecnología haga daño a pacientes y poder optar por no usarla cuando consideren que hay peligro",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
+            "link": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+            "resumen": "Las herramientas desarrolladas por la inteligencia artificial para enfrentarse a la conjetura de Birch y Swinnerton-Dyer podrían tener implicaciones en la seguridad de las comunicaciones",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+            "link": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
+            "resumen": "La compañía responsabiliza a un empleado de este fallo en el que sus máquinas se deslizaron otra vez hacia comportamientos inesperados",
+            "fuente": "El País"
+          },
+          {
             "titulo": "Antonis Antoniou, epidemiólogo: “La pregunta fundamental es si la gente quiere conocer su riesgo de cáncer”",
             "link": "https://elpais.com/ciencia/2026-12-19/antonis-antoniou-epidemiologo-la-pregunta-fundamental-es-si-la-gente-quiere-conocer-su-riesgo-de-cancer.html",
             "resumen": "El investigador es el padre de una calculadora para estimar la probabilidad de que una persona concreta tenga un tumor de mama, ovario o próstata",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
-            "link": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
-            "resumen": "La revista ‘Science’ elige como avance del año la irrupción de la inteligencia artificial en las matemáticas y destaca además un fármaco contra el cáncer de páncreas, implantes cerebrales que devuelven la voz o los primeros relojes…",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "¿Qué pasa con tus archivos en la nube si dejas de pagar una suscripción?",
-            "link": "https://elpais.com/tecnologia/2026-12-17/que-pasa-con-tus-archivos-en-la-nube-si-dejas-de-pagar-una-suscripcion.html",
-            "resumen": "Cancelar Google One, iCloud+ o OneDrive no significa necesariamente perder las fotos y los documentos almacenados. Sin embargo, puede limitar el acceso, impedir hacer copias de seguridad e, incluso, acabar provocando el borrado de los…",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
-            "link": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
-            "resumen": "Un nuevo estudio invalida todas las explicaciones sobre cometas, supernovas o conjunciones planetarias vinculadas al relato bíblico de una señal en el cielo que guió a los Reyes Magos",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
-            "link": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
-            "resumen": "La demanda judicial contra OpenAI, Anthropic, Google, Meta o SpaceX busca bloquear los modelos de inteligencia artificial de “alto riesgo”",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Espectacular dominio del Barça en LaLiga en 2026",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265225/espectacular-dominio-barca-laliga-2026.html",
-            "resumen": "El Barça de Flick está cerrando un 2026 espectacular, sobre todo en LaLiga. El triunfo ante la Real Sociedad (3-0) en una casi primera vuelta perfecta le acerca al tercer título consecutivo. El balance es de 99 puntos de 114 en 38…",
+            "titulo": "Monchi avisa: \"En invierno he fichado a Alves, Rakitic, Morgan Rogers, no son malos jugadores\"",
+            "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261221/1004265647/monchi-avisa-invierno-he-fichado-alves-rakitic-nesyri-morgan-rogers-no-son-malos-jugadores.html",
+            "resumen": "A las puertas de su primer mercado de invierno como director general deportivo del RCD Espanyol , Ramón Rodríguez Verdejo 'Monchi' atendió a Mundo Deportivo para abordar, en una extensa entrevista, asuntos como su opinión sobre esta…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Flick: \"Estoy enamorado de este equipo\"",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265132/flick-enamorado-equipo.html",
-            "resumen": "El convincente triunfo contra la Real Sociedad (3-0) para cerrar el 2026 dejó buenas sensaciones al técnico azulgrana Hansi Flick. Tras la victoria en el Spotify Camp Nou, el entrenador alemán expresó su alegría por seguir con la buena…",
+            "titulo": "La defensa del Barça en el derbi ya tiene a sus 4 candidatos",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265733/defensa-barca-derbi-4-candidatos.html",
+            "resumen": "La más que probable sanción de un partido a Gerard Martín por su expulsión en el Barça-Real Sociedad después de una patada en la cabeza a Gorrotxategui , sancionada con juego peligrosa, obligará a Hansi Flick a diseñar una nueva defensa…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,40 +147,40 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 20, 2026",
-    "generada": "15:27",
+    "fecha": "December 21, 2026",
+    "generada": "19:35",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-            "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+            "titulo": "China vows measures against US laws to restrict AI chip exports",
+            "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+            "resumen": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-            "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-            "resumen": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of…",
+            "titulo": "King of Egyptian pop Mohamed Mounir dies aged 72",
+            "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+            "resumen": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-            "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-            "resumen": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+            "titulo": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+            "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+            "resumen": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-            "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+            "titulo": "Four Seasons singer Frankie Valli dies aged 92",
+            "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+            "resumen": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-            "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-            "resumen": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to…",
+            "titulo": "Storm Diane batters Spain with 20-metre waves",
+            "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+            "resumen": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of…",
             "fuente": "The Guardian"
           }
         ]
@@ -189,34 +189,34 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "I asked an AI bot to make my phone calls. Here's what happened",
-            "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-            "resumen": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-            "fuente": "BBC"
-          },
-          {
             "titulo": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
             "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
             "resumen": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Do My Colleagues Want to Ruin My Health?",
-            "link": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-            "resumen": "Plus: Surprise days off and a co-worker who throws herself a party.",
+            "titulo": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+            "link": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+            "resumen": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Iran bans sale of GTA 6 over violence and nudity",
-            "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-            "resumen": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+            "titulo": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+            "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+            "resumen": "From keeping labels intact to avoiding online scammers, experts share their tips.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-            "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-            "resumen": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US Ever since the midterm elections, Lina Khan has been fielding calls from newly elected…",
+            "titulo": "US Senate passes export-control bill amid Nvidia concerns",
+            "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+            "resumen": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese…",
             "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+            "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+            "resumen": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -224,34 +224,34 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Discovering birdsong's secret language during my painful year",
-            "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-            "resumen": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+            "titulo": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+            "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+            "resumen": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
             "fuente": "BBC"
           },
           {
-            "titulo": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
-            "link": "https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth",
-            "resumen": "The 2026 solar eclipse was a rare moment of unity and perspective, as friends and families gathered to watch the sky darken. For some, their lives afterwards will never be the same Jerry Bone, 30, Essex Continue reading...",
+            "titulo": "Scientists make recyclable plastic from carbon dioxide in double advance",
+            "link": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+            "resumen": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes",
-            "link": "https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html",
-            "resumen": "A study at an outdoor music festival found the insects were more attracted to people who had recently drank beer, smoked weed and “shared their bed.”",
+            "titulo": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
+            "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
+            "resumen": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Wales' longest drought in 20 years comes to an end",
-            "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Parts of the country were under drought status for a total of 148 days.",
-            "fuente": "BBC"
+            "titulo": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+            "link": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+            "resumen": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as…",
+            "fuente": "The Guardian"
           },
           {
-            "titulo": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-            "link": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-            "resumen": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic…",
-            "fuente": "The Guardian"
+            "titulo": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
+            "link": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
+            "resumen": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.",
+            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "England begin Fleming era with statement win in South Africa",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-            "resumen": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+            "titulo": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
             "fuente": "BBC"
           },
           {
-            "titulo": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-            "link": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
-            "resumen": "⚽ Premier League news from Sunday’s 2pm GMT kick-offs ⚽ Live scores | Latest tables | Follow us on TikTok | Mail Rob Arsenal v Man Utd (4.30pm) On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile…",
+            "titulo": "Chelsea v Aston Villa: Premier League – live",
+            "link": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+            "resumen": "⚽️ Premier League updates from the 8pm GMT kick-off ⚽️ How they stand | Follow us on Instagram | Mail Scott Xabi Alonso talks to Sky Sports. “During the week [Cole Palmer] had a cold and missed a few trainings … he was not feeling perfect…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Has Tribe created selection decision? SA-England player ratings",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
+            "titulo": "England assistant Barry on Ipswich job shortlist",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+            "resumen": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Antti Niemi, Finnish ice hockey legend and Stanley Cup winner, dies aged 43",
-            "link": "https://www.theguardian.com/sport/2026/dec/20/antti-niemi-finnish-ice-hockey-legend-dies-aged-43",
-            "resumen": "Niemi became the first Finnish goaltender to win NHL’s Stanley Cup in 2010 when he played for Chicago Antti Niemi, the first Finnish goaltender to win the Stanley Cup, has died at the age of 43, his junior club Kiekko-Vantaa, which he was…",
+            "titulo": "The Protect College Sports Act protects just about everyone except the athletes",
+            "link": "https://www.theguardian.com/sport/2026/dec/21/protect-college-sports-act-ncaa-athletes-rights-pay-transfers",
+            "resumen": "Congress has handed the NCAA sweeping protections while denying the athletes who generate billions of dollars of its wealth a meaningful say in their working conditions “The future of college athletics should be negotiated with athletes,…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Man Utd's January signings need 'mentality for a relegation battle'",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-            "resumen": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+            "titulo": "'She's world-class' - Greaves' stock continues to rise",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
             "fuente": "BBC"
           }
         ]
