@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "23 de diciembre de 2026",
-  "generada": "16:55",
+  "fecha": "24 de diciembre de 2026",
+  "generada": "16:54",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "\"Te juego\": Patricia Bullrich desafía a Javier Milei y diseña con su mesa chica la estrategia para 2027",
-          "link": "https://www.clarin.com/politica/juego-patricia-bullrich-desafia-javier-milei-disena-mesa-chica-estrategia-2027_0_SxjNPEVpU1.html",
-          "resumen": "La senadora busca ir por la presidencia, pero quiere evaluar cuán competitiva es y definir en marzo o abril. Ve un escenario similar a 2023, con tres fuerzas políticas disputándose el electorado.",
+          "titulo": "El costo de la política municipal: casi $ 30 millones por mes por concejal y diferencias de hasta 56 veces entre ciudades",
+          "link": "https://www.clarin.com/politica/costo-politica-municipal-30-millones-mes-concejal-diferencias-56-veces-ciudades_0_LKwZAdtKGq.html",
+          "resumen": "Un informe de la Fundación Libertad relevó los presupuestos de los concejos deliberantes de 73 municipios del país, que en 2026 destinaron partidas por más de $449.000 millones a sus legislaturas. Río Gallegos, Formosa y Ushuaia encabezan…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento” en la previa a su entrevista con Pedro Rosemblat",
-          "link": "https://www.lanacion.com.ar/politica/las-medidas-de-javier-milei-en-vivo-el-presidente-dijo-que-2027-sera-un-ano-de-crecimiento-nid23122026/",
+          "titulo": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
           "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Lo que dejó la cadena de Milei: moderación autoimpuesta, provocaciones al kirchnerismo y pronósticos repetidos",
-          "link": "https://www.clarin.com/politica/dejo-cadena-milei-moderacion-autoimpuesta-provocaciones-kirchnerismo-pronosticos-repetidos_0_A25k2QdzqU.html",
-          "resumen": "El Presidente ya había prometido que lo peor pasó. Economista cuestionan los números oficiales de la cadena nacional. Gestos al núcleo duro de votantes y nuevo desafío de Bullrich.",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "La pelea por la sucesión en Mendoza: el sueño de Luis Petri y la negociación de Cornejo con la Casa Rosada",
-          "link": "https://www.infobae.com/politica/2026/12/23/la-pelea-por-la-sucesion-en-mendoza-el-sueno-de-luis-petri-y-la-negociacion-de-cornejo-con-la-casa-rosada/",
-          "resumen": "Se espera que este miércoles la Legislatura provincial suspenda las PASO y avance con la definición del cronograma electoral. Los nombres que maneja el gobernador radical y los antecedentes que quiere replicar",
+          "titulo": "Milei pasará la Nochebuena y la Navidad en Olivos, sin actos ni agenda oficial",
+          "link": "https://www.infobae.com/politica/2026/12/24/milei-pasara-la-nochebuena-y-la-navidad-en-olivos-sin-actos-ni-agenda-oficial/",
+          "resumen": "El Presidente se quedará en su Residencia con un grupo reducido. Los funcionarios tienen vía libre para tomarse un descanso en las fiestas y durante enero. El único viaje confirmado por el Ejecutivo hasta el momento es al Foro Económico…",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Un juez criticado por la Corte Suprema integrará el tribunal que debe resolver una causa clave contra Tapia y Toviggino",
-          "link": "https://www.clarin.com/politica/juez-criticado-corte-suprema-integrara-tribunal-debe-resolver-causa-clave-tapia-toviggino_0_bwCkuA6Bos.html",
-          "resumen": "Es el expediente en el que los dirigentes están procesados por detención indebida de impuestos. Mariano Borinsky fue sorteado por completar la sala de Casación que tiene el caso. La Corte Suprema de Justicia reprobó su intervención en la…",
+          "titulo": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa",
+          "link": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
+          "resumen": "Es el último estudio nacional de la Universidad de San Andrés. Evaluó a siete dirigentes del oficialismo y 13 de la oposición. Quién fue la única con un rechazo menor al 50%.",
           "fuente": "Clarín"
+        },
+        {
+          "titulo": "En su mensaje de fin de año, Macri dijo que Pro debe ser el “garante” del cambio, pero evitó anticipar la estrategia electoral de 2027",
+          "link": "https://www.lanacion.com.ar/politica/en-su-mensaje-de-fin-de-ano-macri-dijo-que-pro-debe-ser-el-garante-del-cambio-pero-evito-anticipar-nid24122026/",
+          "resumen": "El expresidente mantuvo la postura ambigua y evitó hablar sobre la candidatura de Lacunza o un eventual acuerdo con Milei; crece la tensión interna por el futuro de su partido",
+          "fuente": "La Nación"
         }
       ]
     },
@@ -42,34 +42,34 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "\"Punto de inflexión\": exportadores y la agroindustria celebraron la aprobación de la nueva Ley de Cabotaje",
-          "link": "https://www.clarin.com/rural/punto-inflexion-exportadores-agroindustria-celebraron-aprobacion-nueva-ley-cabotaje_0_FOG9JpTKWT.html",
-          "resumen": "Diferentes cámaras dieron el visto nuevo a la normativa, afirmando que la misma reducirá costos logísticos. La medida habilita a buques de bandera extranjera a transportar mercaderías entre puertos argentinos.",
+          "titulo": "Después de un reclamo del gremio, el BCRA dio asueto para el 31 de diciembre y no abrirán los bancos",
+          "link": "https://www.clarin.com/economia/despues-reclamo-gremio-bcra-dio-asueto-31-diciembre-abriran-bancos_0_ReGzWcFSDB.html",
+          "resumen": "Este jueves las sucursales tienen atención al público con horarios reducidos. El próximo jueves no habrá actividad. El directorio del organismo oficializó la disposición mediante una comunicación formal dirigida a todo el sistema…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Crónica del día en el que Wall Street se embanderó con un banco argentino",
-          "link": "https://www.lanacion.com.ar/economia/negocios/cronica-del-dia-en-el-que-wall-street-se-embandero-con-un-banco-argentino-nid23122026/",
-          "resumen": "Sólo 20 empresas argentinas llegaron al NYSE y una celebró sus primeros diez años de cotización; Patricio Supervielle, presidente del grupo que lleva su apellido, y Gustavo “Paco” Manríquez, CEO del banco, anticipan lo que viene y cómo se…",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 24 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid24122026/",
+          "resumen": "La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Cae la confianza del campo y crece el desencanto con Javier Milei: las expectativas de inversión retroceden un 30%",
-          "link": "https://www.ambito.com/economia/cae-la-confianza-del-campo-y-crece-el-desencanto-javier-milei-las-expectativas-inversion-retrocedieron-un-30-n6359089",
-          "resumen": "Según un relevamiento de la Universidad Austral, la predisposición a invertir retrocedió un 30% en los últimos dos meses. El deterioro de los márgenes productivos y de la situación financiera de las empresas explica la mayor cautela del…",
+          "titulo": "El Banco Central lanzó una moneda especial de las Cataratas del Iguazú: cuánto cuesta y cómo comprarla",
+          "link": "https://www.clarin.com/economia/banco-central-lanzo-moneda-especial-cataratas-iguazu-cuesta-comprarla_0_ptcy2MtDNO.html",
+          "resumen": "Será de plata y saldrán a la venta 2.500 ejemplares. Se podrá adquirir de manera presencial en la sede del banco o con envío a domicilio.",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El cobre gana peso en el RIGI: ya son seis los proyectos que pidieron ingresar",
+          "link": "https://www.lanacion.com.ar/economia/el-cobre-gana-peso-en-el-rigi-ya-son-seis-los-proyectos-que-pidieron-ingresar-nid24122026/",
+          "resumen": "First Quantum presentó la solicitud para desarrollar Taca Taca, a 3500 metros de altura; Vicuña, Los Azules, Agua Rica y PSJ Cobre Mendocino ya tienen el aval oficial, mientras que El Pachón sigue en evaluación",
+          "fuente": "La Nación"
+        },
+        {
+          "titulo": "Lo que se dice en las mesas: el Gobierno cierra el año como si hubiera ganado el Gordo y la city hace sus apuestas",
+          "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-gobierno-cierra-el-ano-como-si-hubiera-ganado-el-gordo-y-la-city-hace-sus-apuestas-n6359319",
+          "resumen": "El mercado busca aprovechar las próximas dos mini semanas de operaciones. Muchas posiciones ya cerradas a la espera del 2027. Uno que otro ajuste, pero no grandes decisiones.",
           "fuente": "Ámbito"
-        },
-        {
-          "titulo": "¿Hay bancos y Bolsa el 24 y 31 de diciembre?: qué se sabe y cuáles serán los horarios",
-          "link": "https://www.clarin.com/economia/bancos-bolsa-24-31-diciembre-sabe-horarios_0_9FYqS3YwQt.html",
-          "resumen": "El Banco Central no cedió al pedido de La Bancaria y, aunque con algunas restricciones en algunas operaciones, mantuvo el jueves como día laborable.",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "La Rural celebró el fallo de la Corte Suprema por el predio de Palermo, pero aún queda una disputa judicial pendiente",
-          "link": "https://www.lanacion.com.ar/economia/campo/la-rural-celebro-el-fallo-de-la-corte-suprema-por-el-predio-de-palermo-pero-aun-queda-una-disputa-nid23122026/",
-          "resumen": "La Sociedad Rural Argentina celebró la decisión de la Corte Suprema que puso fin a la causa penal por la venta del predio de Palermo; aún resta que la Justicia se pronuncie sobre la validez del decreto de 2012 que anuló la operación",
-          "fuente": "La Nación"
         }
       ]
     },
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Volver al colchón: Europa recomienda guardar dinero en efectivo por el riesgo de ciberataques a bancos",
-          "link": "https://www.clarin.com/mundo/volver-colchon-europa-recomienda-guardar-dinero-efectivo-riesgo-ciberataques-bancos_0_AsfqVtTCHY.html",
-          "resumen": "El Banco Central Europeo lanzó una advertencia por los crecientes episodios de hackeos a entidades y sitios que guardan información delicada. Las herramientas de Inteligencia Artificial logran cada vez más sortear las barreras de…",
+          "titulo": "Transición en España: \"Remigrar\", el término que Vox puso de moda",
+          "link": "https://www.clarin.com/mundo/transicion-espana-remigrar-termino-vox-puso-moda_0_hni8R8AjHC.html",
+          "resumen": "El concepto extremista surgido en Europa busca instalarse en la agenda política española como una exigencia central del partido de ultraderecha para apoyar la investidura de Alberto Núñez Feijóo. La propuesta abarca la deportación masiva…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "La sequía provocada por El Niño se agrava en las islas del Pacífico",
-          "link": "https://www.lanacion.com.ar/el-mundo/la-sequia-provocada-por-el-nino-se-agrava-en-las-islas-del-pacifico-nid23122026/",
-          "resumen": "Países como Australia y Nueva Zelanda están enviando buques con misiones de ayuda ante la escasez de agua",
+          "titulo": "Caos en los aeropuertos y apagones: las tormentas y las inundaciones complican la Navidad en EE.UU.",
+          "link": "https://www.lanacion.com.ar/estados-unidos/caos-en-los-aeropuertos-y-apagones-las-tormentas-y-las-inundaciones-complican-la-navidad-en-eeuu-nid24122026/",
+          "resumen": "Más de 10.000 vuelos sufrieron retrasos en todo el país en la noche del miércoles y más de 700 fueron cancelados en las últimas horas",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Paraguay declaró la catástrofe climática por El Niño: el agua llegó hasta la puerta de la Casa de Gobierno en Asunción",
-          "link": "https://www.clarin.com/mundo/paraguay-declaro-catastrofe-climatica-nino-agua-llego-puerta-casa-gobierno-asuncion_0_CZQerdK09m.html",
-          "resumen": "La medida es por 120 días prorrogables y permite el pleno uso de los recursos militares para ayudar en zonas más afectadas. La crecida, la más importante en 121 años, afectó instalaciones de la Biblioteca y Archivo Central del Congreso…",
+          "titulo": "Un boxeador argentino atropelló y mató a un vendedor ambulante en Brasil: manejaba alcoholizado y sin licencia",
+          "link": "https://www.clarin.com/mundo/boxeador-argentino-atropello-mato-vendedor-ambulante-brasil-manejaba-alcoholizado-licencia_0_qhyPCtgNy1.html",
+          "resumen": "El accidente ocurrió en la ciudad costera de Guarujá, en San Pablo. Mariano Rico (29) perdió el control de su auto e invadió la ciclovía por la que iba Ednaldo Paulo da Silva (48), quien murió en el acto.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "La NASA prepara caminatas espaciales de emergencia para reparar una falla en la Estación Espacial Internacional",
-          "link": "https://www.lanacion.com.ar/el-mundo/la-nasa-prepara-caminatas-espaciales-de-emergencia-para-reparar-una-falla-en-la-estacion-espacial-nid23122026/",
-          "resumen": "Dos astronautas deberán reemplazar una bomba del sistema de refrigeración durante Navidad y podría ser necesaria una tercera intervención; la agencia aseguró que los siete tripulantes están a salvo",
+          "titulo": "“Una vista majestuosa”: la emoción de Reid Wiseman al observar la Tierra desde el espacio",
+          "link": "https://www.lanacion.com.ar/el-mundo/una-vista-majestuosa-la-emocion-de-reid-wiseman-al-observar-la-tierra-desde-el-espacio-nid23122026/",
+          "resumen": "Se trató de un mensaje mientras realizaban la misión, antes de que la tripulación pierda la conexión con el planeta durante 40 minutos",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Rusia y Ucrania se preparan para las treguas navideñas bajo las bombas y ataques con drones",
-          "link": "https://www.clarin.com/mundo/rusia-ucrania-preparan-treguas-navidenas-bombas-ataques-drones_0_vmRghH6F7s.html",
-          "resumen": "La ofensiva no cesa pese al acuerdo para un alto el fuego durante Navidad y Año Nuevo. Europa está en alerta porque los ataques rusos se extienden y no hay ninguna señal de un posible fin de la guerra que ya lleva casi cinco años.",
+          "titulo": "Atentado suicida en un funeral: al menos 27 muertos y decenas de heridos en una aldea de Pakistán",
+          "link": "https://www.clarin.com/mundo/atentado-suicida-funeral-27-muertos-decenas-heridos-aldea-pakistan_0_pSytTFkv2g.html",
+          "resumen": "El atacante hizo detonar un chaleco con explosivos en la despedida de un vecino de Qambar Khel, cerca del límite con Afganistán. Las autoridades apuntaron al Talibán paquistaní, pero el grupo extremista se desvinculó del atentado y lo…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "San Lorenzo no tiene paz: Marcelo Culotta tuvo que salir a desmentir su renuncia, y apuntó contra Lammens y Tinelli por la crisis del club",
-          "link": "https://www.clarin.com/deportes/san-lorenzo-paz-marcelo-culotta-salir-desmentir-renuncia-apunto-lammens-tinelli-crisis-club_0_SamstUPnaj.html",
-          "resumen": "El presidente del Ciclón brindó una entrevista en la que negó su salida. Asumió su cargo en el mes de junio y enfrenta una situación económica límite. \"Tendrían que pedir perdón de acá al final de sus días\", dijo sobre los exdirigentes.",
+          "titulo": "Hallaron muerto en Santa Fe al ex piloto de TC Pista Ricardo Degoumois, a los 27 años",
+          "link": "https://www.clarin.com/deportes/hallaron-muerto-santa-fe-ex-piloto-tc-pista-ricardo-degoumois-27-anos_0_ncZMqtz1sl.html",
+          "resumen": "Consagrado en la Fórmula Metropolitana y con pasos destacados por el TC Mouras y TC Pista, el deportista compitió en los 1.000 Kilómetros de Buenos Aires. En paralelo a su trayectoria deportiva, completó sus estudios universitarios y…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "La intimidad del festejo de Carlos Tevez por su aniversario de casado con Vanesa Mansilla: estilo cowboy y baile con cumbia",
-          "link": "https://www.lanacion.com.ar/deportes/la-intimidad-del-festejo-de-carlos-tevez-por-su-aniversario-de-casado-con-vanesa-mansilla-estilo-nid23122026/",
-          "resumen": "El “Apache” celebró los 10 años de matrimonio con una reunión familiar donde todos se vistieron de vaqueros",
+          "titulo": "Gustavo Álvarez fue presentado en Independiente: su idea de juego y el desafío de devolverle la ilusión al Rojo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/gustavo-alvarez-fue-presentado-en-independiente-su-idea-de-juego-y-el-desafio-de-devolverle-la-nid24122026/",
+          "resumen": "“Siento el protagonismo”, dijo el entrenador de 54 años; se refirió a la salida de Rodrigo Rey y trazó sus primeros objetivos",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Increíble coincidencia en el fixture del Apertura: el clásico Newell's - Central el día del cumple de Di María",
-          "link": "https://www.ole.com.ar/rosario-central/increible-coincidencia-fixture-calendario-sorteo-apertura-clasico-newells-rosario-central-dia-cumpleanos-dimaria_0_RTFGDcfn3S.html",
-          "resumen": "El primer derbi rosarino del 2027 quedó pautado para el 14 de febrero, cuando Angelito cumplirá 39 años. Está invicto desde su regreso y le hizo dos goles en 3 PJ.",
+          "titulo": "Argentina hizo historia en el circuito challenger 2026 y Facundo Díaz Acosta fue el gran protagonista",
+          "link": "https://www.ole.com.ar/tenis/argentina-tenis-historia-circuito-challenger-2026-facundo-diaz-acosta-maximo-ganador_0_qTIuR88JCY.html",
+          "resumen": "Con 24 títulos, el tenis nacional estableció un nuevo récord en una temporada y tuvo en el porteño a su máximo ganador, con seis consagraciones.",
           "fuente": "Olé"
         },
         {
-          "titulo": "\"An icon in tears\": las lágrimas de Martín Palermo en la cancha de Boca dieron la vuelta al mundo",
-          "link": "https://www.clarin.com/deportes/an-icon-in-tears-lagrimas-martin-palermo-cancha-boca-dieron-vuelta-mundo_0_KYZDXjSwtv.html",
-          "resumen": "La despedida de Carlos Tevez en la Bombonera tuvo un momento cumbre que conmovió al planeta fútbol. El amor del pueblo xeneize por su máximo goleador histórico llegó con una ovación inolvidable. \"Quince años después, todavía lo es todo…",
+          "titulo": "Quién es Aldo Arcángel Osorio, el ex goleador que admitió haber mantenido una \"linda relación\" con Victoria Villarruel",
+          "link": "https://www.clarin.com/deportes/aldo-arcangel-osorio-ex-goleador-admitio-mantenido-linda-relacion-victoria-villarruel_0_wCX48nrjaq.html",
+          "resumen": "Jugó en diferentes clubes del fútbol argentino, en el Ascenso y en Primera. El exfutbolista, quien también se desempeñó en el exterior, contó: \"Fuimos a ver a Los Piojos a un recital en La Plata\".",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Franco Colapinto salió a andar en bicicleta por San Andrés de Giles y tuvo un gran gesto con una kiosquera",
-          "link": "https://www.lanacion.com.ar/deportes/franco-colapinto-salio-a-andar-en-bicicleta-por-san-andres-de-giles-y-tuvo-un-gran-gesto-con-una-nid22122026/",
-          "resumen": "El piloto de Alpine aprovechó su estadía en el país para realizar una de sus actividades favoritas y le regaló a una vecina una foto única; los detalles en la nota",
+          "titulo": "Richarlison deja Tottenham y se va a jugar al Trabzonspor de Turquía, luego de un largo conflicto",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/richarlison-deja-tottenham-y-se-va-a-jugar-al-trabzonspor-de-turquia-luego-de-un-largo-conflicto-nid24122026/",
+          "resumen": "El delantero brasileño, que estaba en conflicto con el club inglés, fue traspasado por 8 millones de euros",
           "fuente": "La Nación"
         }
       ]
