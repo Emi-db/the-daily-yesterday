@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "24 de diciembre de 2026",
-    "generada": "16:54",
+    "fecha": "25 de diciembre de 2026",
+    "generada": "16:55",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-            "link": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
-            "resumen": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros.",
+            "titulo": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+            "link": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
+            "resumen": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "La creciente amenaza rusa plantea a Polonia el dilema de cómo responder",
-            "link": "https://elpais.com/internacional/2026-12-24/la-creciente-amenaza-rusa-plantea-a-polonia-el-dilema-de-como-responder.html",
-            "resumen": "El temor a que se produzcan víctimas mortales aviva el debate sobre las medidas disuasorias y los límites de la defensa antiaérea de la OTAN",
+            "titulo": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+            "link": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+            "resumen": "A las puertas del quinto aniversario de la invasión, los ataques del Kremlin han matado al menos a 3.305 ucranios civiles entre enero y noviembre de 2026",
             "fuente": "El País"
           },
           {
-            "titulo": "Navidad antes de tiempo en Brasil: los trabajadores tienen ahora derecho a dos días de descanso a la semana",
-            "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-navidad-antes-de-tiempo-en-brasil-los-trabajadores-tienen-ahora-derecho-a-dos-d%C3%ADas-de-descanso-a-la-semana",
-            "resumen": "Desde el 16 de diciembre, Brasil limita la semana laboral a 42 horas y garantiza dos días de descanso, sin reducción salarial. En Río de Janeiro, esta reforma histórica llega en plena fiebre de las compras navideñas. Entre la esperanza de…",
+            "titulo": "Ucrania y Rusia se acusan mutuamente de violar el cese el fuego de Navidad",
+            "link": "https://www.france24.com/es/video/20261225-ucrania-y-rusia-se-acusan-mutuamente-de-violar-el-cese-el-fuego-de-navidad",
+            "resumen": "Los soldados tienen un respiro en la línea de frente por la tregua navideña entre Ucrania y Rusia. A pesar del cese el fuego, al sur del territorio ucraniano los militares reportan la presencia de drones y al oeste del país los servicios…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años",
-            "link": "https://www.bbc.com/mundo/watch/cwzdd1dzdlzjo?at_medium=RSS&at_campaign=rss",
-            "resumen": "¿Te imaginas invitar a un desconocido a pasar la Navidad en tu casa y que nunca más se vaya? Eso le pasó a una joven pareja británica. No te pierdas el primer episodio de nuestro video podcast Escucha BBC Mundo.",
+            "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
+            "link": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
+            "resumen": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Explosión en la fábrica de TNT en Serbia: qué se sabe hasta ahora",
-            "link": "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
-            "resumen": "Los servicios de inteligencia de EE UU apuntan a una operación de Rusia, según ‘The New York Times’, pero la Fiscalía serbia todavía no descarta que se trate de una negligencia industrial",
+            "titulo": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
+            "link": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html",
+            "resumen": "La mandataria advierte de “las persistentes interferencias” de Moscú en la región, y cree que la integración en la UE sería una oportunidad para consolidar la democracia en su país",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
-            "link": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
-            "resumen": "El crecimiento del empleo y los salarios, junto al efecto de la inflación, impulsa los ingresos por el impuesto de la renta hasta un nuevo máximo histórico",
+            "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
+            "link": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+            "resumen": "Navarra confía en su autogobierno para preservar los límites, mientras Cataluña y el País Vasco estudian alternativas ante la posible derogación por PP y Vox",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
-            "link": "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
-            "resumen": "La cesta navideña sube un 6,8%, según la OCU, y los consumidores recortan invitados y ajustan compras mientras el gasto medio en las fiestas ronda los 818 euros",
+            "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
+            "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+            "resumen": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Booking, entre otras",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
-            "link": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
-            "resumen": "Los tres diputados que demandaron al Banco de España denuncian que nueve meses después del fallo del Supremo aún no han recibido la documentación",
+            "titulo": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+            "link": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
+            "resumen": "Telefónica, Orange y Vodafone amplían sus catálogos más allá de los móviles como facturación alternativa ante el escaso margen de la conectividad",
             "fuente": "El País"
           }
         ]
@@ -78,9 +78,9 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
-            "titulo": "Dos tumbas excepcionales apuntan al poder de las mujeres en la sociedad que levantó los dólmenes de Antequera hace 5.000 años",
-            "link": "https://elpais.com/ciencia/2026-12-24/dos-tumbas-excepcionales-apuntan-al-poder-de-las-mujeres-en-la-sociedad-que-levanto-los-dolmenes-de-antequera-hace-5000-anos.html",
-            "resumen": "Un estudio internacional desvela que los pobladores de la zona, ahora un yacimiento Patrimonio de la Humanidad, apenas la abandonaban hace 5.000 años, ni siquiera para intercambiar ganado",
+            "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+            "link": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+            "resumen": "Un estudio en ‘Science’ con 13 modelos muestra que la inteligencia artificial abandona la recomendación más segura en el 82,6% de las conversaciones en cuanto el enfermo protesta. En los casos de urgencia, lo hicieron siempre",
             "fuente": "El País"
           },
           {
@@ -90,21 +90,21 @@ const EDICION_MUNDO = {
             "fuente": "El País"
           },
           {
+            "titulo": "Dos tumbas excepcionales apuntan al poder de las mujeres en la sociedad que levantó los dólmenes de Antequera hace 5.000 años",
+            "link": "https://elpais.com/ciencia/2026-12-24/dos-tumbas-excepcionales-apuntan-al-poder-de-las-mujeres-en-la-sociedad-que-levanto-los-dolmenes-de-antequera-hace-5000-anos.html",
+            "resumen": "Un estudio internacional desvela que los pobladores de la zona, ahora un yacimiento Patrimonio de la Humanidad, apenas la abandonaban hace 5.000 años, ni siquiera para intercambiar ganado",
+            "fuente": "El País"
+          },
+          {
             "titulo": "La NASA improvisa una reparación navideña de emergencia: los astronautas intentarán arreglar la avería desde el exterior de la Estación Espacial",
             "link": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html",
             "resumen": "La caída del sistema de refrigeración obliga a poner en marcha un paseo espacial que normalmente se prepara con semanas de antelación",
             "fuente": "El País"
           },
           {
-            "titulo": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
-            "link": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
-            "resumen": "El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "¿Por qué hay pandas completamente blancos? El hallazgo de dos ejemplares plantea un misterio genético",
-            "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-23/por-que-hay-pandas-completamente-blancos-el-hallazgo-de-dos-ejemplares-abre-un-misterio-genetico.html",
-            "resumen": "Científicos documentan por primera vez la llegada a la edad adulta de un macho de unos nueve años y la aparición de una cría, los dos sin la franja negra, avistados en una reserva natural en China",
+            "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+            "link": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+            "resumen": "El volumen y el tamaño de los ataques han puesto en alerta a empresas y gobiernos. El Ejecutivo federal deshabilitará algunas páginas durante las fiestas en pleno proceso legislativo para proteger las infraestructuras críticas",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "El Barça de Flick enamora: las claves del éxito",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266494/barca-flick-enamora-claves-exito.html",
-            "resumen": "Casi en el ecuador de su tercera temporada al frente del banquillo azulgrana, Hansi Flick ha logrado consolidar su proyecto deportivo en el Barça . El técnico alemán se marchó de vacaciones navideñas con la satisfacción de ver que su…",
+            "titulo": "Raphinha: \"Yo también sueño con la Champions y con ganarlo todo\"",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266653/raphinha-sueno-champions.html",
+            "resumen": "Raphinha es la gran revelación del Barça 2026-2027 . Resulta curioso que sea así a sus 30 años pero es la pura realidad. Y es que tras el frustrado fichaje de Julián Alvarez , Hansi Flick decidió apostar por él como ‘nueve’ titular. Ya lo…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Hansi Flick cierra un gran 2026 nominado a mejor entrenador del mes",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266626/hansi-flick-cierra-gran-2026-nominado-mejor-entrenador-mes.html",
-            "resumen": "Como dice el refranero popular, 'el pescado ya está vendido' este 2026. El pasado fin de semana se cerró el telón de LaLiga con la jornada 17 del campeonato liguero y el FC Barcelona dice adiós al 2026 en lo alto de la clasificación con…",
+            "titulo": "Raphinha, camino de batir varios récords históricos con su ritmo goleador",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266620/raphinha-camino-batir-records-historicos-ritmo-goleador.html",
+            "resumen": "“Superar los 50 goles de Messi no es una locura”. Lo confesó Raphinha con todo el respeto del mundo en la exclusiva sesión de fotos para Mundo Deportivo para celebrar una Navidad que contempla al brasileño como incontestable líder de la…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,16 +147,16 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 24, 2026",
-    "generada": "16:54",
+    "fecha": "December 25, 2026",
+    "generada": "16:55",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Ukraine and European allies call for 48-hour truce to extend into January",
-            "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-            "resumen": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+            "titulo": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
             "fuente": "BBC"
           },
           {
@@ -166,15 +166,15 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "The Chilean Mining Town Swallowed Up by Its Own Success",
-            "link": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
-            "resumen": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
+            "titulo": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+            "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+            "resumen": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-            "resumen": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+            "titulo": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+            "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+            "resumen": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
             "fuente": "BBC"
           },
           {
@@ -201,9 +201,9 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
-            "link": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
-            "resumen": "“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.",
+            "titulo": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+            "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+            "resumen": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
             "fuente": "N.Y. Times"
           },
           {
@@ -224,9 +224,9 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-            "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+            "titulo": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+            "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+            "resumen": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
             "fuente": "BBC"
           },
           {
@@ -242,15 +242,15 @@ const EDICION_MUNDO = {
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-            "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+            "titulo": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+            "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+            "resumen": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Best of 2026: The incredible science of the sleeping brain – podcast",
-            "link": "https://www.theguardian.com/science/audio/2026/dec/24/best-of-2026-the-incredible-science-of-the-sleeping-brain-podcast",
-            "resumen": "It remains a fascinating mystery: is sleep’s purpose rest and relaxation, memory consolidation or cognitive processing? In the past 15 years, scientists identified another possible function – waste disposal. In 2012, the neuroscientist…",
+            "titulo": "Fear among doctors after AI found to abandon medical advice as patients push back",
+            "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+            "resumen": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Barry to remain with England as Ipswich move off",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+            "titulo": "66 goals in 10 games - the most remarkable day in English football history?",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+            "resumen": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
             "fuente": "BBC"
           },
           {
-            "titulo": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
-            "link": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander",
-            "resumen": "Oklahoma City looked poised to dominate the NBA for years. Their spectacular run of bad luck is a sobering reminder of the physical cost of today’s game The scariest thing about the play in which the side of Ajay Mitchell’s knee caved in…",
+            "titulo": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+            "link": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+            "resumen": "A Christmas Day win would put the Rams level with Seattle in the race for the NFC’s final wildcard spot. Defeat would all but end their playoff hopes Super Bowl prequels, looks into thrilling post-Christmas futures, 49ers v Chiefs. It all…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "How England might reshuffle with Tribe 'in isolation' after illness",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
+            "titulo": "Take on BBC Sport's Christmas crossword",
+            "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+            "resumen": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
             "fuente": "BBC"
           },
           {
-            "titulo": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
-            "link": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-            "resumen": "Marcus Christenson and Suzanne Wrack answered your questions on who was too high, who was too low and who just missed out. The top 100 male players for 2026 The top 100 female players for 2026 Andy writes by email : Interested to see your…",
+            "titulo": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+            "link": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+            "resumen": "YouTuber-turned-boxer knocked out cold in sixth Anthony Joshua, Yamine Lamal watch from ringside Britain’s Cameron beats Mayer again to retain title In pictures: Jake Paul’s Christmas knockout nightmare Jake Paul’s second career as a…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+            "titulo": "The 26 best sports photos of 2026 - and the stories behind them",
+            "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+            "resumen": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
             "fuente": "BBC"
           }
         ]

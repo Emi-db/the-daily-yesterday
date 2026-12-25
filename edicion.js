@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "24 de diciembre de 2026",
-  "generada": "16:54",
+  "fecha": "25 de diciembre de 2026",
+  "generada": "16:55",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "El costo de la política municipal: casi $ 30 millones por mes por concejal y diferencias de hasta 56 veces entre ciudades",
-          "link": "https://www.clarin.com/politica/costo-politica-municipal-30-millones-mes-concejal-diferencias-56-veces-ciudades_0_LKwZAdtKGq.html",
-          "resumen": "Un informe de la Fundación Libertad relevó los presupuestos de los concejos deliberantes de 73 municipios del país, que en 2026 destinaron partidas por más de $449.000 millones a sus legislaturas. Río Gallegos, Formosa y Ushuaia encabezan…",
+          "titulo": "La Justicia confirmó el procesamiento de Juan Grabois por la toma del Instituto Perón y puede ir a juicio oral",
+          "link": "https://www.clarin.com/politica/justicia-confirmo-procesamiento-juan-grabois-toma-instituto-peron-puede-ir-juicio-oral_0_jui5AJMi8b.html",
+          "resumen": "Lo ratificó la Cámara de Casación y el diputado nacional quedó al borde del juicio. Está acusado de los delitos de violación de domicilio y por resistencia a la autoridad.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
-          "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+          "titulo": "Milei aseguró que la inflación se acerca a su “inevitable final” y pidió reafirmar el rumbo en 2027",
+          "link": "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/",
+          "resumen": "“Argentinos, habiendo terminado nuestro tercer año de gestión, quiero decirles gracias”, dijo en un video compartido en las redes sociales por el influencer libertario Iñaki Gutiérrez",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Milei pasará la Nochebuena y la Navidad en Olivos, sin actos ni agenda oficial",
-          "link": "https://www.infobae.com/politica/2026/12/24/milei-pasara-la-nochebuena-y-la-navidad-en-olivos-sin-actos-ni-agenda-oficial/",
-          "resumen": "El Presidente se quedará en su Residencia con un grupo reducido. Los funcionarios tienen vía libre para tomarse un descanso en las fiestas y durante enero. El único viaje confirmado por el Ejecutivo hasta el momento es al Foro Económico…",
+          "titulo": "En su saludo por Navidad, Milei dijo que la inflación se aproxima a su “inevitable final” y realizó una arenga con tono electoral",
+          "link": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/",
+          "resumen": "El jefe de Estado grabó un mensaje en video para los argentinos en el cual se refirió a sus primeros tres años de gestión y anticipó que el 2027 será el año \"más importante de la historia\" para la Argentina",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa",
-          "link": "https://www.clarin.com/politica/nueva-encuesta-midio-20-politicos-top-terminaron-record-imagen-negativa_0_CodZoYjfEZ.html",
-          "resumen": "Es el último estudio nacional de la Universidad de San Andrés. Evaluó a siete dirigentes del oficialismo y 13 de la oposición. Quién fue la única con un rechazo menor al 50%.",
+          "titulo": "Javier Milei habilitó las vacaciones de sus ministros: pidió \"razonabilidad\" y él y Karina seguirán activos durante el verano",
+          "link": "https://www.clarin.com/politica/javier-milei-habilito-vacaciones-ministros-pidio-razonabilidad-karina-seguiran-activos-verano_0_ZAlNn9WtdK.html",
+          "resumen": "No hubo restricciones de destinos y la mayoría se se iría en enero. El gabinete fija el objetivo en las sesiones extraordinarias de febrero y en la carrera electoral.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "En su mensaje de fin de año, Macri dijo que Pro debe ser el “garante” del cambio, pero evitó anticipar la estrategia electoral de 2027",
-          "link": "https://www.lanacion.com.ar/politica/en-su-mensaje-de-fin-de-ano-macri-dijo-que-pro-debe-ser-el-garante-del-cambio-pero-evito-anticipar-nid24122026/",
-          "resumen": "El expresidente mantuvo la postura ambigua y evitó hablar sobre la candidatura de Lacunza o un eventual acuerdo con Milei; crece la tensión interna por el futuro de su partido",
+          "titulo": "Acuerdistas versus autonomistas: se profundiza la grieta en Pro ante el juego ambiguo de Macri rumbo a 2027",
+          "link": "https://www.lanacion.com.ar/politica/acuerdistas-versus-autonomistas-se-profundiza-la-grieta-en-pro-ante-el-juego-ambiguo-de-macri-rumbo-nid25122026/",
+          "resumen": "Quienes promueven una alianza con La Libertad Avanza se enfrentan a los que pugnan por una candidatura propia del partido; los apoyos y rechazos que cosecha la postulación de Hernán Lacunza",
           "fuente": "La Nación"
         }
       ]
@@ -42,34 +42,34 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "Después de un reclamo del gremio, el BCRA dio asueto para el 31 de diciembre y no abrirán los bancos",
-          "link": "https://www.clarin.com/economia/despues-reclamo-gremio-bcra-dio-asueto-31-diciembre-abriran-bancos_0_ReGzWcFSDB.html",
-          "resumen": "Este jueves las sucursales tienen atención al público con horarios reducidos. El próximo jueves no habrá actividad. El directorio del organismo oficializó la disposición mediante una comunicación formal dirigida a todo el sistema…",
+          "titulo": "Consumo masivo: la \"sintonía fina\" que preparan las empresas para recuperar rentabilidad en 2027, sin boom de ventas",
+          "link": "https://www.clarin.com/economia/consumo-masivo-sintonia-fina-preparan-empresas-recuperar-rentabilidad-2027-boom-ventas_0_DRzPvyY3go.html",
+          "resumen": "Hoy esa cifra se mueve entre 3% y 5% y pretenden estar lo más cerca posible de un 10%. Los movimientos que harán para mejorar el rendimiento, sin achicar personal.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 24 de diciembre",
-          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid24122026/",
-          "resumen": "La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1705 para la misma operación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 25 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid25122026/",
+          "resumen": "En pleno feriado por Navidad, las divisas mantienen los valores de la última jornada hábil; cuándo se reanudan las operaciones",
           "fuente": "La Nación"
         },
         {
-          "titulo": "El Banco Central lanzó una moneda especial de las Cataratas del Iguazú: cuánto cuesta y cómo comprarla",
-          "link": "https://www.clarin.com/economia/banco-central-lanzo-moneda-especial-cataratas-iguazu-cuesta-comprarla_0_ptcy2MtDNO.html",
-          "resumen": "Será de plata y saldrán a la venta 2.500 ejemplares. Se podrá adquirir de manera presencial en la sede del banco o con envío a domicilio.",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El cobre gana peso en el RIGI: ya son seis los proyectos que pidieron ingresar",
-          "link": "https://www.lanacion.com.ar/economia/el-cobre-gana-peso-en-el-rigi-ya-son-seis-los-proyectos-que-pidieron-ingresar-nid24122026/",
-          "resumen": "First Quantum presentó la solicitud para desarrollar Taca Taca, a 3500 metros de altura; Vicuña, Los Azules, Agua Rica y PSJ Cobre Mendocino ya tienen el aval oficial, mientras que El Pachón sigue en evaluación",
-          "fuente": "La Nación"
-        },
-        {
-          "titulo": "Lo que se dice en las mesas: el Gobierno cierra el año como si hubiera ganado el Gordo y la city hace sus apuestas",
-          "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-gobierno-cierra-el-ano-como-si-hubiera-ganado-el-gordo-y-la-city-hace-sus-apuestas-n6359319",
-          "resumen": "El mercado busca aprovechar las próximas dos mini semanas de operaciones. Muchas posiciones ya cerradas a la espera del 2027. Uno que otro ajuste, pero no grandes decisiones.",
+          "titulo": "Bienes Personales: qué pasa con los dólares y las inversiones al 31 de diciembre y qué mirar antes del cierre",
+          "link": "https://www.ambito.com/economia/bienes-personales-que-pasa-los-dolares-y-las-inversiones-al-31-diciembre-y-que-mirar-antes-del-cierre-n6359691",
+          "resumen": "Qué activos están alcanzados, cuáles pueden quedar exentos y por qué reacomodar los ahorros a último momento no siempre conviene. Los detalles, en la nota.",
           "fuente": "Ámbito"
+        },
+        {
+          "titulo": "Antes de fin de año, el BCRA reforzó la intervención en el dólar futuro y la cobertura cambiaria alcanzó un récord en casi tres años",
+          "link": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
+          "resumen": "El organismo reforzó ventas en este mercado el mes pasado, en medio de la disparada del riesgo país y un salto de 5% del dólar. Entre contratos de dólar futuro y bonos atados al tipo de cambio, hay en manos del mercado más de US$ 17.000…",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Vacaciones de verano 2027: cómo conviene pagar en el exterior y qué errores evitar para gastar menos",
+          "link": "https://www.lanacion.com.ar/economia/vacaciones-de-verano-2027-como-conviene-pagar-en-el-exterior-y-que-errores-evitar-para-gastar-menos-nid25122026/",
+          "resumen": "Usar las tarjetas con dólares propios puede resultar más económico que las billeteras digitales, aunque la diferencia depende de la cotización aplicada; las claves para evitar recargos innecesarios",
+          "fuente": "La Nación"
         }
       ]
     },
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Transición en España: \"Remigrar\", el término que Vox puso de moda",
-          "link": "https://www.clarin.com/mundo/transicion-espana-remigrar-termino-vox-puso-moda_0_hni8R8AjHC.html",
-          "resumen": "El concepto extremista surgido en Europa busca instalarse en la agenda política española como una exigencia central del partido de ultraderecha para apoyar la investidura de Alberto Núñez Feijóo. La propuesta abarca la deportación masiva…",
+          "titulo": "Alerta en Europa: Finlandia confirmó que el proyectil derribado en su territorio era un misil ruso con explosivos",
+          "link": "https://www.clarin.com/mundo/alerta-europa-finlandia-confirmo-proyectil-derribado-territorio-misil-ruso-explosivos_0_LpWJhIqdp0.html",
+          "resumen": "Alexander Stubb sostuvo que el artefacto neutralizado por aviones de combate era con alta probabilidad un proyectil Kh-101 cargado con explosivos. El mandatario aclaró que no hay indicios de una agresión deliberada, aunque remarcó la…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Caos en los aeropuertos y apagones: las tormentas y las inundaciones complican la Navidad en EE.UU.",
-          "link": "https://www.lanacion.com.ar/estados-unidos/caos-en-los-aeropuertos-y-apagones-las-tormentas-y-las-inundaciones-complican-la-navidad-en-eeuu-nid24122026/",
-          "resumen": "Más de 10.000 vuelos sufrieron retrasos en todo el país en la noche del miércoles y más de 700 fueron cancelados en las últimas horas",
+          "titulo": "Horror en Punta del Este: una balacera en la rambla dejó un muerto y dos heridos en pleno inicio de temporada",
+          "link": "https://www.lanacion.com.ar/el-mundo/horror-en-punta-del-este-una-balacera-en-la-rambla-dejo-un-muerto-y-dos-heridos-en-pleno-inicio-de-nid25122026/",
+          "resumen": "El ataque ocurrió a la salida de los boliches del puerto durante los festejos de Navidad; la víctima tenía 24 años y recibió dos disparos en la espalda; hay dos detenidos",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Un boxeador argentino atropelló y mató a un vendedor ambulante en Brasil: manejaba alcoholizado y sin licencia",
-          "link": "https://www.clarin.com/mundo/boxeador-argentino-atropello-mato-vendedor-ambulante-brasil-manejaba-alcoholizado-licencia_0_qhyPCtgNy1.html",
-          "resumen": "El accidente ocurrió en la ciudad costera de Guarujá, en San Pablo. Mariano Rico (29) perdió el control de su auto e invadió la ciclovía por la que iba Ednaldo Paulo da Silva (48), quien murió en el acto.",
+          "titulo": "Panorama Internacional: Lula da Silva, el gran equilibrista",
+          "link": "https://www.clarin.com/mundo/panorama-internacional-lula-da-silva-gran-equilibrista_0_8N9YzxPvfs.html",
+          "resumen": "El mandatario relevó la cúpula diplomática entregando la cancillería al núcleo duro ideológico del PT, una mudanza que busca atemperar un giro clave en su cuarto gobierno que, por primera vez, designa a un ministro de Hacienda que no…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "“Una vista majestuosa”: la emoción de Reid Wiseman al observar la Tierra desde el espacio",
-          "link": "https://www.lanacion.com.ar/el-mundo/una-vista-majestuosa-la-emocion-de-reid-wiseman-al-observar-la-tierra-desde-el-espacio-nid23122026/",
-          "resumen": "Se trató de un mensaje mientras realizaban la misión, antes de que la tripulación pierda la conexión con el planeta durante 40 minutos",
+          "titulo": "El dramático pedido de León XIV en Navidad: “Recuperemos la conciencia de lo que significa ser humanos y actuar con humanidad”",
+          "link": "https://www.lanacion.com.ar/el-mundo/el-dramatico-pedido-de-leon-xiv-en-navidad-recuperemos-la-conciencia-de-lo-que-significa-ser-humanos-nid25122026/",
+          "resumen": "En su tradicional mensaje al mundo, el Pontífice denunció la “oscuridad y el frío que padecen los niños en Ucrania, Gaza y Sudán”",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Atentado suicida en un funeral: al menos 27 muertos y decenas de heridos en una aldea de Pakistán",
-          "link": "https://www.clarin.com/mundo/atentado-suicida-funeral-27-muertos-decenas-heridos-aldea-pakistan_0_pSytTFkv2g.html",
-          "resumen": "El atacante hizo detonar un chaleco con explosivos en la despedida de un vecino de Qambar Khel, cerca del límite con Afganistán. Las autoridades apuntaron al Talibán paquistaní, pero el grupo extremista se desvinculó del atentado y lo…",
+          "titulo": "Los espectaculares shows de drones para celebrar la llegada de la Navidad en el mundo: Dubai y Hong Kong, impactantes",
+          "link": "https://www.clarin.com/mundo/espectaculares-shows-drones-celebrar-llegada-navidad-mundo-dubai-hong-kong-impactantes_0_f19JEHaKwM.html",
+          "resumen": "Unos 2.000 drones iluminaron el puerto de Victoria en la isla china. Se dibujaron varias imágenes alegóricas al festejo navideño. En Emiratos Árabes Unidos, Papá Noel le puso su gorro a la torre más alta del mundo, la Burj Khalifa con 828…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Hallaron muerto en Santa Fe al ex piloto de TC Pista Ricardo Degoumois, a los 27 años",
-          "link": "https://www.clarin.com/deportes/hallaron-muerto-santa-fe-ex-piloto-tc-pista-ricardo-degoumois-27-anos_0_ncZMqtz1sl.html",
-          "resumen": "Consagrado en la Fórmula Metropolitana y con pasos destacados por el TC Mouras y TC Pista, el deportista compitió en los 1.000 Kilómetros de Buenos Aires. En paralelo a su trayectoria deportiva, completó sus estudios universitarios y…",
+          "titulo": "El regalo de Navidad más especial para el Colo Barco y Yaz Jaureguy: anunciaron que serán padres por segunda vez",
+          "link": "https://www.clarin.com/deportes/regalo-navidad-especial-colo-barco-yaz-jaureguy-anunciaron-padres-segunda-vez_0_rZjUB3TDrM.html",
+          "resumen": "El futbolista de la Selección Argentina y la influencer compartieron la noticia a través de Instagram. Las postales familiares junto a su pequeña hija Gemma y las imágenes de la ecografía.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Gustavo Álvarez fue presentado en Independiente: su idea de juego y el desafío de devolverle la ilusión al Rojo",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/gustavo-alvarez-fue-presentado-en-independiente-su-idea-de-juego-y-el-desafio-de-devolverle-la-nid24122026/",
-          "resumen": "“Siento el protagonismo”, dijo el entrenador de 54 años; se refirió a la salida de Rodrigo Rey y trazó sus primeros objetivos",
+          "titulo": "Salomón Rondón desafía el DNI: hizo 23 goles en Pachuca, fue el goleador del año y quiere ser el máximo artillero de la historia del club",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/salomon-rondon-desafia-el-dni-hizo-23-goles-en-pachuca-fue-el-goleador-del-ano-y-quiere-ser-el-nid25122026/",
+          "resumen": "Con 37 años y 20 como profesional, el 9 venezolano tuvo los mejores registros de su carrera",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Argentina hizo historia en el circuito challenger 2026 y Facundo Díaz Acosta fue el gran protagonista",
-          "link": "https://www.ole.com.ar/tenis/argentina-tenis-historia-circuito-challenger-2026-facundo-diaz-acosta-maximo-ganador_0_qTIuR88JCY.html",
-          "resumen": "Con 24 títulos, el tenis nacional estableció un nuevo récord en una temporada y tuvo en el porteño a su máximo ganador, con seis consagraciones.",
+          "titulo": "La Navidad de Villa en Colombia: cantó con Blessd ante una multitud y repartió regalos en un barrio popular",
+          "link": "https://www.ole.com.ar/boca-juniors/navidad-solidaria-villa-colombia-canto-junto-popular-artista-colombiano-repartio-regalos_0_T1DlmeNjcP.html",
+          "resumen": "El delantero de Boca participó de varias jornadas solidarias durante sus vacaciones en Antioquia.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Quién es Aldo Arcángel Osorio, el ex goleador que admitió haber mantenido una \"linda relación\" con Victoria Villarruel",
-          "link": "https://www.clarin.com/deportes/aldo-arcangel-osorio-ex-goleador-admitio-mantenido-linda-relacion-victoria-villarruel_0_wCX48nrjaq.html",
-          "resumen": "Jugó en diferentes clubes del fútbol argentino, en el Ascenso y en Primera. El exfutbolista, quien también se desempeñó en el exterior, contó: \"Fuimos a ver a Los Piojos a un recital en La Plata\".",
+          "titulo": "El dolor de Lalo Maradona al recordar los últimos días de Diego y su reacción tras el fallo de la Justicia: “Ya no era mi hermano”",
+          "link": "https://www.clarin.com/deportes/dolor-lalo-maradona-recordar-ultimos-dias-diego-reaccion-fallo-justicia-hermano_0_OoUwDSRx8A.html",
+          "resumen": "El exfutbolista contó cómo vivió el deterioro de la salud del Diez y la desesperación que sentía la familia por no poder estar cerca de él. También consideró insuficientes las condenas a los seis profesionales de la salud y reclamó que se…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Richarlison deja Tottenham y se va a jugar al Trabzonspor de Turquía, luego de un largo conflicto",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/richarlison-deja-tottenham-y-se-va-a-jugar-al-trabzonspor-de-turquia-luego-de-un-largo-conflicto-nid24122026/",
-          "resumen": "El delantero brasileño, que estaba en conflicto con el club inglés, fue traspasado por 8 millones de euros",
+          "titulo": "Mundial femenino 2027: cuándo empieza, dónde se juega y qué se sabe de la selección argentina",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/mundial-femenino-2027-cuando-empieza-donde-se-juega-y-que-se-sabe-de-la-seleccion-argentina-nid25122026/",
+          "resumen": "El certamen se disputará a mediados de año en Sudamérica con la participación de 32 equipos; el fixture del torneo",
           "fuente": "La Nación"
         }
       ]
