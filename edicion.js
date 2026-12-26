@@ -1,39 +1,39 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "25 de diciembre de 2026",
-  "generada": "16:55",
+  "fecha": "26 de diciembre de 2026",
+  "generada": "15:57",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "La Justicia confirmó el procesamiento de Juan Grabois por la toma del Instituto Perón y puede ir a juicio oral",
-          "link": "https://www.clarin.com/politica/justicia-confirmo-procesamiento-juan-grabois-toma-instituto-peron-puede-ir-juicio-oral_0_jui5AJMi8b.html",
-          "resumen": "Lo ratificó la Cámara de Casación y el diputado nacional quedó al borde del juicio. Está acusado de los delitos de violación de domicilio y por resistencia a la autoridad.",
+          "titulo": "Milei, EN VIVO: un juez declaró inconstitucional la prohibición de incluir tasas municipales en las facturas de servicios",
+          "link": "https://www.clarin.com/politica/javier-milei-vivo-juez-federal-declaro-inconstitucional-resolucion-prohibe-incluir-tasas-municipales-facturas-servicios_0_VzPh3RrtCs.html",
+          "resumen": "Al contrario de la postura del ministro Luis Caputo, el magistrado cordobés Miguel Vaca Narvaja consideró que la Nación no tiene facultades para decirle a una cooperativa sujeta a la jurisdicción provincial cómo debe facturar.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Milei aseguró que la inflación se acerca a su “inevitable final” y pidió reafirmar el rumbo en 2027",
-          "link": "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/",
-          "resumen": "“Argentinos, habiendo terminado nuestro tercer año de gestión, quiero decirles gracias”, dijo en un video compartido en las redes sociales por el influencer libertario Iñaki Gutiérrez",
+          "titulo": "Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años",
+          "link": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
+          "resumen": "Con 1113 días de gestión, integra el reducido grupo de cinco funcionarios del área que superaron los 1000 días desde el regreso de la democracia; el respaldo de Milei, las diferencias con su paso por el macrismo y las dos caras del…",
           "fuente": "La Nación"
         },
         {
-          "titulo": "En su saludo por Navidad, Milei dijo que la inflación se aproxima a su “inevitable final” y realizó una arenga con tono electoral",
-          "link": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/",
-          "resumen": "El jefe de Estado grabó un mensaje en video para los argentinos en el cual se refirió a sus primeros tres años de gestión y anticipó que el 2027 será el año \"más importante de la historia\" para la Argentina",
+          "titulo": "Quién fue el primer invitado que recibió Javier Milei en la Quinta de Olivos durante Navidad",
+          "link": "https://www.infobae.com/politica/2026/12/26/quien-fue-el-primer-invitado-que-recibio-javier-milei-en-la-quinta-de-olivos-durante-navidad/",
+          "resumen": "El Presidente estuvo con el exdiputado Fernando Iglesias, embajador ante Bélgica y la Unión Europea. Los temas de conversación que abordaron",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Javier Milei habilitó las vacaciones de sus ministros: pidió \"razonabilidad\" y él y Karina seguirán activos durante el verano",
-          "link": "https://www.clarin.com/politica/javier-milei-habilito-vacaciones-ministros-pidio-razonabilidad-karina-seguiran-activos-verano_0_ZAlNn9WtdK.html",
-          "resumen": "No hubo restricciones de destinos y la mayoría se se iría en enero. El gabinete fija el objetivo en las sesiones extraordinarias de febrero y en la carrera electoral.",
+          "titulo": "Nueva encuesta: cómo está la pelea para gobernador en una de los provincias más anti K del país",
+          "link": "https://www.clarin.com/politica/nueva-encuesta-pelea-gobernador-provincias-anti-k-pais_0_BnoJJYgUWf.html",
+          "resumen": "Es un estudio de la consultora Isonomía. Evaluó las gestiones del Presidente y el mandatario local, más las imágenes de Milei, Cristina y Bullrich. También midió escenarios de intención de voto.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Acuerdistas versus autonomistas: se profundiza la grieta en Pro ante el juego ambiguo de Macri rumbo a 2027",
-          "link": "https://www.lanacion.com.ar/politica/acuerdistas-versus-autonomistas-se-profundiza-la-grieta-en-pro-ante-el-juego-ambiguo-de-macri-rumbo-nid25122026/",
-          "resumen": "Quienes promueven una alianza con La Libertad Avanza se enfrentan a los que pugnan por una candidatura propia del partido; los apoyos y rechazos que cosecha la postulación de Hernán Lacunza",
+          "titulo": "Elecciones 2027: sin PASO, prevén más candidatos, pero no menos polarización",
+          "link": "https://www.lanacion.com.ar/politica/elecciones-2027-sin-paso-preven-mas-candidatos-pero-no-menos-polarizacion-nid26122026/",
+          "resumen": "Especialistas consultados por LA NACION advierten que los cambios pueden multiplicar los postulantes sin que eso implique una mayor dispersión del voto; los ciudadanos tendrán menos información para decidir en primera vuelta",
           "fuente": "La Nación"
         }
       ]
@@ -42,34 +42,34 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "Consumo masivo: la \"sintonía fina\" que preparan las empresas para recuperar rentabilidad en 2027, sin boom de ventas",
-          "link": "https://www.clarin.com/economia/consumo-masivo-sintonia-fina-preparan-empresas-recuperar-rentabilidad-2027-boom-ventas_0_DRzPvyY3go.html",
-          "resumen": "Hoy esa cifra se mueve entre 3% y 5% y pretenden estar lo más cerca posible de un 10%. Los movimientos que harán para mejorar el rendimiento, sin achicar personal.",
+          "titulo": "¿Será 2027 un año electoral atípico como el que busca el gobierno?",
+          "link": "https://www.clarin.com/economia/2027-ano-electoral-atipico-busca-gobierno_0_TcPgcksewA.html",
+          "resumen": "Hay escenarios variados. Algunos prestan atención al rol del interior del país. Otros, a la mora de los hogares. El fabricante que le hace frente a los importados, entre los secretos empresarios.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 25 de diciembre",
-          "link": "https://www.lanacion.com.ar/economia/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid25122026/",
-          "resumen": "En pleno feriado por Navidad, las divisas mantienen los valores de la última jornada hábil; cuándo se reanudan las operaciones",
-          "fuente": "La Nación"
-        },
-        {
-          "titulo": "Bienes Personales: qué pasa con los dólares y las inversiones al 31 de diciembre y qué mirar antes del cierre",
-          "link": "https://www.ambito.com/economia/bienes-personales-que-pasa-los-dolares-y-las-inversiones-al-31-diciembre-y-que-mirar-antes-del-cierre-n6359691",
-          "resumen": "Qué activos están alcanzados, cuáles pueden quedar exentos y por qué reacomodar los ahorros a último momento no siempre conviene. Los detalles, en la nota.",
+          "titulo": "Plazo fijo en pesos: cuánto tengo que invertir antes de fin de año para ganar $100.000 en enero 2027",
+          "link": "https://www.ambito.com/economia/plazo-fijo-pesos-cuanto-tengo-que-invertir-antes-fin-ano-ganar-100000-enero-2027-n6358596",
+          "resumen": "El Banco Nación ofrece una tasa diferencial para los depósitos constituidos por home banking o BNA+. Qué rendimiento ofrece la operación por sucursal.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "Antes de fin de año, el BCRA reforzó la intervención en el dólar futuro y la cobertura cambiaria alcanzó un récord en casi tres años",
-          "link": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
-          "resumen": "El organismo reforzó ventas en este mercado el mes pasado, en medio de la disparada del riesgo país y un salto de 5% del dólar. Entre contratos de dólar futuro y bonos atados al tipo de cambio, hay en manos del mercado más de US$ 17.000…",
+          "titulo": "Emprender a los 50: de la multinacional a la Puna salteña y los viñedos imposibles",
+          "link": "https://www.clarin.com/economia/emprender-50-multinacional-puna-saltena-vinedos-imposibles_0_ndzpD0z6Rm.html",
+          "resumen": "Francisco Moreno Hueyo de dilatada trayectoria como CEO en varias corporaciones compró casi a ciegas unas 10.000 hectáreas en la precordillera. Sufrió inundaciones que varias veces destrozaron todo. La persistencia y una estrategia frente…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Vacaciones de verano 2027: cómo conviene pagar en el exterior y qué errores evitar para gastar menos",
-          "link": "https://www.lanacion.com.ar/economia/vacaciones-de-verano-2027-como-conviene-pagar-en-el-exterior-y-que-errores-evitar-para-gastar-menos-nid25122026/",
-          "resumen": "Usar las tarjetas con dólares propios puede resultar más económico que las billeteras digitales, aunque la diferencia depende de la cotización aplicada; las claves para evitar recargos innecesarios",
+          "titulo": "RIGI: en 2026 se aprobaron 32 proyectos por una inversión total de US$131.467 millones",
+          "link": "https://www.lanacion.com.ar/economia/rigi-en-2026-se-aprobaron-32-proyectos-por-una-inversion-total-de-us131467-millones-nid26122026/",
+          "resumen": "El Gobierno le dio el visto bueno a estas iniciativas, pero 25 esperan ingresar al régimen antes de que cierre el plazo de adhesión a mediados de 2027",
           "fuente": "La Nación"
+        },
+        {
+          "titulo": "Estos serán los trabajos más buscados en 2027: cuáles pagan $14 millones al mes y cómo acceder a ellos",
+          "link": "https://www.ambito.com/economia/estos-seran-los-trabajos-mas-buscados-2027-cuales-pagan-14-millones-al-mes-y-como-acceder-ellos-n6359314",
+          "resumen": "La inteligencia artificial y la automatización están redefiniendo las necesidades de contratación de las empresas. Especialistas identifican oportunidades para los profesionales argentinos, tanto en el mercado local como en el…",
+          "fuente": "Ámbito"
         }
       ]
     },
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Alerta en Europa: Finlandia confirmó que el proyectil derribado en su territorio era un misil ruso con explosivos",
-          "link": "https://www.clarin.com/mundo/alerta-europa-finlandia-confirmo-proyectil-derribado-territorio-misil-ruso-explosivos_0_LpWJhIqdp0.html",
-          "resumen": "Alexander Stubb sostuvo que el artefacto neutralizado por aviones de combate era con alta probabilidad un proyectil Kh-101 cargado con explosivos. El mandatario aclaró que no hay indicios de una agresión deliberada, aunque remarcó la…",
+          "titulo": "Cuba: en medio de crecientes rumores de invasión, avistan un buque de guerra de EE.UU. frente a la isla",
+          "link": "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html",
+          "resumen": "El barco USS Hershel \"Woody\" Williams fue divisado por pasajeros de un crucero frente a la costa oriental del país caribeño. Sin embargo, el Comando Sur estadounidense aseguró que la presencia de la nave en el lugar se debe a ejercicios…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Horror en Punta del Este: una balacera en la rambla dejó un muerto y dos heridos en pleno inicio de temporada",
-          "link": "https://www.lanacion.com.ar/el-mundo/horror-en-punta-del-este-una-balacera-en-la-rambla-dejo-un-muerto-y-dos-heridos-en-pleno-inicio-de-nid25122026/",
-          "resumen": "El ataque ocurrió a la salida de los boliches del puerto durante los festejos de Navidad; la víctima tenía 24 años y recibió dos disparos en la espalda; hay dos detenidos",
+          "titulo": "¿Está Europa al borde de una guerra abierta con Rusia? El regalo de Navidad de Putin que reforzó las alertas",
+          "link": "https://www.lanacion.com.ar/el-mundo/esta-europa-al-borde-de-una-guerra-abierta-con-rusia-putin-vuelve-a-poner-a-prueba-los-limites-de-nid26122026/",
+          "resumen": "Los episodios recientes en Finlandia y Serbia y las dudas sobre la reacción de Trump reavivaron los temores a una escalada del Kremlin más allá de Ucrania durante 2027",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Panorama Internacional: Lula da Silva, el gran equilibrista",
-          "link": "https://www.clarin.com/mundo/panorama-internacional-lula-da-silva-gran-equilibrista_0_8N9YzxPvfs.html",
-          "resumen": "El mandatario relevó la cúpula diplomática entregando la cancillería al núcleo duro ideológico del PT, una mudanza que busca atemperar un giro clave en su cuarto gobierno que, por primera vez, designa a un ministro de Hacienda que no…",
+          "titulo": "Rusia lanzó un ataque con misiles sobre Kiev tras la tregua de Navidad",
+          "link": "https://www.clarin.com/mundo/rusia-lanzo-ataque-misiles-kiev-tregua-navidad_0_f9c4WQ6lCL.html",
+          "resumen": "Las primeras explosiones se escucharon en la capital ucraniana cinco minutos después de la medianoche. Hubo una segunda ronda ofensiva de Moscú. Un edificio residencial de cinco pisos fue afectado.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El dramático pedido de León XIV en Navidad: “Recuperemos la conciencia de lo que significa ser humanos y actuar con humanidad”",
-          "link": "https://www.lanacion.com.ar/el-mundo/el-dramatico-pedido-de-leon-xiv-en-navidad-recuperemos-la-conciencia-de-lo-que-significa-ser-humanos-nid25122026/",
-          "resumen": "En su tradicional mensaje al mundo, el Pontífice denunció la “oscuridad y el frío que padecen los niños en Ucrania, Gaza y Sudán”",
+          "titulo": "Manuel Cuesta Morúa: “Hay segmentos de la población de Cuba que aplauden una intervención norteamericana y eso es peligroso”",
+          "link": "https://www.lanacion.com.ar/el-mundo/manuel-cuesta-morua-hay-segmentos-de-la-poblacion-que-aplauden-una-intervencion-norteamericana-y-eso-nid26122026/",
+          "resumen": "Ante la escalada de Washington, el activista opositor sostiene que se enmarca en la fuerza que se venía ejerciendo y que ya produjo efectos en el corazón mismo del régimen; divisiones en la disidencia sobre una intervención",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Los espectaculares shows de drones para celebrar la llegada de la Navidad en el mundo: Dubai y Hong Kong, impactantes",
-          "link": "https://www.clarin.com/mundo/espectaculares-shows-drones-celebrar-llegada-navidad-mundo-dubai-hong-kong-impactantes_0_f19JEHaKwM.html",
-          "resumen": "Unos 2.000 drones iluminaron el puerto de Victoria en la isla china. Se dibujaron varias imágenes alegóricas al festejo navideño. En Emiratos Árabes Unidos, Papá Noel le puso su gorro a la torre más alta del mundo, la Burj Khalifa con 828…",
+          "titulo": "Alquilan la lujosa mansión incautada al expresidente de Paraguay, Santiago Peña: cuánto cuesta y cómo es la propiedad",
+          "link": "https://www.clarin.com/mundo/alquilan-lujosa-mansion-incautada-expresidente-paraguay-santiago-pena-cuesta-propiedad_0_woLyrfkrZ8.html",
+          "resumen": "La propiedad está valuada en unos dos millones de dólares. El expresidente fue destituido en noviembre por mal desempeño de sus funciones en conexión con el caso Ueno Bank.",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "El regalo de Navidad más especial para el Colo Barco y Yaz Jaureguy: anunciaron que serán padres por segunda vez",
-          "link": "https://www.clarin.com/deportes/regalo-navidad-especial-colo-barco-yaz-jaureguy-anunciaron-padres-segunda-vez_0_rZjUB3TDrM.html",
-          "resumen": "El futbolista de la Selección Argentina y la influencer compartieron la noticia a través de Instagram. Las postales familiares junto a su pequeña hija Gemma y las imágenes de la ecografía.",
+          "titulo": "El dilema Lo Celso: el crack al que buscan varios clubes del fútbol argentino, pero casi nunca juega",
+          "link": "https://www.clarin.com/deportes/dilema-celso-crack-buscan-varios-clubes-futbol-argentino-juega_0_GZabFALzfB.html",
+          "resumen": "Zurdo, talentoso y con 30 años de edad, sería un refuerzo de lujo para cualquier equipo. Sin lugar en el Betis, suena en Boca, River y Rosario Central para jugar la Libertadores. El dato que genera dudas es su falta de rodaje por culpa de…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Salomón Rondón desafía el DNI: hizo 23 goles en Pachuca, fue el goleador del año y quiere ser el máximo artillero de la historia del club",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/salomon-rondon-desafia-el-dni-hizo-23-goles-en-pachuca-fue-el-goleador-del-ano-y-quiere-ser-el-nid25122026/",
-          "resumen": "Con 37 años y 20 como profesional, el 9 venezolano tuvo los mejores registros de su carrera",
+          "titulo": "De estudiar a Bielsa y dirigir en el ascenso uruguayo a un gigante de Brasil: quién es Joaquín Papa, el nuevo DT de Flamengo",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/de-estudiar-a-bielsa-y-dirigir-en-el-ascenso-uruguayo-a-un-gigante-de-brasil-quien-es-joaquin-papa-nid26122026/",
+          "resumen": "El entrenador de 40 años, que comenzó su carrera como analista de video y trabajó en el Valladolid de Ronaldo, conquistó una inédita triple corona en Ecuador; su vertiginoso crecimiento, una anécdota con un futbolista argentino que lo…",
           "fuente": "La Nación"
         },
         {
-          "titulo": "La Navidad de Villa en Colombia: cantó con Blessd ante una multitud y repartió regalos en un barrio popular",
-          "link": "https://www.ole.com.ar/boca-juniors/navidad-solidaria-villa-colombia-canto-junto-popular-artista-colombiano-repartio-regalos_0_T1DlmeNjcP.html",
-          "resumen": "El delantero de Boca participó de varias jornadas solidarias durante sus vacaciones en Antioquia.",
+          "titulo": "El calendario agota a los tenistas, pero por seis millones de dólares no hay vacaciones: se juega el Six Kings Slam",
+          "link": "https://www.ole.com.ar/tenis/sixkingsslam-arabiasaudita-carlosalcaraz-novakdjokovic-alexanderzverev-daniilmedvedev-casperruud-lorenzomusetti-janniksinner_0_E0Qep3ZHFA.html",
+          "resumen": "Alcaraz, Djokovic y Zverev, críticos de la exigencia del circuito, jugarán entre Navidad y Año Nuevo el Six Kings Slam, la millonaria exhibición de Arabia Saudita.",
           "fuente": "Olé"
         },
         {
-          "titulo": "El dolor de Lalo Maradona al recordar los últimos días de Diego y su reacción tras el fallo de la Justicia: “Ya no era mi hermano”",
-          "link": "https://www.clarin.com/deportes/dolor-lalo-maradona-recordar-ultimos-dias-diego-reaccion-fallo-justicia-hermano_0_OoUwDSRx8A.html",
-          "resumen": "El exfutbolista contó cómo vivió el deterioro de la salud del Diez y la desesperación que sentía la familia por no poder estar cerca de él. También consideró insuficientes las condenas a los seis profesionales de la salud y reclamó que se…",
+          "titulo": "Los Pumas, ante el año de la verdad: todo lo que deberán mejorar para soñar en el Mundial y cómo llegan las potencias",
+          "link": "https://www.clarin.com/deportes/pumas-ano-verdad-deberan-mejorar-sonar-mundial-llegan-potencias_0_xMaKKZESuO.html",
+          "resumen": "El equipo de Felipe Contepomi cerró un 2026 irregular, con un ataque que ilusiona, una defensa que preocupa y un recambio generacional en marcha. Las claves de una temporada que dejó certezas e interrogantes en el rugby internacional.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Mundial femenino 2027: cuándo empieza, dónde se juega y qué se sabe de la selección argentina",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/mundial-femenino-2027-cuando-empieza-donde-se-juega-y-que-se-sabe-de-la-seleccion-argentina-nid25122026/",
-          "resumen": "El certamen se disputará a mediados de año en Sudamérica con la participación de 32 equipos; el fixture del torneo",
+          "titulo": "Romain Grosjean, el hombre que volvió del infierno: de verse muerto a pensar en sus hijos y salir de las llamas en 28 segundos",
+          "link": "https://www.lanacion.com.ar/deportes/automovilismo/romain-grosjean-el-hombre-que-volvio-del-infierno-de-verse-muerto-a-pensar-en-sus-hijos-y-salir-de-nid26122026/",
+          "resumen": "La imagen del francés saliendo del fuego en Bahréin 2020 es una de las más escalofriantes de la historia. Hoy, con 40 años, disfruta de la familia y apunta a las carreras de resistencia",
           "fuente": "La Nación"
         }
       ]
