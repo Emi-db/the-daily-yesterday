@@ -1,41 +1,41 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "26 de diciembre de 2026",
-    "generada": "15:57",
+    "fecha": "27 de diciembre de 2026",
+    "generada": "16:42",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
-            "link": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
-            "resumen": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e…",
+            "titulo": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+            "link": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
-            "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
-            "resumen": "Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Sube la tensión en Bangladesh, mientras los seguidores de Sheikh Hasina esperan su regreso en las calles",
-            "link": "https://www.france24.com/es/asia-pac%C3%ADfico/20261226-sube-la-tensi%C3%B3n-en-bangladesh-mientras-los-seguidores-de-sheikh-hasina-esperan-su-regreso-en-las-calles",
-            "resumen": "Los partidarios de la exprimera ministra Sheikh Hasina y el partido Liga Awami salieron a las calles de Daca para pedir que se permita el regreso de la líder política, que se encuentra exiliada en India. Sin embargo, el actual Gobierno de…",
+            "titulo": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
+            "link": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
+            "resumen": "Las autoridades camerunesas reportaron que por lo menos 21 personas murieron tras una avalancha humana en un estadio de Yaundé, en donde se planeaba realizar un concierto del cantante franco-congoleño Tiakola. El primer ministro del país…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-            "link": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
+            "titulo": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
+            "link": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
+            "resumen": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "Arabia Saudí sufre la mayor sacudida económica en un lustro por Ormuz y los ataques hutíes",
-            "link": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
-            "resumen": "La economía caerá de forma notable este año y el régimen ve cómo sus sueños megalómanos se recortan, se posponen o incluso se abandonan",
+            "titulo": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+            "link": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+            "resumen": "El líder de la oposición ha acusado al Ejecutivo de Eisenkot de vender el Estado a “partidarios del terrorismo”",
             "fuente": "El País"
+          },
+          {
+            "titulo": "Serbia va a las urnas con candidato de la Lista de Estudiantes como favorito",
+            "link": "https://www.france24.com/es/video/20261227-serbia-va-a-las-urnas-con-candidato-de-la-lista-de-estudiantes-como-favorito",
+            "resumen": "Serbia va a las urnas tras una campaña silenciosa luego de una mortal explosión en una fábrica de municiones. Radomir Saicic, profesor de Química respaldado por el movimiento Lista de Estudiantes, parte como favorito después de la…",
+            "fuente": "France 24"
           }
         ]
       },
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-            "link": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-            "resumen": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+            "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+            "link": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+            "resumen": "Nvidia, Broadcom, Micron, Intel y AMD suponen una cuota superior al 50% en las ventas globales. Las injerencias de Trump en las empresas de su país reverberan a lo largo de la cadena de suministro",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
-            "link": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
-            "resumen": "El Ministerio autorizó drenar parte de la oferta en el mercado, pero la medida no ha surtido efecto mientras miles de pequeños productores se juegan la supervivencia",
+            "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
+            "link": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
+            "resumen": "Los extranjeros compran más vivienda que nunca, pero el perfil del comprador está cambiando: marroquíes, holandeses, rumanos, italianos y polacos ganan peso",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "El Kremlin amplía su censura en internet con un nuevo enfoque: atacar el bolsillo de los rusos",
-            "link": "https://elpais.com/economia/negocios/2026-12-26/el-kremlin-amplia-su-censura-en-internet-con-un-nuevo-enfoque-atacar-el-bolsillo-de-los-rusos.html",
-            "resumen": "El Gobierno ruso prohíbe la publicidad en redes sociales y prepara una tasa por descargar datos a través de servidores extranjeros, la vía para eludir su control",
+            "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
+            "link": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+            "resumen": "Frente a España y Alemania, la agencia sitúa a Italia entre los principales candidatos a una consolidación de cuatro a tres operadores",
             "fuente": "El País"
           }
         ]
@@ -77,6 +77,18 @@ const EDICION_MUNDO = {
       {
         "nombre": "Ciencia y Tecnología",
         "notas": [
+          {
+            "titulo": "Una mujer que protegía de las caries con sus besos inspira un dentífrico con bacterias muertas que promete hacer lo mismo",
+            "link": "https://elpais.com/ciencia/2026-12-27/una-mujer-que-protegia-de-las-caries-con-sus-besos-inspira-un-dentifrico-con-bacterias-muertas-que-promete-hacer-lo-mismo.html",
+            "resumen": "El científico Álex Mira, de un laboratorio público de Valencia, está detrás del lanzamiento internacional de una pasta de dientes diseñada para mantener sana la boca con microbios beneficiosos",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
+            "link": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
+            "resumen": "La académica australiana, un referente en el análisis del impacto social de esta tecnología, teme sus efectos “en la construcción del yo y del mundo social”",
+            "fuente": "El País"
+          },
           {
             "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
             "link": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
@@ -94,18 +106,6 @@ const EDICION_MUNDO = {
             "link": "https://elpais.com/ciencia/2026-12-24/dos-tumbas-excepcionales-apuntan-al-poder-de-las-mujeres-en-la-sociedad-que-levanto-los-dolmenes-de-antequera-hace-5000-anos.html",
             "resumen": "Un estudio internacional desvela que los pobladores de la zona, ahora un yacimiento Patrimonio de la Humanidad, apenas la abandonaban hace 5.000 años, ni siquiera para intercambiar ganado",
             "fuente": "El País"
-          },
-          {
-            "titulo": "La NASA improvisa una reparación navideña de emergencia: los astronautas intentarán arreglar la avería desde el exterior de la Estación Espacial",
-            "link": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html",
-            "resumen": "La caída del sistema de refrigeración obliga a poner en marcha un paseo espacial que normalmente se prepara con semanas de antelación",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
-            "link": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
-            "resumen": "El volumen y el tamaño de los ataques han puesto en alerta a empresas y gobiernos. El Ejecutivo federal deshabilitará algunas páginas durante las fiestas en pleno proceso legislativo para proteger las infraestructuras críticas",
-            "fuente": "El País"
           }
         ]
       },
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Boxing Day, en directo",
-            "link": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266953/boxing-day-directo-sigue-jornada-premier-league-everton-tottenham-vivo.html",
-            "resumen": "",
+            "titulo": "Así ha sido el cambio de discurso de Flick sobre Balde",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267168/asi-sido-cambio-discurso-flick-sobre-balde.html",
+            "resumen": "Alejandro Balde vuelve a tener la oportunidad de recuperar papel en el FC Barcelona . Como informó Fernando Polo en Mundo Deportivo , el técnico azulgrana Hansi Flick ha dado la consigna de que el lateral de 23 años no salga de la…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "2-0: Manzambi, el primer rey de este Boxing Day y Unai Emery derrota al Leeds",
-            "link": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266962/boxing-day-abre-triunfo-aston-villa-unai-emery-leeds.html",
-            "resumen": "El Aston Villa-Leeds fue el partido con el que se abrió el Boxing Day 2026-27 y el equipo de Unai Emery se impuso por 2-0 al Leeds de Daniel Farke. Johan Manzambi , el rey de las asistencias en la actual Premier(ya son ocho) lideró el…",
+            "titulo": "XXX Torneo Internacional LaLiga FC Futures",
+            "link": "https://www.mundodeportivo.com/futbol/20261227/1004266959/xxx-torneo-internacional-laliga-fc-futures.html",
+            "resumen": "El Estadio de Gran Canaria , situado al noroeste de la isla, acogerá por segundo año consecutivo el Torneo Internacional LALIGA FC FUTURES los próximos 27, 28 y 29 de diciembre, solo un año después de que el Atlético de Madrid se…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,16 +147,16 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 26, 2026",
-    "generada": "15:57",
+    "fecha": "December 27, 2026",
+    "generada": "16:42",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "Russia resumes strikes across Ukraine after ceasefire ends",
-            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-            "resumen": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+            "titulo": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+            "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "resumen": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
             "fuente": "BBC"
           },
           {
@@ -166,15 +166,15 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-            "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-            "resumen": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+            "titulo": "How Ukraine Is Fighting Russia Around the World",
+            "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+            "resumen": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-            "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "titulo": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+            "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+            "resumen": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
             "fuente": "BBC"
           },
           {
@@ -189,33 +189,33 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Boxing Day sales off to steady start, early data suggests",
-            "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+            "titulo": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
             "fuente": "BBC"
           },
           {
-            "titulo": "From AI crash to El Niño: five threats to the global economy in 2027",
-            "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-            "resumen": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the…",
+            "titulo": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+            "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+            "resumen": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Do We Really Need All Those Pickleball Courts?",
-            "link": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
-            "resumen": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
+            "titulo": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+            "link": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+            "resumen": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-            "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-            "resumen": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+            "titulo": "Boxing Day sales footfall down 11% year on year",
+            "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Western public opinion towards AI defined by distrust, survey finds",
-            "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-            "resumen": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building…",
+            "titulo": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+            "link": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+            "resumen": "Squeezed budgets and poor weather deterred people at all retail destinations, with high streets down 13% Almost 10% fewer people hit the shops on Boxing Day than last year, as UK household budgets remained stretched and worsening weather…",
             "fuente": "The Guardian"
           }
         ]
@@ -224,9 +224,9 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "US storm continues to disrupt holiday travel",
-            "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-            "resumen": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+            "titulo": "El Niño-linked heatwave in Bolivia kills 13, president says",
+            "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+            "resumen": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
             "fuente": "BBC"
           },
           {
@@ -236,15 +236,15 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
-            "link": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
-            "resumen": "These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.",
+            "titulo": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+            "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+            "resumen": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-            "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-            "resumen": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+            "titulo": "Can putting away digital screens make for a happier life?",
+            "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
             "fuente": "BBC"
           },
           {
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-            "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
-            "resumen": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+            "titulo": "Atkinson keeps England alive in gripping Test",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-            "link": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-            "resumen": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury time. Can Boro and Burnley salvage…",
+            "titulo": "Manchester United v Nottingham Forest: Premier League – live",
+            "link": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
+            "resumen": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christmas,” says Justin Kavanagh, “ finally…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "England captain Root returns after injury scare",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
-            "resumen": "England captain Joe Root is able to return after a huge injury scare on the first day of the second Test against South Africa.",
+            "titulo": "The basketball player who has a whole tribe watching him",
+            "link": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
+            "resumen": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
             "fuente": "BBC"
           },
           {
-            "titulo": "‘Tonight, he won’: LeBron and Bronny James become first father and son to face off in NBA",
-            "link": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
-            "resumen": "Jameses are first father and son to face off in NBA LeBron scores 24 as Sixers rout Lakers 126-104 ‘You don’t even dream about that type of stuff’ Nobody has ever done family time on Christmas quite like LeBron and Bronny James did on…",
+            "titulo": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+            "link": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+            "resumen": "Tourists secure 20-run lead in first innings South Africa reach 83-2 at close, a lead of 63 That England relied on one of their bowlers to keep them in this game is not much of a surprise, but that Gus Atkinson had to perform his rescue…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Why Donnarumma is struggling - and what Man City should do",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+            "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+            "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
             "fuente": "BBC"
           }
         ]
