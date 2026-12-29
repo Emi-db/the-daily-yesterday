@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "28 de diciembre de 2026",
-  "generada": "20:25",
+  "fecha": "29 de diciembre de 2026",
+  "generada": "17:36",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Fuerte polémica por un proyecto de ley que restringe el acceso a la información pública en Mendoza",
-          "link": "https://www.clarin.com/politica/fuerte-polemica-proyecto-ley-restringe-acceso-informacion-publica-mendoza_0_GpKXtwU7eF.html",
-          "resumen": "El radicalismo provincial votó dividido, entre los seguidores del gobernador Cornejo que apoyaron la iniciativa, junto a legisladores libertarios; mientras que el sector del diputado Luis Petri la rechazó, junto al peronismo y al PRO.…",
+          "titulo": "Caso $LIBRA: la Cámara Federal volvió a rechazar un planteo de la fiscalía anticorrupción para reabrir la investigación contra Milei y su hermana",
+          "link": "https://www.clarin.com/politica/caso-libra-camara-federal-volvio-rechazar-planteo-fiscalia-anticorrupcion-reabrir-investigacion-milei-hermana_0_bwEIWvvOFm.html",
+          "resumen": "La Sala I desestimó un recurso de queja de la Procuraduría de Investigaciones Administrativas, que pretendía hacerse cargo de la causa. Es una nueva decisión favorable al Presidente, Karina Milei y los otros nueve investigados que fueron…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "La fiscalía pidió indagar a Piccirillo, al exnovio de Wanda Nara y a otros 77 acusados por las maniobras del “rulo” con el dólar blue",
-          "link": "https://www.lanacion.com.ar/politica/la-fiscalia-pidio-indagar-a-piccirillo-al-exnovio-de-wanda-nara-y-a-otros-77-acusados-por-las-nid28122026/",
-          "resumen": "Así lo solicitó el fiscal Franco Picardi al juez Lijo en un escrito con más de 500 páginas de evidencias",
+          "titulo": "Gesto a la Iglesia: tras el saludo navideño, Milei les envió una carta a los obispos y dijo que valora el llamado al diálogo",
+          "link": "https://www.lanacion.com.ar/politica/gesto-a-la-iglesia-tras-el-saludo-navideno-milei-les-envio-una-carta-a-los-obispos-y-dijo-que-valora-nid29122026/",
+          "resumen": "En una misiva dirigida a las autoridades del Episcopado, el Presidente reivindicó la cooperación institucional por la visita del Papa y valoró el trabajo social de la institución; aún no recibió a la actual conducción de la CEA",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Kicillof les dijo a sus intendentes que las reelecciones se discutirán en febrero y ratificó que habrá PASO",
-          "link": "https://www.infobae.com/politica/2026/12/28/kicillof-les-dijo-a-sus-intendentes-que-las-reelecciones-se-discutiran-en-febrero-y-ratifico-que-habra-paso/",
-          "resumen": "El gobernador se reunió con dirigentes territoriales del Movimiento Derecho Al Futuro para cerrar el año. Aseguró que ya se acabó “el año de construcción política” y ahora empieza el de “las candidaturas”",
+          "titulo": "Batalla campal en el centro porteño por una interna gremial en UATRE: hubo tiros y un herido",
+          "link": "https://www.infobae.com/politica/2026/12/29/batalla-campal-en-el-centro-porteno-por-una-interna-gremial-en-uatre-hubo-tiros-y-un-herido/",
+          "resumen": "El incidente ocurrió entre dos facciones del sindicato de trabajadores rurales, a partir de un conflicto por la renovación de autoridades en el gremio",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Salió una nueva encuesta electoral con datos muy llamativos para la presidencial 2027",
-          "link": "https://www.clarin.com/politica/salio-nueva-encuesta-electoral-datos-llamativos-presidencial-2027_0_uhlO26JB9O.html",
-          "resumen": "Es un estudio nacional de la Universidad de Buenos Aires. Presenta un balance de este año y las expectativas para el próximo. Midió intención de voto por espacio y un balotaje Milei vs. Kicillof.",
+          "titulo": "Le cambiaron el lugar para la prisión domiciliaria a Piccirillo y cumplirá su pena en un lujoso country: cómo es la casa en la que vivirá",
+          "link": "https://www.clarin.com/politica/cambiaron-lugar-prision-domiciliaria-piccirillo-cumplira-pena-lujoso-country-casa-vivira_0_dK5x3UkNwL.html",
+          "resumen": "La justicia lo autorizó a modificar su lugar detención. Alquiló una casa de dos plantas en un barrio privado con laguna y platas. Pagará 2.400 dólares por mes. Le fijaron un régimen de visitas y el uso de tobillera electrónica.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El Gobierno sostiene a Auguadra al frente de la SIDE pese a las revelaciones sobre su vínculo con Lázaro Báez",
-          "link": "https://www.lanacion.com.ar/politica/el-gobierno-sostiene-a-auguadra-al-frente-de-la-side-pese-a-las-revelaciones-sobre-su-vinculo-con-nid28122026/",
-          "resumen": "No se prevén cambios en la cúpula del organismo de inteligencia, según informaron fuentes oficiales; Milei había dicho que se iba a revisar si hubo alguna irregularidad",
-          "fuente": "La Nación"
+          "titulo": "Milei endureció los controles para recontratar empleados públicos desvinculados",
+          "link": "https://www.infobae.com/economia/2026/12/29/milei-endurecio-los-controles-para-recontratar-empleados-publicos-desvinculados/",
+          "resumen": "El Decreto 1540/2026 fija una restricción mínima de cinco años para nuevos acuerdos de salida con compensación y exige aval previo para ciertos reingresos dentro de los 12 meses",
+          "fuente": "Infobae"
         }
       ]
     },
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "El índice de confianza en el Gobierno cayó 4,7% en diciembre y cerró 2026 en su nivel más bajo del año",
-          "link": "https://www.clarin.com/economia/indice-confianza-gobierno-cayo-47-diciembre-cerro-2026-nivel-ano_0_oU2d9j2H42.html",
-          "resumen": "El índice que elabora la Universidad Di Tella acumuló una baja interanual del 21,3%. La mayor baja se registró en la preocupación por el interés general, que retrocedió 9,2%.",
+          "titulo": "La IA deja sin trabajo a los padres: los agentes compraron regalos navideños",
+          "link": "https://www.clarin.com/economia/ia-deja-trabajo-padres-agentes-compraron-regalos-navidenos_0_tac5953WMa.html",
+          "resumen": "Los agentes de IA empiezan a ocupar el lugar de los consumidores en las compras navideñas El marketing tradicional enfrenta un nuevo desafío",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Desde 2027: comienza el cronograma de baja de las retenciones agrícolas y piden acelerar el proceso de su eliminación",
-          "link": "https://www.lanacion.com.ar/economia/campo/desde-2027-comienza-el-cronograma-de-baja-de-las-retenciones-agricolas-y-piden-acelerar-el-proceso-nid28122026/",
-          "resumen": "El mes próximo entrarán en vigor las reducciones escalonadas para la soja, el maíz, el sorgo y el girasol",
+          "titulo": "Illy Caffè llega a la Argentina: abrió su primera cafetería en América Latina",
+          "link": "https://www.lanacion.com.ar/economia/negocios/illy-caffe-llega-a-la-argentina-abrio-su-primera-cafeteria-en-america-latina-nid29122026/",
+          "resumen": "La marca italiana de café eligió Galerías Pacífico para inaugurar su primera cafetería en la región; el proyecto llega de la mano de un grupo gastronómico local que obtuvo la master franquicia",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Las ventas en supermercados cortaron en octubre una racha de 4 bajas al hilo, pero en mayoristas volvieron a caer",
-          "link": "https://www.ambito.com/economia/las-ventas-supermercados-cortaron-octubre-una-racha-4-bajas-al-hilo-pero-mayoristas-volvieron-caer-n6360387",
-          "resumen": "El consumo en las grandes cadenas creció un 0,6% mensual en octubre, aunque todavía se encuentra un 3,1% por debajo de los niveles de mayo. Los mayoristas acumularon una caída del 13,7% en los últimos dos años.",
+          "titulo": "La industria textil acumula una caída del 17% en 2026, pese a encadenar dos rebotes mensuales consecutivos",
+          "link": "https://www.ambito.com/economia/la-industria-textil-acumula-una-caida-del-17-2026-pese-encadenar-dos-rebotes-mensuales-consecutivos-n6360369",
+          "resumen": "La actividad textil creció 1,3% interanual en octubre, pero aún opera 39,5% por debajo del mismo mes de 2023, según datos de Fundación ProTejer. El sector perdió casi 31.500 empleos y explicó casi uno de cada cuatro cierres de empresas…",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "Más de 660.000 cabezas afectadas: Santa Fe evalúa declarar la emergencia agropecuaria en zona de islas por la crecida del Paraná",
-          "link": "https://www.clarin.com/rural/660000-cabezas-afectadas-santa-fe-evalua-declarar-emergencia-agropecuaria-zona-islas-crecida-parana_0_NTWuBSAYvW.html",
-          "resumen": "La Comisión Provincial de Emergencia Agropecuaria elevará al Poder Ejecutivo la propuesta para la ganadería de carne y la apicultura en las islas del Paraná desde el 1° de noviembre hasta el 30 de abril de 2027. En Reconquista y Santa Fe,…",
+          "titulo": "El Gobierno habilitó para 2027 subsidios adicionales de hasta el 25% en las tarifas de luz y gas",
+          "link": "https://www.clarin.com/economia/gobierno-habilito-2027-subsidios-adicionales-25-tarifas-luz-gas_0_c19eEaNP3l.html",
+          "resumen": "El Gobierno extendió por un año la posibilidad de otorgar bonificaciones adicionales a los hogares que reciben subsidios energéticos. La Secretaría de Energía definirá los porcentajes y los meses en los que se aplicarán los descuentos.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El gasto que fue una pesadilla para todos los gobiernos puede darle un alivio a Milei en el año electoral",
-          "link": "https://www.lanacion.com.ar/economia/el-gasto-que-fue-una-pesadilla-para-todos-los-gobiernos-puede-darle-un-alivio-a-milei-en-el-ano-nid28122026/",
-          "resumen": "El salto del precio del gas importado elevó el gasto por encima de lo que esperaba la Secretaría de Energía; para 2027 se proyecta una baja a 0,36% del PBI, por el fin de contratos eléctricos y un gas más barato",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 29 de diciembre",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid29122026/",
+          "resumen": "La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "El pueblo minero chileno engullido por su propio éxito",
-          "link": "https://www.clarin.com/new-york-times-international-weekly/pueblo-minero-chileno-engullido-propio-exito_0_e3vZxsN3WC.html",
-          "resumen": "Chuquicamata fue en su día un próspero pueblo en el desierto de Atacama. Ahora, la mitad de él yace enterrada bajo una montaña de rocas extraídas de una gigantesca mina de cobre situada justo al lado.",
+          "titulo": "Cuba: el nuevo Congreso en EE.UU. buscará frenar todas las hostilidades militares cuando asuma el domingo",
+          "link": "https://www.clarin.com/mundo/cuba-nuevo-congreso-eeuu-buscara-frenar-todas-hostilidades-militares-asuma-domingo_0_rg3Rr0elNu.html",
+          "resumen": "Los demócratas estadounidenses presentarán una resolución para \"poner fin a todas las hostilidades militares\" apenas asuman. La iniciativa constituye una respuesta directa a los ataques aéreos estadounidenses contra Cuba ordenados el…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "¿Logró EE.UU. sus objetivos? Los cuatro grandes interrogantes que quedaron abiertos tras el ataque en Cuba",
-          "link": "https://www.lanacion.com.ar/estados-unidos/logro-eeuu-sus-objetivos-los-cuatro-grandes-interrogantes-que-quedaron-abiertos-tras-el-ataque-en-nid28122026/",
-          "resumen": "El ataque de Washington abrió un escenario de incertidumbre sobre el futuro del gobierno cubano, la posible respuesta de La Habana y los riesgos de una escalada con consecuencias para toda la región",
+          "titulo": "Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó a una reunión de emergencia",
+          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/",
+          "resumen": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Cuba rompe relaciones diplomáticas con Estados Unidos: expulsa diplomáticos y suspende vuelos de repatriación",
-          "link": "https://www.clarin.com/mundo/cuba-rompe-relaciones-diplomaticas-estados-unidos-expulsa-diplomaticos-suspende-vuelos-repatriacion_0_rXJTPHyoNo.html",
-          "resumen": "El canciller Bruno Rodríguez Parrilla confirmó el fin de los lazos bilaterales luego de que cazas F-35 arrojaran 32 bombas contra instalaciones portuarias en La Habana. El gobierno fijará un plazo para la salida de los diplomáticos de…",
+          "titulo": "Ataque de EE.UU. a Cuba: una cámara de seguridad captó el inicio del bombardeo sobre La Habana",
+          "link": "https://www.clarin.com/mundo/ataque-eeuu-cuba-camara-seguridad-capto-inicio-bombardeo-habana_0_Zkucqj1CBD.html",
+          "resumen": "Las imágenes tomadas desde un gimnasio muestran los destellos de las explosiones, y permiten escuchar las detonaciones durante el bombardeo estadounidense. El video se convirtió en uno de los primeros registros del operativo militar…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques",
-          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-lanzo-una-operacion-militar-en-la-habana-contra-objetivos-militares-del-regimen-nid28122026/",
-          "resumen": "El presidente de Estados Unidos afirmó el lunes que el gobierno de la isla estaba desarrollando armas “increíblemente sofisticadas”",
+          "titulo": "Los ataques de Trump contra Cuba desatan una ola de condenas y ponen a prueba a los aliados de Washington",
+          "link": "https://www.lanacion.com.ar/estados-unidos/los-ataques-de-trump-contra-cuba-desatan-una-ola-de-condenas-y-ponen-a-prueba-a-los-aliados-de-nid29122026/",
+          "resumen": "China y Rusia convocaron a una reunión de emergencia del Consejo de Seguridad de la ONU; Gran Bretaña y Australia dijeron que no apoyan la ofensiva, pero evitaron condenarla",
           "fuente": "La Nación"
         },
         {
-          "titulo": "“Les encanta dispararnos en la cara, pechos y genitales”: el crudo relato sobre la represión en Irán a un año de las históricas protestas",
-          "link": "https://www.clarin.com/mundo/encanta-dispararnos-cara-pechos-genitales-crudo-relato-represion-iran-ano-historicas-protestas_0_9TqgOcVnWQ.html",
-          "resumen": "El 28 de diciembre de 2025 estallaron las primeras manifestaciones contra el régimen persa tras una devaluación feroz de la moneda local. La represión dejó miles de muertos y detenidos. La guerra lanzada por EE.UU. profundizó la crisis.…",
+          "titulo": "España más cerca de la investidura: Felipe VI cierra la ronda de consultas y encarga a Alberto Núñez Feijóo formar gobierno",
+          "link": "https://www.clarin.com/mundo/espana-cerca-investidura-felipe-vi-cierra-ronda-consultas-encarga-alberto-nunez-feijoo-formar-gobierno_0_e22gmp9ne3.html",
+          "resumen": "La presidenta del Congreso, Cayetana Álvarez de Toledo, anunció la decisión tras finalizar las reuniones con los referentes de los distintos partidos políticos. El debate parlamentario todavía no tiene un día confirmado, aunque desde el…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Lanús y una decisión que puede marcar tendencia: por qué la crisis económica empuja el regreso definitivo de los visitantes al fútbol argentino",
-          "link": "https://www.clarin.com/deportes/lanus-decision-puede-marcar-tendencia-crisis-economica-empuja-regreso-definitivo-visitantes-futbol-argentino_0_nBmqIql3w5.html",
-          "resumen": "Nicolás Russo anunció que pretende recibir a los simpatizantes de todos sus rivales en 2027 y reveló las millonarias pérdidas que afronta el Granate cada vez que juega de local. Los números de Banfield, Talleres y otros clubes y los…",
+          "titulo": "Escándalo en un torneo Sub 12: el PSG eliminó al Barcelona y el final terminó con un bochornoso cruce",
+          "link": "https://www.clarin.com/deportes/escandalo-torneo-sub-12-psg-elimino-barcelona-final-termino-bochornoso-cruce_0_LhGkjSLnMd.html",
+          "resumen": "Los parisinos se impusieron 2-1 en cuartos de final de LaLiga FC Futures, pero el triunfo quedó opacado por las burlas y los gestos posteriores contra los jugadores del Culé. Los franceses acusaron provocaciones durante el partido.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Tony Popovic presentó su renuncia como entrenador de la selección de Australia",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/tony-popovic-presento-su-renuncia-como-entrenador-de-la-seleccion-de-australia-nid28122026/",
-          "resumen": "Fue jugador y luego dirigió a los Socceroos en el Mundial 2026",
+          "titulo": "Amistosos de verano: cuándo juegan Boca y River",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/amistosos-de-verano-cuando-juegan-boca-y-river-nid29122026/",
+          "resumen": "El xeneize regresa a los entrenamientos este sábado 2 de enero en Boca Predio; mientras que el Millonario volverá a reunirse el 6 en el predio de Cantilo",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Por qué lo de Cristian Medina a River está complicado",
-          "link": "https://www.ole.com.ar/river-plate/river-cristianmedina-botafogo-leonardoponzio-boca_0_9DSe7AQKkX.html",
-          "resumen": "La rescisión contractual del volante con el Botafogo activó sondeos desde Núñez. Pero hoy no es sencillo, Las causas...",
+          "titulo": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
+          "link": "https://www.ole.com.ar/seleccion/alexis-mac-allister-post-messi-seleccion-argentina-trabajar-volver-generar-conexion-gente-hinchas_0_U8lufzWQIs.html",
+          "resumen": "El mediocampista habló desde Liverpool de su rol en la Albiceleste, la continuidad de Scaloni, los pibes que asoman y la necesidad de reconquistar al público.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Imputaron a Julián Palacios por un grave choque en La Pampa: se fue del lugar y su acompañante dijo que manejaba él",
-          "link": "https://www.clarin.com/deportes/imputaron-julian-palacios-grave-choque-pampa-lugar-acompanante-dijo-manejaba_0_PIN9QVcy66.html",
-          "resumen": "El mediocampista de Unión conducía una camioneta que chocó con una moto en General Pico. Dos personas terminaron hospitalizadas. La Policía le hizo el control de alcoholemia en su casa y la Justicia ordenó el secuestro de su celular.",
+          "titulo": "Quién es Álvaro Montoro, el juvenil de los 16 millones de dólares que pretende River: cómo le fue en Botafogo y los otros gigantes que van por él",
+          "link": "https://www.clarin.com/deportes/alvaro-montoro-juvenil-16-millones-dolares-pretende-river-botafogo-gigantes-van_0_9CH1AAFYdJ.html",
+          "resumen": "El club de Núñez negocia hace casi dos semanas por el mediapunta de 19 años surgido en Vélez y tasado inicialmente en 16 millones de euros. La crisis económica del conjunto carioca tras su descenso a la Serie B abre la posibilidad de…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El contrato de Mauro Zárate con Lazio, a revisión por la agencia italiana de impuestos",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/el-contrato-de-mauro-zarate-con-lazio-a-revision-por-la-agencia-italiana-de-impuestos-nid28122026/",
-          "resumen": "",
+          "titulo": "Eric Cantona, recargado: “La FIFA es una organización terrible que gira en torno a los intereses de personas como Donald Trump”",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/eric-cantona-recargado-la-fifa-es-una-organizacion-terrible-que-gira-en-torno-a-los-intereses-de-nid29122026/",
+          "resumen": "El ex futbolista francés dijo además que repetiría su famosa patada voladora contra Gianni Infantino o Benjamin Netanyahu, ex primer ministro de Israel",
           "fuente": "La Nación"
         }
       ]
