@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "29 de diciembre de 2026",
-  "generada": "17:36",
+  "fecha": "30 de diciembre de 2026",
+  "generada": "22:03",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Caso $LIBRA: la Cámara Federal volvió a rechazar un planteo de la fiscalía anticorrupción para reabrir la investigación contra Milei y su hermana",
-          "link": "https://www.clarin.com/politica/caso-libra-camara-federal-volvio-rechazar-planteo-fiscalia-anticorrupcion-reabrir-investigacion-milei-hermana_0_bwEIWvvOFm.html",
-          "resumen": "La Sala I desestimó un recurso de queja de la Procuraduría de Investigaciones Administrativas, que pretendía hacerse cargo de la causa. Es una nueva decisión favorable al Presidente, Karina Milei y los otros nueve investigados que fueron…",
+          "titulo": "La Fiscalía se opuso que Piccirillo cumpla su prisión domiciliaria en un country de lujo",
+          "link": "https://www.clarin.com/politica/fiscalia-opuso-piccirillo-cumpla-prision-domiciliaria-country-lujo_0_laGI1iYOLH.html",
+          "resumen": "El fiscal Franco Picardi objetó el fallo que autorizó el cambio de lugar. Pidió que la Cámara Federal lo revoque. Planteó que no se tuvo en cuenta que Piccirillo intentó fugarse de otro barrio privado y que pagó el alquiler en dólares y…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Gesto a la Iglesia: tras el saludo navideño, Milei les envió una carta a los obispos y dijo que valora el llamado al diálogo",
-          "link": "https://www.lanacion.com.ar/politica/gesto-a-la-iglesia-tras-el-saludo-navideno-milei-les-envio-una-carta-a-los-obispos-y-dijo-que-valora-nid29122026/",
-          "resumen": "En una misiva dirigida a las autoridades del Episcopado, el Presidente reivindicó la cooperación institucional por la visita del Papa y valoró el trabajo social de la institución; aún no recibió a la actual conducción de la CEA",
+          "titulo": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un viejo video del presidente bailando en Estados Unidos",
+          "link": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/",
+          "resumen": "El senador nacional había acusado al Presidente de participar de un presunto festejo mientras temporales e inundaciones azotan al Litoral argentino; Milei aclaró que las imágenes datan de marzo y calificó al exgobernador de “mentiroso”",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Batalla campal en el centro porteño por una interna gremial en UATRE: hubo tiros y un herido",
-          "link": "https://www.infobae.com/politica/2026/12/29/batalla-campal-en-el-centro-porteno-por-una-interna-gremial-en-uatre-hubo-tiros-y-un-herido/",
-          "resumen": "El incidente ocurrió entre dos facciones del sindicato de trabajadores rurales, a partir de un conflicto por la renovación de autoridades en el gremio",
+          "titulo": "Argentina sextuplicó la producción de litio en 10 años y las exportaciones mineras siguen rompiendo récords",
+          "link": "https://www.infobae.com/politica/2026/12/30/argentina-sextuplico-la-produccion-de-litio-en-10-anos-y-las-exportaciones-mineras-siguen-rompiendo-records/",
+          "resumen": "Un estudio relevó los datos oficiales de la actividad y reflejó el crecimiento. Las ventas al exterior del sector alcanzaron un récord de USD 8.089 millones entre enero y noviembre",
           "fuente": "Infobae"
         },
         {
-          "titulo": "Le cambiaron el lugar para la prisión domiciliaria a Piccirillo y cumplirá su pena en un lujoso country: cómo es la casa en la que vivirá",
-          "link": "https://www.clarin.com/politica/cambiaron-lugar-prision-domiciliaria-piccirillo-cumplira-pena-lujoso-country-casa-vivira_0_dK5x3UkNwL.html",
-          "resumen": "La justicia lo autorizó a modificar su lugar detención. Alquiló una casa de dos plantas en un barrio privado con laguna y platas. Pagará 2.400 dólares por mes. Le fijaron un régimen de visitas y el uso de tobillera electrónica.",
+          "titulo": "La Sociedad Rural repudió los violentos incidentes en la UATRE y pidió que \"se respete la decisión judicial\"",
+          "link": "https://www.clarin.com/politica/sociedad-rural-repudio-violentos-incidentes-uatre-pidio-respete-decision-judicial_0_UL0PFmELMe.html",
+          "resumen": "La entidad expresó su preocupación tras la batalla campal en la sede del sindicato de los trabajadores rurales, que dejó un herido de bala. Reclamó que se restablezca la normalidad institucional en medio de la disputa entre José Voytenco…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Milei endureció los controles para recontratar empleados públicos desvinculados",
-          "link": "https://www.infobae.com/economia/2026/12/29/milei-endurecio-los-controles-para-recontratar-empleados-publicos-desvinculados/",
-          "resumen": "El Decreto 1540/2026 fija una restricción mínima de cinco años para nuevos acuerdos de salida con compensación y exige aval previo para ciertos reingresos dentro de los 12 meses",
-          "fuente": "Infobae"
+          "titulo": "El texto de renuncia del concejal de LLA que fue detenido en un operativo",
+          "link": "https://www.lanacion.com.ar/politica/el-texto-de-renuncia-del-concejal-de-lla-que-fue-detenido-en-un-operativo-nid30122026/",
+          "resumen": "Cristian Fradin resultó arrestado tras un procedimiento policial por autopartes robadas en un taller mecánico de Alejandro Korn, en San Vicente; qué dijo el partido",
+          "fuente": "La Nación"
         }
       ]
     },
@@ -42,33 +42,33 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "La IA deja sin trabajo a los padres: los agentes compraron regalos navideños",
-          "link": "https://www.clarin.com/economia/ia-deja-trabajo-padres-agentes-compraron-regalos-navidenos_0_tac5953WMa.html",
-          "resumen": "Los agentes de IA empiezan a ocupar el lugar de los consumidores en las compras navideñas El marketing tradicional enfrenta un nuevo desafío",
+          "titulo": "El Banco Central mostró su hoja de ruta para 2027: el futuro de la flexibilidad cambiaria y la necesidad de sumar dólares",
+          "link": "https://www.clarin.com/economia/banco-central-mostro-hoja-ruta-2027-futuro-flexibilidad-cambiaria-necesidad-sumar-dolares_0_GgaW3agoMX.html",
+          "resumen": "En su informe de objetivos y planes para 2027, la autoridad monetaria defendió de cambios que rige en la actualidad. Anticipó que continuará comprando dólares, aunque sin establecer una meta.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Illy Caffè llega a la Argentina: abrió su primera cafetería en América Latina",
-          "link": "https://www.lanacion.com.ar/economia/negocios/illy-caffe-llega-a-la-argentina-abrio-su-primera-cafeteria-en-america-latina-nid29122026/",
-          "resumen": "La marca italiana de café eligió Galerías Pacífico para inaugurar su primera cafetería en la región; el proyecto llega de la mano de un grupo gastronómico local que obtuvo la master franquicia",
+          "titulo": "Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobiliario rural",
+          "link": "https://www.lanacion.com.ar/economia/campo/tenia-89-anos-murio-el-ingeniero-agronomo-que-fue-uno-de-los-pioneros-del-mercado-inmobiliario-rural-nid30122026/",
+          "resumen": "Ingeniero agrónomo, productor agropecuario y criador de caballos criollos y ganado Hereford, fue un referente en la tasación de campos y formó a distintas generaciones de profesionales del sector",
           "fuente": "La Nación"
         },
         {
-          "titulo": "La industria textil acumula una caída del 17% en 2026, pese a encadenar dos rebotes mensuales consecutivos",
-          "link": "https://www.ambito.com/economia/la-industria-textil-acumula-una-caida-del-17-2026-pese-encadenar-dos-rebotes-mensuales-consecutivos-n6360369",
-          "resumen": "La actividad textil creció 1,3% interanual en octubre, pero aún opera 39,5% por debajo del mismo mes de 2023, según datos de Fundación ProTejer. El sector perdió casi 31.500 empleos y explicó casi uno de cada cuatro cierres de empresas…",
+          "titulo": "Ciudadanía por inversión: Luis Caputo negó la suspensión de visado a los argentinos en Europa y aclaró su alcance",
+          "link": "https://www.ambito.com/economia/ciudadania-inversion-luis-caputo-nego-la-suspension-visado-los-argentinos-europa-y-aclaro-su-alcance-n6361149",
+          "resumen": "El ministro de Economía se refirió al programa de \"Pasaporte dorado\" que implementó el Gobierno. Además, se refirió a las comparaciones con otros países que debieron abandonar la iniciativa.",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "El Gobierno habilitó para 2027 subsidios adicionales de hasta el 25% en las tarifas de luz y gas",
-          "link": "https://www.clarin.com/economia/gobierno-habilito-2027-subsidios-adicionales-25-tarifas-luz-gas_0_c19eEaNP3l.html",
-          "resumen": "El Gobierno extendió por un año la posibilidad de otorgar bonificaciones adicionales a los hogares que reciben subsidios energéticos. La Secretaría de Energía definirá los porcentajes y los meses en los que se aplicarán los descuentos.",
+          "titulo": "La industria no se recupera: cayó 2% en los primeros once meses de 2026",
+          "link": "https://www.clarin.com/economia/industria-recupera-cayo-2-primeros-once-meses-2026_0_KkRP77RQMX.html",
+          "resumen": "Son datos de la Unión Industrial. En la comparación contra el 2023, el retroceso es de 12%.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 29 de diciembre",
-          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid29122026/",
-          "resumen": "La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación",
+          "titulo": "Para el pueblo cubano, solo buenas noticias",
+          "link": "https://www.lanacion.com.ar/economia/para-el-pueblo-cubano-solo-buenas-noticias-nid30122026/",
+          "resumen": "Es difícil imaginar cómo la reconstrucción de la vida y la economía en Cuba les puede empeorar a sus ciudadanos un día a día que ya tienen bien complicado",
           "fuente": "La Nación"
         }
       ]
@@ -77,33 +77,33 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "Cuba: el nuevo Congreso en EE.UU. buscará frenar todas las hostilidades militares cuando asuma el domingo",
-          "link": "https://www.clarin.com/mundo/cuba-nuevo-congreso-eeuu-buscara-frenar-todas-hostilidades-militares-asuma-domingo_0_rg3Rr0elNu.html",
-          "resumen": "Los demócratas estadounidenses presentarán una resolución para \"poner fin a todas las hostilidades militares\" apenas asuman. La iniciativa constituye una respuesta directa a los ataques aéreos estadounidenses contra Cuba ordenados el…",
+          "titulo": "Donald Trump encontró en Venezuela un líder al que podía controlar; en Cuba, eso es poco probable",
+          "link": "https://www.clarin.com/mundo/donald-trump-encontro-venezuela-lider-podia-controlar-cuba-probable_0_5U3NXZC69x.html",
+          "resumen": "Tras la captura de Nicolás Maduro hace casi un año, la que era su vice, Delcy Rodríguez, asumió la presidencia interina y se puso a las órdenes de Washington. Pero el régimen cubano es mucho menos permeable. Desde la Revolución de 1959,…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó a una reunión de emergencia",
-          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/",
-          "resumen": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias",
+          "titulo": "Un hombre se tiró en paracaídas desde la Torre de Pisa, intentó fugarse y deberá pagar una multa de miles de euros",
+          "link": "https://www.lanacion.com.ar/el-mundo/un-hombre-se-tiro-en-paracaidas-desde-la-torre-de-pisa-intento-fugarse-y-debera-pagar-una-multa-de-nid30122026/",
+          "resumen": "Fue arrestado luego de intentar huir en una camioneta; podría recibir una pena de hasta tres años de prisión",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Ataque de EE.UU. a Cuba: una cámara de seguridad captó el inicio del bombardeo sobre La Habana",
-          "link": "https://www.clarin.com/mundo/ataque-eeuu-cuba-camara-seguridad-capto-inicio-bombardeo-habana_0_Zkucqj1CBD.html",
-          "resumen": "Las imágenes tomadas desde un gimnasio muestran los destellos de las explosiones, y permiten escuchar las detonaciones durante el bombardeo estadounidense. El video se convirtió en uno de los primeros registros del operativo militar…",
+          "titulo": "Estados Unidos deportará inmigrantes cubanos a otros países si La Habana se niega a recibirlos",
+          "link": "https://www.clarin.com/mundo/estados-unidos-deportara-inmigrantes-cubanos-paises-habana-niega-recibirlos_0_LkzL9s1Wzs.html",
+          "resumen": "Lo anunció el \"zar de las fronteras\", Tom Homan, uno de los funcionarios más duros en temas migratorios en el gobierno de Donald Trump. Washington ya ha enviado a inmigrantes sin papeles de América Latina a países de África.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Los ataques de Trump contra Cuba desatan una ola de condenas y ponen a prueba a los aliados de Washington",
-          "link": "https://www.lanacion.com.ar/estados-unidos/los-ataques-de-trump-contra-cuba-desatan-una-ola-de-condenas-y-ponen-a-prueba-a-los-aliados-de-nid29122026/",
-          "resumen": "China y Rusia convocaron a una reunión de emergencia del Consejo de Seguridad de la ONU; Gran Bretaña y Australia dijeron que no apoyan la ofensiva, pero evitaron condenarla",
+          "titulo": "Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas conversaciones” con el régimen cubano",
+          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-afirmo-que-rubio-mantiene-muy-buenas-conversaciones-con-el-nid30122026/",
+          "resumen": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos",
           "fuente": "La Nación"
         },
         {
-          "titulo": "España más cerca de la investidura: Felipe VI cierra la ronda de consultas y encarga a Alberto Núñez Feijóo formar gobierno",
-          "link": "https://www.clarin.com/mundo/espana-cerca-investidura-felipe-vi-cierra-ronda-consultas-encarga-alberto-nunez-feijoo-formar-gobierno_0_e22gmp9ne3.html",
-          "resumen": "La presidenta del Congreso, Cayetana Álvarez de Toledo, anunció la decisión tras finalizar las reuniones con los referentes de los distintos partidos políticos. El debate parlamentario todavía no tiene un día confirmado, aunque desde el…",
+          "titulo": "Insólito traspaso de poder en Israel: Netanyahu se niega a mudarse y su sucesor duerme en un hotel",
+          "link": "https://www.clarin.com/mundo/insolito-traspaso-poder-israel-netanyahu-niega-mudarse-sucesor-duerme-hotel_0_kbmIo9FuxT.html",
+          "resumen": "El traspaso de poder entre Gadi Eisenkot y Benjamin Netanyahu se está convirtiendo en una disputa por la residencia oficial. El ex primer ministro se negaría a abandonar la vivienda que le fue asignada en Jerusalén, pese a un acuerdo…",
           "fuente": "Clarín"
         }
       ]
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Escándalo en un torneo Sub 12: el PSG eliminó al Barcelona y el final terminó con un bochornoso cruce",
-          "link": "https://www.clarin.com/deportes/escandalo-torneo-sub-12-psg-elimino-barcelona-final-termino-bochornoso-cruce_0_LhGkjSLnMd.html",
-          "resumen": "Los parisinos se impusieron 2-1 en cuartos de final de LaLiga FC Futures, pero el triunfo quedó opacado por las burlas y los gestos posteriores contra los jugadores del Culé. Los franceses acusaron provocaciones durante el partido.",
+          "titulo": "El exfutbolista de Racing Coco Reinoso sufrió un infarto: \"Está pasando un momento difícil\"",
+          "link": "https://www.clarin.com/deportes/exfutbolista-racing-coco-reinoso-sufrio-infarto-pasando-momento-dificil_0_IQkX6vtrxK.html",
+          "resumen": "El ex lateral derecho de la Academia padeció un ataque cardíaco en Tucumán y permanece hospitalizado en San Miguel. Su hijo Brian confirmó el complejo cuadro de salud en redes sociales y agradeció las múltiples muestras de cariño de los…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Amistosos de verano: cuándo juegan Boca y River",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/amistosos-de-verano-cuando-juegan-boca-y-river-nid29122026/",
-          "resumen": "El xeneize regresa a los entrenamientos este sábado 2 de enero en Boca Predio; mientras que el Millonario volverá a reunirse el 6 en el predio de Cantilo",
+          "titulo": "Mateo del Blanco, el lateral que busca revancha tras seis meses en Europa y está en los planes de Boca",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/mateo-del-blanco-el-lateral-que-busca-revancha-tras-seis-meses-en-europa-y-esta-en-los-planes-de-nid30122026/",
+          "resumen": "El exUnión, de 23 años, tiene poco rodaje en Francia y es el apuntado para potenciar el plantel en un año cargado de competencias",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
-          "link": "https://www.ole.com.ar/seleccion/alexis-mac-allister-post-messi-seleccion-argentina-trabajar-volver-generar-conexion-gente-hinchas_0_U8lufzWQIs.html",
-          "resumen": "El mediocampista habló desde Liverpool de su rol en la Albiceleste, la continuidad de Scaloni, los pibes que asoman y la necesidad de reconquistar al público.",
+          "titulo": "De pibe en Lisboa a leyenda del fútbol: el emotivo gesto de Cristiano Ronaldo con su primer DT",
+          "link": "https://www.ole.com.ar/futbol-internacional/cristianoronaldo-laszloboloni-globesoccerawards-al-nassr-championsleague-sportingdelisboa_0_ZZx7SUPo0l.html",
+          "resumen": "En Dubai, el atacante de Al-Nassr recibió el galardón The Greatest de manos de Laszlo Boloni, el técnico rumano que apostó por él cuando tenía 16 años en 2001.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Quién es Álvaro Montoro, el juvenil de los 16 millones de dólares que pretende River: cómo le fue en Botafogo y los otros gigantes que van por él",
-          "link": "https://www.clarin.com/deportes/alvaro-montoro-juvenil-16-millones-dolares-pretende-river-botafogo-gigantes-van_0_9CH1AAFYdJ.html",
-          "resumen": "El club de Núñez negocia hace casi dos semanas por el mediapunta de 19 años surgido en Vélez y tasado inicialmente en 16 millones de euros. La crisis económica del conjunto carioca tras su descenso a la Serie B abre la posibilidad de…",
+          "titulo": "Enzo Díaz es el primer refuerzo del Racing de Guillermo: el recuerdo del golazo que hizo en el Cilindro jugando para Talleres",
+          "link": "https://www.clarin.com/deportes/enzo-diaz-primer-refuerzo-racing-guillermo-recuerdo-golazo-hizo-cilindro-jugando-talleres_0_xz2bm8Q4nT.html",
+          "resumen": "El lateral de 31 años superó los chequeos médicos y rubricará un vínculo por dos temporadas con opción a renovar por una más. El exjugador de River y Talleres arribó en condición de libre tras desvincularse de San Pablo debido a atrasos…",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Eric Cantona, recargado: “La FIFA es una organización terrible que gira en torno a los intereses de personas como Donald Trump”",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/eric-cantona-recargado-la-fifa-es-una-organizacion-terrible-que-gira-en-torno-a-los-intereses-de-nid29122026/",
-          "resumen": "El ex futbolista francés dijo además que repetiría su famosa patada voladora contra Gianni Infantino o Benjamin Netanyahu, ex primer ministro de Israel",
+          "titulo": "Manchester United cerró un año para el olvido con dos triunfos consecutivos y un alivio para Mauricio Pochettino",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/manchester-united-cerro-un-ano-para-el-olvido-con-dos-triunfos-consecutivos-y-un-alivio-para-nid30122026/",
+          "resumen": "Los Diablos Rojos vencieron por 2-0 a Sunderland en Old Trafford y escalaron al 15° puesto, sacando cuatro puntos de distancia a la zona de descenso",
           "fuente": "La Nación"
         }
       ]

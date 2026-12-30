@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION_MUNDO = {
   "es": {
-    "fecha": "29 de diciembre de 2026",
-    "generada": "17:36",
+    "fecha": "30 de diciembre de 2026",
+    "generada": "22:03",
     "secciones": [
       {
         "nombre": "El Mundo",
         "notas": [
           {
-            "titulo": "3 posibles respuestas de Cuba al ataque de EE.UU.",
-            "link": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Según los expertos consultados por BBC Mundo, La Habana tiene escaso margen de maniobra para responder a los bombardeos de Washington.",
+            "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+            "link": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
-            "link": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
-            "resumen": "El Gobierno de la isla exhibe una actitud de resistencia pétrea ante Trump, que ha mostrado su disposición a hablar con La Habana “por un breve período”",
+            "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+            "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+            "resumen": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente de EE UU asegura que su Gobierno habla con La Habana “cada día” tras el bombardeo",
             "fuente": "El País"
           },
           {
-            "titulo": "Cuba ante el Consejo de Seguridad de la ONU: \"No renunciaremos a defendernos al precio de cualquier sacrificio\"",
-            "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-en-directo-china-pide-a-ee-uu-cesar-sus-operaciones-militares-contra-cuba-y-advierte-del-riesgo-para-la-paz-regional",
-            "resumen": "",
+            "titulo": "Irak, 20 años después de la ejecución de Saddam Hussein: ¿qué ha cambiado?",
+            "link": "https://www.france24.com/es/video/20261230-irak-20-a%C3%B1os-despu%C3%A9s-de-la-ejecuci%C3%B3n-de-saddam-hussein-qu%C3%A9-ha-cambiado",
+            "resumen": "A 20 años de la ejecución de Saddam Hussein, Irak sigue enfrentando importantes desafíos políticos, económicos y sociales. Pese a los avances democráticos tras la caída de su régimen en 2003, la corrupción, el desempleo juvenil, las…",
             "fuente": "France 24"
           },
           {
-            "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
-            "link": "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
-            "resumen": "Las imágenes del lugar exacto donde ocurrió el ataque perpetrado por EE.UU. tomadas antes y después permiten visualizar el daño provocado por las explosiones.",
+            "titulo": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+            "link": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+            "resumen": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
             "fuente": "BBC Mundo"
           },
           {
-            "titulo": "¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba",
-            "link": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
-            "resumen": "El presidente de EE UU ha alegado la defensa de la seguridad nacional para el bombardeo, mientras La Habana asegura que no dudará en defenderse",
+            "titulo": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+            "link": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+            "resumen": "La norma que los demócratas han asegurado buscar implementar una vez tomen el control de ambas cámaras del Capitolio este domingo, limita el poder presidencial para enviar tropas al extranjero",
             "fuente": "El País"
           }
         ]
@@ -43,9 +43,9 @@ const EDICION_MUNDO = {
         "nombre": "Economía",
         "notas": [
           {
-            "titulo": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-            "link": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-            "resumen": "La nueva fuga de datos se produjo el 26 de diciembre y expuso las direcciones y fechas de nacimiento de los afectados, según el organismo",
+            "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+            "link": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+            "resumen": "La variación del IPC se modera al nivel más bajo en seis meses, pero seguirá siendo elevada durante buena parte de 2027",
             "fuente": "El País"
           },
           {
@@ -55,9 +55,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
-            "link": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
-            "resumen": "La escasez de oferta amenaza con prolongar el encarecimiento en 2027, según la tasadora Tinsa",
+            "titulo": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
+            "link": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
+            "resumen": "El valor medio del metro cuadrado es de 2.177 euros según Tinsa, el máximo histórico en sus registros, y apunta a nuevos incrementos en 2027",
             "fuente": "El País"
           },
           {
@@ -67,9 +67,9 @@ const EDICION_MUNDO = {
             "fuente": "Expansión"
           },
           {
-            "titulo": "País Vasco blinda las zonas tensionadas de alquiler pero asume que puede perder los topes de precios si PP y Vox los derogan",
-            "link": "https://elpais.com/economia/vivienda/2026-12-29/pais-vasco-blinda-las-zonas-tensionadas-de-alquiler-pero-asume-que-puede-perder-los-topes-de-precios-si-pp-y-vox-los-derogan.html",
-            "resumen": "El Gobierno autónomo aprobará una figura de áreas de “alta densidad residencial acreditada” para mantener las ayudas y programas que son de su competencia",
+            "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
+            "link": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
+            "resumen": "Hacienda estrena una estadística que permite conocer por primera vez de forma homogénea cuántas personas trabajan en las Administraciones y empresas públicas",
             "fuente": "El País"
           }
         ]
@@ -78,33 +78,33 @@ const EDICION_MUNDO = {
         "nombre": "Ciencia y Tecnología",
         "notas": [
           {
+            "titulo": "Karen Miga, madre del genoma humano: “Habrá personas con peor atención sanitaria porque no tendrán acceso a su propia información genética”",
+            "link": "https://elpais.com/ciencia/2026-12-30/karen-miga-madre-del-genoma-humano-habra-personas-con-peor-atencion-sanitaria-porque-no-tendran-acceso-a-su-propia-informacion-genetica.html",
+            "resumen": "Un consorcio encabezado por la genetista acaba de lograr leer entero el libro de la vida, el ADN completo de una persona, iniciando una revolución en la medicina",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+            "link": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+            "resumen": "Alexandr Wang aseguró ante un grupo de empresarios de Silicon Valley que la inteligencia artificial será mejor que las personas para crear negocios y generar dinero",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "Dos astronautas de la Estación Internacional culminan su reparación de emergencia tras tres paseos espaciales",
+            "link": "https://elpais.com/ciencia/2026-12-29/dos-astronautas-de-la-estacion-internacional-culminan-su-reparacion-de-emergencia-tras-tres-paseos-espaciales.html",
+            "resumen": "Un conector atascado en Nochebuena obligó al centro de control de Houston a buscar una nueva solución para la avería del sistema de refrigeración",
+            "fuente": "El País"
+          },
+          {
+            "titulo": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
+            "link": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
+            "resumen": "Las pantallas cada vez más grandes, las funciones de IA y la conexión continua explican que no se haya conseguido aumentar la autonomía de nuestros ‘smartphones’",
+            "fuente": "El País"
+          },
+          {
             "titulo": "La NASA empieza a probar el cohete de Artemis 3",
             "link": "https://elpais.com/ciencia/2026-12-29/la-nasa-empieza-a-probar-el-cohete-de-artemis-3.html",
             "resumen": "La agencia espacial estadounidense traslada la lanzadera medio montada a la plataforma de despegue, en una nueva estrategia para prevenir las fugas de hidrógeno que retrasaron las dos misiones anteriores",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
-            "link": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
-            "resumen": "La compañía asegura que los atacantes obtuvieron material de Gemini 4 Hydrogen y Carbon, que salieron en noviembre",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "¿Por qué EE UU aprueba muchos más psicofármacos que Europa?",
-            "link": "https://elpais.com/salud-y-bienestar/2026-12-28/por-que-ee-uu-aprueba-muchos-mas-psicofarmacos-que-europa.html",
-            "resumen": "Criterios más estrictos y razones económicas explican una brecha que podría ensancharse con el previsible desembarco de compuestos psicodélicos en las farmacias",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Caen las webs de ‘Nature’ y el gran repositorio científico de la Universidad de Harvard",
-            "link": "https://elpais.com/ciencia/2026-12-28/caen-las-webs-de-nature-y-el-gran-repositorio-cientifico-de-la-universidad-de-harvard.html",
-            "resumen": "La segunda mayor editorial científica lleva días intentando recuperar el servicio. La universidad estadounidense avisa de que seguirá caída hasta enero sin detallar lo ocurrido",
-            "fuente": "El País"
-          },
-          {
-            "titulo": "Una mujer que protegía de las caries con sus besos inspira un dentífrico con bacterias muertas que promete hacer lo mismo",
-            "link": "https://elpais.com/ciencia/2026-12-27/una-mujer-que-protegia-de-las-caries-con-sus-besos-inspira-un-dentifrico-con-bacterias-muertas-que-promete-hacer-lo-mismo.html",
-            "resumen": "El científico Álex Mira, de un laboratorio público de Valencia, está detrás del lanzamiento internacional de una pasta de dientes diseñada para mantener sana la boca con microbios beneficiosos",
             "fuente": "El País"
           }
         ]
@@ -119,9 +119,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Joan Garcia estrena la máscara con alguna molestia y Lamine entrena sin problemas",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267862/joan-garcia-estrena-mascara-lamine-entrena-problemas.html",
-            "resumen": "El FC Barcelona volvió a los entrenamientos este martes a las 12 horas tras nueve días de vacaciones navideñas. Hansi Flick comenzó a preparar ya el derbi del sábado 2 de enero (21.00 horas) ante el Espanyol en el RCDE Stadium. Todas las…",
+            "titulo": "101-75: Vergonzosa derrota del Barça en Estambul y el futuro de Sekulic, en el aire",
+            "link": "https://www.mundodeportivo.com/baloncesto/euroliga/20261230/1004268446/cronica-anadolu-efes-barca.html",
+            "resumen": "El Barça de Aleksander Sekulic sigue sin levantar cabeza y cerró el 2026 de la peor manera posible: con una abultada y vergonzosa derrota en pista del Anadolu Efes (101-75) , mostrando una de sus peores versiones en muchos años.",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -131,9 +131,9 @@ const EDICION_MUNDO = {
             "fuente": "Marca"
           },
           {
-            "titulo": "Flick se quedó firmando autógrafos tras el entreno de puertas abiertas",
-            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267931/hansi-flick-quedo-hora-firmando-autografos-entreno-puertas-abiertas.html",
-            "resumen": "Fiesta, buen rollo y ambientazo en la vuelta del primer equipo del FC Barcelona a los entrenamientos. Este martes 29 de diciembre la plantilla de Hansi Flick hizo la tradicional sesión de puertas abiertas navideñas en una mañana en la que…",
+            "titulo": "Prudencia con Joan Garcia: apunta a decisión de última hora",
+            "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268415/prudencia-joan-garcia-apunta-decision-ultima-hora.html",
+            "resumen": "El FC Barcelona volvió a la actividad después de retomar los entrenamientos el lunes tras el parón navideño. El equipo de Hansi Flick se entrenó ayer de nuevo a puerta cerrada preparando el derbi contra el RCD Espanyol del próximo sábado…",
             "fuente": "Mundo Deportivo"
           },
           {
@@ -147,16 +147,16 @@ const EDICION_MUNDO = {
     ]
   },
   "en": {
-    "fecha": "December 29, 2026",
-    "generada": "17:36",
+    "fecha": "December 30, 2026",
+    "generada": "22:03",
     "secciones": [
       {
         "nombre": "World",
         "notas": [
           {
-            "titulo": "US strike on Havana in maps and images",
-            "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-            "resumen": "Satellite images showed at least one building had been almost entirely destroyed.",
+            "titulo": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+            "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "resumen": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
             "fuente": "BBC"
           },
           {
@@ -166,15 +166,15 @@ const EDICION_MUNDO = {
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-            "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-            "resumen": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
+            "titulo": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+            "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+            "resumen": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "Democrats push war powers measure after Trump's strikes on Cuba",
-            "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+            "titulo": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+            "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+            "resumen": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
             "fuente": "BBC"
           },
           {
@@ -189,34 +189,34 @@ const EDICION_MUNDO = {
         "nombre": "Business",
         "notas": [
           {
-            "titulo": "Discount retailer Poundstretcher on brink of administration",
-            "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-            "resumen": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+            "titulo": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+            "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
             "fuente": "BBC"
           },
           {
-            "titulo": "From AI crash to El Niño: five threats to the global economy in 2027",
-            "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-            "resumen": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-            "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-            "resumen": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+            "titulo": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+            "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+            "resumen": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
             "fuente": "N.Y. Times"
           },
           {
-            "titulo": "'I'm not a size 10!' - Your rights to return Christmas presents",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-            "resumen": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+            "titulo": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+            "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
             "fuente": "BBC"
           },
           {
-            "titulo": "Western public opinion towards AI defined by distrust, survey finds",
-            "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-            "resumen": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building…",
+            "titulo": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+            "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+            "resumen": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in…",
             "fuente": "The Guardian"
+          },
+          {
+            "titulo": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+            "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+            "resumen": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+            "fuente": "N.Y. Times"
           }
         ]
       },
@@ -224,33 +224,33 @@ const EDICION_MUNDO = {
         "nombre": "Science & Tech",
         "notas": [
           {
-            "titulo": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-            "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-            "resumen": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+            "titulo": "Powerful storm pummels California, flooding streets and submerging vehicles",
+            "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+            "fuente": "BBC"
+          },
+          {
+            "titulo": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
+            "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+            "resumen": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming…",
+            "fuente": "The Guardian"
+          },
+          {
+            "titulo": "Searching for Meaning in a ‘Biological Age Test’",
+            "link": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+            "resumen": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
+            "fuente": "N.Y. Times"
+          },
+          {
+            "titulo": "California reels from another winter storm as New Year's parade faces uncertainty",
+            "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
             "fuente": "BBC"
           },
           {
             "titulo": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
             "link": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
             "resumen": "Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moon A problematic crew capsule back from the dead, a new home for the world’s most powerful rocket and an…",
-            "fuente": "The Guardian"
-          },
-          {
-            "titulo": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
-            "link": "https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html",
-            "resumen": "The academic publisher’s websites are down after a cybersecurity incident on Dec. 24.",
-            "fuente": "N.Y. Times"
-          },
-          {
-            "titulo": "Cushendun teenager joins project to save hometown coastline",
-            "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-            "fuente": "BBC"
-          },
-          {
-            "titulo": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
-            "link": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
-            "resumen": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollution It is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to see your own hands. But look into the…",
             "fuente": "The Guardian"
           }
         ]
@@ -259,33 +259,33 @@ const EDICION_MUNDO = {
         "nombre": "Sports",
         "notas": [
           {
-            "titulo": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+            "titulo": "Loughnane breaks McCoy's record for most winners in a year",
+            "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+            "resumen": "Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.",
             "fuente": "BBC"
           },
           {
-            "titulo": "JJ McCarthy to miss time for broken thumb with Giants locked in tight playoff race",
-            "link": "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
-            "resumen": "Quarterback will miss Dallas game, could need surgery Winston to take over for potential NFC East clincher New York Giants quarterback JJ McCarthy has a broken right thumb that will sideline him for at least the team’s next game Sunday at…",
+            "titulo": "Aston Villa v Liverpool: Premier League – live",
+            "link": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+            "resumen": "⚽️ Premier League updates from Villa Park | Clockwatch ⚽️ Live scores | Latest table | Top scorers | And email Scott Today’s pre-match postbag is bursting at the seams with an email. “The 7-2 was a dark time. Almost hard to remember that…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "England crumble to huge defeat in second Test",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-            "resumen": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+            "titulo": "'We'll see if I come back' - Smith's uncertain future",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+            "resumen": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
             "fuente": "BBC"
           },
           {
-            "titulo": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
-            "link": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
-            "resumen": "American extends record with 74th slalom victory Paula Moltzan finishes 0.66sec behind compatriot Austria’s Raphael Haaser wins Bormio men’s super-G Mikaela Shiffrin clinched a record-extending 111th World Cup victory by winning the…",
+            "titulo": "Manchester United 2-0 Sunderland, Fulham 1-2 Arsenal, and more: Premier League – live",
+            "link": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+            "resumen": "⚽️ Coventry 1-3 Brentford, Crystal Palace 0-2 Bournemouth ⚽️ Live scores | Table | Aston Villa v Liverpool | Mail Barry Thomas Frank believes Crystal Palace’s fighting spirit will be crucial to their chances of avoiding relegation and is…",
             "fuente": "The Guardian"
           },
           {
-            "titulo": "Bunting sends Barney packing as Chisnall wins again",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-            "resumen": "Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.",
+            "titulo": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+            "resumen": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
             "fuente": "BBC"
           }
         ]
