@@ -1,40 +1,40 @@
 // Archivo GENERADO por generar_edicion.py — no editar a mano.
 const EDICION = {
-  "fecha": "31 de diciembre de 2026",
-  "generada": "17:35",
+  "fecha": "1 de enero de 2027",
+  "generada": "17:48",
   "secciones": [
     {
       "nombre": "El País",
       "notas": [
         {
-          "titulo": "Adorni le pidió a la Justicia que lo dejen vender un departamento: dice que necesita la plata para pagar una hipoteca",
-          "link": "https://www.clarin.com/politica/adorni-pidio-justicia-dejen-vender-departamento-dice-necesita-plata-pagar-hipoteca_0_s8f8CR4N9l.html",
-          "resumen": "Es la propiedad que tiene en Parque Chacabuco y que formó parte de la causa por enriquecimiento ilícito. Ya tiene comprador y fecha de escritura para el mes que viene. Pero todos sus bienes fueron inhibidos en el expediente por evasión de…",
+          "titulo": "Milei habló en un streaming tras el brindis de Año Nuevo y aseguró: \"Vamos a ganar las elecciones sin tener que hacer un Plan Platita\"",
+          "link": "https://www.clarin.com/politica/milei-hablo-streaming-brindis-ano-nuevo-aseguro-vamos-ganar-elecciones-tener-hacer-plan-platita_0_Uyrq0gE6E3.html",
+          "resumen": "Durante la inesperada entrevista, realizada en vivo minutos de la medianoche, el Presidente además vaticinó un 2027 con menor inflación, recuperación salarial y crecimiento económico.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
-          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
+          "titulo": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
+          "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
           "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Sadir lanzó un armado sin Gerardo Morales para ir por la reelección y explotó la interna de poder en Jujuy",
-          "link": "https://www.infobae.com/politica/2026/12/31/sadir-lanzo-un-armado-sin-gerardo-morales-para-ir-por-la-reeleccion-y-exploto-la-interna-de-poder-en-jujuy/",
-          "resumen": "El gobernador redobló la apuesta ante las críticas de su antecesor, echó a los últimos funcionarios díscolos y confirmó su emancipación. Su entorno asegura que es el dirigente que más mide en la provincia y ya barajan dos fechas para…",
-          "fuente": "Infobae"
-        },
-        {
-          "titulo": "Javier Milei, EN VIVO: el Presidente habló con el nuevo premier de Israel sobre la lucha contra el terrorismo y Malvinas",
-          "link": "https://www.clarin.com/politica/javier-milei-vivo-campora-presento-proyecto-derogar-ciudadania-argentina-inversion_0_PaY21xjyxC.html",
-          "resumen": "Tras su charla telefónica con Gadi Eisenkot en la que se ratificó la alianza estratégica entre ambos países, la Oficina del Primer Ministro israelí reveló que el sucesor de Netanyahu invitó al jefe de Estado argentino a visitar de nuevo…",
+          "titulo": "Milei, EN VIVO: \"Dejar atrás el pasado decadente\", el mensaje del Presidente a los jóvenes por Año Nuevo y el pedido de reelección",
+          "link": "https://www.clarin.com/politica/milei-vivo-dejar-pasado-decadente-mensaje-presidente-jovenes-ano-nuevo-pedido-reeleccion_0_Alk7uKcFbe.html",
+          "resumen": "El mandatario compartió un video minutos después de la medianoche desde la Quinta de Olivos.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Victoria Villarruel aprovechó su mensaje de Año Nuevo para apuntar contra Milei",
-          "link": "https://www.lanacion.com.ar/politica/victoria-villarruel-aprovecho-su-mensaje-de-ano-nuevo-para-apuntar-contra-milei-nid31122026/",
-          "resumen": "La vicepresidenta mencionó que recorrió varias provincias e hizo énfasis en los “desafíos” que afronta el país",
+          "titulo": "Sin nombrarla, Milei volvió a acusar a Victoria Villarruel de golpista, después del mensaje que ella publicó por Año Nuevo",
+          "link": "https://www.lanacion.com.ar/politica/sin-nombrarla-milei-volvio-a-acusar-a-victoria-villarruel-de-golpista-despues-del-mensaje-que-ella-nid01012027/",
+          "resumen": "El Presidente dijo que está “cada vez más claro” que en 2025 el kirchnerismo intentó un “golpe de Estado” y que tuvo “una cómplice” que desde adentro “trabajó activamente” para ayudar a que eso se concretara",
           "fuente": "La Nación"
+        },
+        {
+          "titulo": "Los posibles cambios de Gabinete y el objetivo de lograr la reelección: lo que espera Javier Milei del 2027",
+          "link": "https://www.infobae.com/politica/2027/01/01/los-posibles-cambios-de-gabinete-y-el-objetivo-de-lograr-la-reeleccion-lo-que-espera-javier-milei-del-2027/",
+          "resumen": "El oficialismo cierra el año con una batería de leyes aprobadas y el respaldo renovado de Washington, mientras ya trabaja en la estrategia electoral, las alianzas territoriales y la definición del compañero de fórmula presidencial",
+          "fuente": "Infobae"
         }
       ]
     },
@@ -42,34 +42,34 @@ const EDICION = {
       "nombre": "Economía",
       "notas": [
         {
-          "titulo": "El Gobierno le aprobó a Edenor la compra de Metrogas",
-          "link": "https://www.clarin.com/economia/gobierno-aprobo-edenor-compra-metrogas_0_vQB7twBbwp.html",
-          "resumen": "La compañía de Jose Luis Manzano se quedó con la participación que tenía YPF en la distribuidora eléctrica. La operación es por US$ 780 millones y la concesión se extiende hasta 2047.",
+          "titulo": "Euro hoy en Panamá: precio y cotización de la divisa este viernes 1 de enero de 2027",
+          "link": "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_EydGmHrzVK.html",
+          "resumen": "Mirá la cotización del euro en Panamá, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Inundaciones: el campo lanzó una campaña solidaria para ayudar a las familias afectadas",
-          "link": "https://www.lanacion.com.ar/economia/campo/inundaciones-el-campo-lanzo-una-campana-solidaria-para-ayudar-a-las-familias-afectadas-nid31122026/",
-          "resumen": "La Sociedad Rural Argentina y las asociaciones de criadores de Brahman, Braford y Brangus impulsaron una colecta de fondos; Coninagro reclamó asistencia financiera para los productores damnificados",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 1 de enero",
+          "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01012027/",
+          "resumen": "La divisa oficial opera a $1655 para la venta en el Banco Nación, mientras que el dólar blue se ubica en los $1715 para la misma operación",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
-          "link": "https://www.ambito.com/economia/inflacion-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-ese-mes-una-decada-n6361254",
-          "resumen": "La caída del consumo y la estabilización de los precios de los alimentos, en particular de la carne, contribuirían a contener el IPC. Sin embargo, la reciente suba del precio de la hacienda podría generar nuevas presiones inflacionarias…",
+          "titulo": "Donald Trump elevó al 35% los aranceles a la industria automotriz canadienses y reaviva la guerra comercial",
+          "link": "https://www.ambito.com/economia/donald-trump-elevo-al-35-los-aranceles-la-industria-automotriz-canadienses-y-reaviva-la-guerra-comercial-n6361685",
+          "resumen": "La Casa Blanca argumentó que las políticas comerciales de Ottawa perjudican la seguridad nacional de la industria automotriz estadounidense. El primer ministro canadiense, Mark Carney, calificó la decisión de \"totalmente injustificada\" y…",
           "fuente": "Ámbito"
         },
         {
-          "titulo": "Enero llega con cambios en las tarifas: el gas será más caro y baja la factura de la luz",
-          "link": "https://www.clarin.com/economia/enero-llega-cambios-tarifas-gas-caro-baja-factura-luz_0_7Ar2NELRsw.html",
-          "resumen": "El Gobierno mantendrá subsidios de hasta 75% sobre los consumos base para los sectores de bajos ingresos inscriptos en régimen de subsidios.",
-          "fuente": "Clarín"
+          "titulo": "Qué deben hacer los afectados por el ciberataque que bloqueó miles de tarjetas de crédito en la Argentina",
+          "link": "https://www.lanacion.com.ar/economia/que-deben-hacer-los-afectados-por-el-ciberataque-que-bloqueo-miles-de-tarjetas-de-credito-en-la-nid01012027/",
+          "resumen": "Tras el incidente en Prisma Medios de Pago, los especialistas recomiendan confirmar el estado del plástico solo por canales oficiales, revisar consumos y extremar cuidados ante estafas",
+          "fuente": "La Nación"
         },
         {
-          "titulo": "Calendario de Anses de enero 2027: cuándo cobran jubilados, pensionados y beneficiarios de AUH",
-          "link": "https://www.lanacion.com.ar/economia/calendario-de-anses-de-enero-2027-cuando-cobran-jubilados-pensionados-y-beneficiarios-de-auh-nid31122026/",
-          "resumen": "El organismo nacional difundió el cronograma de pagos de todas las prestaciones sociales del primer mes del año, según la terminación del DNI",
-          "fuente": "La Nación"
+          "titulo": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1,6 millones en dos años",
+          "link": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662",
+          "resumen": "El esquema de reducción gradual de los derechos de exportación comenzó a regir este 1° de enero y contempla recortes para la soja, el maíz, el sorgo y el girasol. El costo fiscal estimado será de u$s415 millones durante este año y trepará…",
+          "fuente": "Ámbito"
         }
       ]
     },
@@ -77,34 +77,34 @@ const EDICION = {
       "nombre": "El Mundo",
       "notas": [
         {
-          "titulo": "2026, el \"Annus horribilis\" de Pedro Sánchez",
-          "link": "https://www.clarin.com/mundo/2026-annus-horribilis-pedro-sanchez_0_S0gMdmnh1w.html",
-          "resumen": "Denuncias de corrupción contra el PSOE y su entorno familiar, choques de trenes, crisis migratoria y de vivienda... Una seguidilla de malas noticias acorraló al presidente del gobierno. La derrota de su partido en las elecciones del 29 de…",
+          "titulo": "Cuba celebra 68 años de la Revolución \"bajo las peores amenazas\", dice Díaz Canel",
+          "link": "https://www.clarin.com/mundo/cuba-celebra-68-anos-revolucion-peores-amenazas-dice-diaz-canel_0_ipsBzfZBbE.html",
+          "resumen": "En un mensaje en X, el presidente cubano remarcó los \"enormes sacrificios y extraordinarios esfuerzos, de muchas generaciones\". \"Saldremos adelante y venceremos todos los obstáculos\", había dicho antes Raúl Castro.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio occidental”",
-          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-la-casa-blanca-dijo-que-esta-asegurando-el-hemisferio-occidental-nid31122026/",
+          "titulo": "Estados Unidos atacó Cuba, EN VIVO: Cuba reconoció que fabricaba drones “defensivos” en instalación bombardeada por EE.UU.",
+          "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-raul-castro-envio-un-mensaje-al-pueblo-cubano-y-aseguro-que-nid01012027/",
           "resumen": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos",
           "fuente": "La Nación"
         },
         {
-          "titulo": "Rusia y Ucrania inician una tregua de Año Nuevo y concretan un nuevo canje de presos",
-          "link": "https://www.clarin.com/mundo/rusia-ucrania-inician-tregua-ano-nuevo-concretan-nuevo-canje-presos_0_hUviWcWlLW.html",
-          "resumen": "Ambos países acordaron una pausa de dos días en los combates por Año Nuevo y tienen prevista otra tregua para la Navidad ortodoxa. La medida se complementa con el mayor canje de cautivos en casi cinco años, dentro de un operativo que…",
+          "titulo": "Israel bombardea Gaza en Año Nuevo y deja al menos 14 muertos, entre ellos niños",
+          "link": "https://www.clarin.com/mundo/israel-bombardea-gaza-ano-nuevo-deja-14-muertos-ninos_0_NGzm36pRUZ.html",
+          "resumen": "Entre las víctimas hay siete integrantes de una misma familia y el hijo de un alcalde. La nueva escalada militar frustró las expectativas de los residentes que aguardaban mayor estabilidad para el inicio de 2027.",
           "fuente": "Clarín"
+        },
+        {
+          "titulo": "De Berlín a Nueva York: los espectaculares festejos alrededor del mundo",
+          "link": "https://www.lanacion.com.ar/el-mundo/de-berlin-a-nueva-york-los-espectaculares-festejos-alrededor-del-mundo-nid01012027/",
+          "resumen": "Espectáculos de luces, fuegos artificiales y multitudinarias concentraciones marcaron la llegada de enero en algunos de los escenarios más emblemáticos del planeta",
+          "fuente": "La Nación"
         },
         {
           "titulo": "Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1° de enero",
           "link": "https://www.lanacion.com.ar/el-mundo/ano-nuevo-2027-en-vivo-los-festejos-en-la-argentina-y-en-el-mundo-del-31-de-diciembre-y-1-de-enero-nid31122026/",
           "resumen": "El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales",
           "fuente": "La Nación"
-        },
-        {
-          "titulo": "Año Nuevo, EN VIVO: los impactantes fuegos artificiales de Sidney y los festejos en varias islas de Oceanía, las primeras en recibir el 2027",
-          "link": "https://www.clarin.com/mundo/ano-nuevo-vivo-festejos-varias-islas-oceania-primeras-recibir-2027_0_yrN5aq3wIJ.html",
-          "resumen": "Kiribati, Nueva Zelanda, Fiji y Papúa Nueva Guinea fueron algunos de los países que ya ingresaron en el nuevo año, y lo hicieron con un show de fuegos artificiales.",
-          "fuente": "Clarín"
         }
       ]
     },
@@ -112,33 +112,33 @@ const EDICION = {
       "nombre": "Deportes",
       "notas": [
         {
-          "titulo": "Mauro Icardi contra todos: cruzó a periodistas, descartó jugar en el fútbol argentino y la ligó hasta el presidente de un club turco",
-          "link": "https://www.clarin.com/deportes/mauro-icardi-cruzo-periodistas-descarto-jugar-futbol-argentino-ligo-presidente-club-turco_0_hPNpTFWGgg.html",
-          "resumen": "El delantero respondió a los rumores que lo vincularon con River e Independiente. Cruzó al periodista Hernán Castillo y publicó un duro descargo contra los medios de comunicación. Además, explicó por qué continúa sin equipo.",
+          "titulo": "El Año Nuevo de la NBA, repleto de partidos: Wembanyama logró otro récord en San Antonio Spurs y Doncic dio un recital en Los Angeles Lakers",
+          "link": "https://www.clarin.com/deportes/ano-nuevo-nba-repleto-partidos-wembanyama-logro-record-san-antonio-spurs-doncic-dio-recital-angeles-lakers_0_6h1CHO5Y9f.html",
+          "resumen": "El gigante francés fue la figura de su equipo para derrotar a Charlotte, en la habitual jornada de despedida de 2026. Mirá el resumen.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Lionel Messi compartió una foto de su entrenamiento en la Argentina con la ropa de Leones FC",
-          "link": "https://www.lanacion.com.ar/deportes/futbol/lionel-messi-compartio-una-foto-de-su-entrenamiento-en-la-argentina-con-la-ropa-de-leones-fc-nid31122026/",
-          "resumen": "El excapitán de la selección nacional disfruta de las Fiestas en el país y se prepara con miras a la temporada con Inter Miami",
+          "titulo": "Las peleas internacionales que todos queremos ver en 2027",
+          "link": "https://www.lanacion.com.ar/deportes/las-peleas-internacionales-que-todos-queremos-ver-nid01012027/",
+          "resumen": "En el inicio del año ya se palpita el duelo entre Ennis y Fundora, pero casi no hay esperanzas por Inoue vs. “Bam” Rodríguez",
           "fuente": "La Nación"
         },
         {
-          "titulo": "De suplentes a protagonistas: los héroes que llegaron desde el banco",
-          "link": "https://www.ole.com.ar/futbol-primera/heroes-suplentes-banco-nicolasfernandez-belgrano-torneoapertura2026-river-ennervalencia-boca-labombonera-juanfernandoquintero-copalibertadores2018-lucasalario-lautaromartinez-copaamerica2024-seleccionargentina-gonzalomontiel_0_4k6xiXQogm.html",
-          "resumen": "En Olé repasamos las apariciones que cambiaron partidos. Aquellos suplentes que saltaron a la cancha y, con goles decisivos, se convirtieron en protagonistas cuando sus equipos más los necesitaban.",
+          "titulo": "Liga Profesional 2027: formato, fixture completo, las fechas de los playoffs y de las finales",
+          "link": "https://www.ole.com.ar/futbol-primera/liga-profesional-2027-formato-fixture-fechas-playoffs-finales_0_cLNLwiYxTq.html",
+          "resumen": "El fútbol argentino tendrá modificaciones importantes en 2027: se eliminarán las zonas, habrá dos campeonatos de 15 fechas y tres títulos en juego.",
           "fuente": "Olé"
         },
         {
-          "titulo": "Mateo Retegui suena en River: el motivo familiar que lo empuja de vuelta a la Argentina y la traba para su salida de Arabia Saudita",
-          "link": "https://www.clarin.com/deportes/mateo-retegui-suena-river-motivo-familiar-empuja-vuelta-argentina-traba-salida-arabia-saudita_0_9577t3Sgi4.html",
-          "resumen": "El ex Boca, que actualmente juega en el Al-Qadisiya, desea regresar al país luego de que se conociera que su papá tiene cáncer. El año pasado, el club saudí desembolsó más de 65 millones de euros para contratarlo del Atalanta y le firmó…",
+          "titulo": "El primer campeón de 2027 fue en el fútbol de Japón y se definió por penales: Kashima Antlers ganó la Copa Emperador por sexta vez",
+          "link": "https://www.clarin.com/deportes/primer-campeon-2027-futbol-japon-definio-penales-kashima-antlers-gano-copa-emperador-sexta-vez_0_C9faYejd3O.html",
+          "resumen": "El equipo al que River derrotó por el tercer puesto del Mundial de Clubes 2018 se impuso ante Gamba Osaka. Mirá el resumen.",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Un video muestra al arquero de Santos antes del accidente en Buzios: se mete al mar con chaleco salvavidas",
-          "link": "https://www.lanacion.com.ar/deportes/un-video-muestra-al-arquero-de-santos-antes-del-accidente-en-buzios-se-mete-al-mar-con-chaleco-nid31122026/",
-          "resumen": "Las imágenes fueron enviadas por la madre de Diógenes Vinícius a una amiga entre las 12 y las 14 del martes; por el vuelco murieron el futbolista, su madre, su hijo y la niñera",
+          "titulo": "Cuándo empiezan las Eliminatorias para el Mundial 2030 y qué se sabe de la selección argentina",
+          "link": "https://www.lanacion.com.ar/deportes/futbol/cuando-empiezan-las-eliminatorias-para-el-mundial-2030-y-que-se-sabe-de-la-seleccion-argentina-nid01012027/",
+          "resumen": "El certamen que otorgará tres lugares directos para la próxima Copa del Mundo y dos clasificados a los repechajes intercontinentales comenzaría en 2027",
           "fuente": "La Nación"
         }
       ]
